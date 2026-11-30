@@ -1,0 +1,1586 @@
+{
+ "meta": {
+  "pulled": "2026-11-30",
+  "market": "US",
+  "source_leads": "keywords-daily/2026-11-30.json on origin/daily-keywords-2026-11-30 (unverified leads)",
+  "method": "TinyFish search (include_domains=pinterest.com, location=US) to find exact /ideas/ pages and top results; TinyFish fetch_content on exact ideas page for printed volume. No WebSearch/WebFetch/curl.",
+  "volume_rule": "Only the printed 'people searched this' on the exact-match ideas page; otherwise null/UNAVAILABLE.",
+  "trend_growth": "UNKNOWN for all (trends.pinterest.com not fetched).",
+  "limits": "Fetched ideas pages often did not print the count (page rendering varies); many keywords therefore UNAVAILABLE. Top-10 data are TinyFish search results, not Pinterest's own ranking. Fewer than 5 keywords per niche; home org volumes unavailable; no keywords had trend data.",
+  "requests": {
+   "search": 17,
+   "fetch_urls": 25,
+   "fetch_calls": 3
+  },
+  "counts": {
+   "keywords_checked": 19,
+   "volumes_verified": 5,
+   "volumes_unavailable": 14
+  }
+ },
+ "home decor": [
+  {
+   "keyword": "cozy apartment living room",
+   "volume": null,
+   "volume_label": "UNAVAILABLE",
+   "volume_source_url": "https://www.pinterest.com/ideas/cozy-apartment-living-room/954243854069/",
+   "reason": "exact ideas page fetched; no 'people searched this' count printed in fetched content",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 2,
+    "fresh_2026_dated": 4,
+    "filler_ideas_pages": 2,
+    "result_types": {
+     "pin": 4,
+     "board": 4,
+     "ideas_page": 2
+    },
+    "results_seen": 10,
+    "top_results": [
+     {
+      "title": "Cozy Apartment Living Room",
+      "type": "Pin",
+      "date": "2026-11-12",
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "Cozy Apartment Living Room",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "Neutral Small Apartment Living Room Ideas with Cozy Beige Decor",
+      "type": "Pin",
+      "date": "2026-11-09",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "colorful living room with patterned ...",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "36 Cozy MCM Apartment Living Room Ideas in 2026",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Luxury High Rise Living Room Decor | Cozy Moody Apartment Aesthetic",
+      "type": "Pin",
+      "date": "2026-09-28",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Cozy Apartment",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Cozy Neutral Living Room with Warm Lighting",
+      "type": "Pin",
+      "date": "2025-02-11",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "48 Apartment Aesthetic Cozy ideas in 2026",
+      "type": "board",
+      "date": "2026-07-01",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "94 Living room decor ideas in 2026",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     }
+    ],
+    "rule": "High: exact>=5 or (exact>=3 and fresh>=3); Medium: exact 2-4 or fresh>=3; else Low"
+   },
+   "serp_query_used": "cozy apartment living room",
+   "serp_note": "results from TinyFish search (include_domains=pinterest.com, US), not Pinterest's own ranking; board names seen are the board/page titles in top_results",
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "cozy apartment living room",
+    "secondary": [
+     "small apartment living room",
+     "cozy neutral decor"
+    ],
+    "board_name": "Cozy Apartment Living Room Ideas",
+    "pin_title": "Cozy Apartment Living Room: 7 Warm Winter Layers Renters Can Do",
+    "description": "Make a rented living room feel warm without drilling a single hole. Layer a washable throw, a lamp with a warm bulb and a small rug, then swap pillow covers for winter textures. Save this for your next weekend refresh.",
+    "design_note": "Vertical 2:3, one real-looking room photo, short overlay text; warm lighting. Heuristic."
+   },
+   "note": "Related terms printed on ideas page: Small Spaces, Balcony, Wall Decor, Curtains. Seasonal fit: winter (Dec-Feb)."
+  },
+  {
+   "keyword": "winter living room decor cozy",
+   "volume": null,
+   "volume_label": "UNAVAILABLE",
+   "volume_source_url": "https://www.pinterest.com/ideas/winter-living-room-decor-cozy/926264614691/",
+   "reason": "exact ideas page fetched; no 'people searched this' count printed in fetched content",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "Low",
+    "exact_title_matches": 1,
+    "fresh_2026_dated": 1,
+    "filler_ideas_pages": 1,
+    "result_types": {
+     "pin": 2,
+     "board": 6,
+     "ideas_page": 1
+    },
+    "results_seen": 9,
+    "top_results": [
+     {
+      "title": "640 Best Winter Decor ideas in 2026",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "270 WINTER HOME DECOR IDEAS in 2026",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Winter Living Room Decor Cozy",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "62 WINTER DECORATING IDEAS",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "130 Best Winter Decor ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "180 Best HOLIDAY LIVING ROOM ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "14 Cozy After-Christmas Winter Decor Ideas to Warm Up Your Home",
+      "type": "Pin",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "160 Winter Home Decor and Cozy Ideas in 2026",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "How to Style a Winter Living Room That Doesn't Feel Empty After Christmas",
+      "type": "Pin",
+      "date": "2026-11-21",
+      "exact_phrase_in_title": false
+     }
+    ],
+    "rule": "High: exact>=5 or (exact>=3 and fresh>=3); Medium: exact 2-4 or fresh>=3; else Low"
+   },
+   "serp_query_used": "winter living room decor cozy",
+   "serp_note": "results from TinyFish search (include_domains=pinterest.com, US), not Pinterest's own ranking; board names seen are the board/page titles in top_results",
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "winter living room decor cozy",
+    "secondary": [
+     "after christmas winter decor",
+     "january home decor"
+    ],
+    "board_name": "Winter Living Room Refresh",
+    "pin_title": "Winter Living Room Decor After Christmas: Cozy Ideas That Don't Feel Empty",
+    "description": "Christmas is packed away and the room feels bare. Try textured throws, candles, greenery and a calm neutral palette to keep the cozy feeling through January and February.",
+    "design_note": "Before/after split or single cozy shot; muted palette. Heuristic."
+   },
+   "note": "Only 9 search results returned."
+  }
+ ],
+ "home organization": [
+  {
+   "keyword": "bathroom closet organization",
+   "volume": null,
+   "volume_label": "UNAVAILABLE",
+   "volume_source_url": null,
+   "reason": "no exact-match pinterest.com/ideas page surfaced in TinyFish search results",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 2,
+    "fresh_2026_dated": 0,
+    "filler_ideas_pages": 2,
+    "result_types": {
+     "pin": 0,
+     "board": 8,
+     "ideas_page": 2
+    },
+    "results_seen": 10,
+    "top_results": [
+     {
+      "title": "490 Best Organizing - Bathroom and Linen Closet ideas",
+      "type": "board",
+      "date": "2023-12-09",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Bathroom Closet Organization Wire Shelving",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "Bathroom Closet Organizing",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Deep Bathroom Closet Organization",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "33 BATHROOM Organized Marie ideas in 2026",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Bathroom Organization",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "900+ Organization ideas in 2026",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "410 Bathroom Organization ideas",
+      "type": "board",
+      "date": "2025-04-27",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "200 Best Bathroom Organization ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "150 Bathroom Organization ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     }
+    ],
+    "rule": "High: exact>=5 or (exact>=3 and fresh>=3); Medium: exact 2-4 or fresh>=3; else Low"
+   },
+   "serp_query_used": "bathroom closet organization",
+   "serp_note": "results from TinyFish search (include_domains=pinterest.com, US), not Pinterest's own ranking; board names seen are the board/page titles in top_results",
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "bathroom closet organization",
+    "secondary": [
+     "linen closet organization",
+     "small bathroom storage"
+    ],
+    "board_name": "Bathroom Closet Organization",
+    "pin_title": "Bathroom Closet Organization: Simple Zones for Towels, Backups and Meds",
+    "description": "A tidy bathroom closet starts with zones: daily items at eye level, backups on top, heavy items low. Add bins, labels and a pull-out basket so you can reset in under an hour for the new year.",
+    "design_note": "Clean before/after, labeled bins, light background. Heuristic."
+   },
+   "note": "Lead volume (35k) from previous run not verifiable here; the related page 'Deep Bathroom Closet Organization' is not the exact phrase."
+  },
+  {
+   "keyword": "kitchen pantry organization ideas",
+   "volume": null,
+   "volume_label": "UNAVAILABLE",
+   "volume_source_url": null,
+   "reason": "no exact-match pinterest.com/ideas page surfaced in TinyFish search results",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 1,
+    "fresh_2026_dated": 3,
+    "filler_ideas_pages": 0,
+    "result_types": {
+     "pin": 2,
+     "board": 8,
+     "ideas_page": 0
+    },
+    "results_seen": 10,
+    "top_results": [
+     {
+      "title": "94 Kitchen pantry organization ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "Pantry Organization: Bamboo Lazy Susan",
+      "type": "Pin",
+      "date": "2026-11-23",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Small Pantry Organization Ideas with Pull-Out Drawers",
+      "type": "Pin",
+      "date": "2026-11-17",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "210 Best Pantry organization ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "100 Pantry Organization ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Discover 130 PANTRY Organized Marie ideas in 2026",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "29 Pantry Organization Ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "110 Walk-In Pantries ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "11 Corner pantry storage ideas in 2026",
+      "type": "board",
+      "date": "2026-07-26",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "190 Pantry ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     }
+    ],
+    "rule": "High: exact>=5 or (exact>=3 and fresh>=3); Medium: exact 2-4 or fresh>=3; else Low"
+   },
+   "serp_query_used": "kitchen pantry organization ideas",
+   "serp_note": "results from TinyFish search (include_domains=pinterest.com, US), not Pinterest's own ranking; board names seen are the board/page titles in top_results",
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "kitchen pantry organization ideas",
+    "secondary": [
+     "small pantry organization",
+     "pantry labels"
+    ],
+    "board_name": "Pantry Organization Ideas",
+    "pin_title": "Kitchen Pantry Organization Ideas for a Fresh Start in January",
+    "description": "Reset your pantry in one afternoon: empty, wipe, group by meal type, then decant staples into clear labeled containers. Includes ideas for small pantries and renters.",
+    "design_note": "Bright photo of labeled jars, numbered tips overlay. Heuristic."
+   },
+   "note": ""
+  }
+ ],
+ "fashion": [
+  {
+   "keyword": "winter outfits aesthetic",
+   "volume": 411000,
+   "volume_label": "PINTEREST_PRINTED",
+   "volume_source_url": "https://www.pinterest.com/ideas/winter-outfits-aesthetic/958152834661/",
+   "printed_text": "411k people searched this · Last updated 1d",
+   "retrieved_at": "2026-11-30 (TinyFish fetch_content)",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "UNVERIFIED",
+    "note": "top-10 check not run for this exact phrase"
+   },
+   "serp_query_used": null,
+   "serp_note": null,
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "winter outfits aesthetic",
+    "secondary": [
+     "cold weather outfits",
+     "cozy winter outfits"
+    ],
+    "board_name": "Winter Outfits Aesthetic",
+    "pin_title": "Winter Outfits Aesthetic: 10 Cozy Layered Looks for Cold Days",
+    "description": "Layering ideas for cold days: a long coat over knits, boots and a scarf in soft neutrals. Save the combos you would actually wear this winter.",
+    "design_note": "Full-length outfit photo, 2:3, neutral palette, minimal text. Heuristic."
+   },
+   "note": "Related terms printed: Cute, Cold Weather, Korean, Men, Cozy, Vintage, Y2k, Casual. Highest verified volume this run."
+  },
+  {
+   "keyword": "new years eve outfits dress",
+   "volume": 4000,
+   "volume_label": "PINTEREST_PRINTED",
+   "volume_source_url": "https://www.pinterest.com/ideas/new-years-eve-outfits-dress/904900348683/",
+   "printed_text": "4k people searched this · Last updated 1d",
+   "retrieved_at": "2026-11-30 (TinyFish fetch_content)",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "High",
+    "exact_title_matches": 9,
+    "fresh_2026_dated": 1,
+    "filler_ideas_pages": 4,
+    "result_types": {
+     "pin": 1,
+     "board": 5,
+     "ideas_page": 4
+    },
+    "results_seen": 10,
+    "top_results": [
+     {
+      "title": "60 New Year's Eve Outfit Ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "Cute New Years Eve Outfits",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "Zara New Years Eve Outfit",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "New Years Eve Outfits Dress",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "New Years eve Outfit ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "84 New Year's Eve outfit ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "New Years Eve Outfits Sparkle",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "68 Best New Year's Eve Outfits ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "18 Chic New Years Outfit Ideas for 2027: Party, Cold, Casual, Glam",
+      "type": "Pin",
+      "date": "2026-11-20",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "New Year's Eve Outfit",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": true
+     }
+    ],
+    "rule": "High: exact>=5 or (exact>=3 and fresh>=3); Medium: exact 2-4 or fresh>=3; else Low"
+   },
+   "serp_query_used": "new years eve outfit",
+   "serp_note": "results from TinyFish search (include_domains=pinterest.com, US), not Pinterest's own ranking; board names seen are the board/page titles in top_results",
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "new years eve outfits dress",
+    "secondary": [
+     "nye party dress",
+     "sparkly nye outfit"
+    ],
+    "board_name": "New Year's Eve Outfit Ideas",
+    "pin_title": "New Year's Eve Outfit Ideas: Dresses From Sparkle to Simple",
+    "description": "Plan your NYE look now: sequin and satin dresses, plus how to dress them up or down with jackets, tights and shoes for a cold night out.",
+    "design_note": "Single dress photo with clear title overlay. Heuristic."
+   },
+   "note": "Competition computed for the broader phrase 'new years eve outfit' (not the exact dress phrase); 9 of 10 results contain it -> High. Time-sensitive: ends Dec 31."
+  },
+  {
+   "keyword": "cute winter outfits",
+   "volume": null,
+   "volume_label": "UNAVAILABLE",
+   "volume_source_url": "https://www.pinterest.com/ideas/cute-winter-outfits/900416457308/",
+   "reason": "exact ideas page fetched; no 'people searched this' count printed in fetched content",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "UNVERIFIED",
+    "note": "top-10 check not run for this exact phrase"
+   },
+   "serp_query_used": null,
+   "serp_note": null,
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "cute winter outfits",
+    "secondary": [
+     "cute and warm winter outfits"
+    ],
+    "board_name": "Cute Winter Outfits",
+    "pin_title": "Cute Winter Outfits That Stay Warm: Layering Ideas for Every Day",
+    "description": "Warm but cute looks for school, work and weekends. Jeans, skirts with tights, knit layers and snow-ready boots.",
+    "design_note": "Collage-free single photo. Heuristic."
+   },
+   "note": ""
+  },
+  {
+   "keyword": "cute and warm winter outfits",
+   "volume": null,
+   "volume_label": "UNAVAILABLE",
+   "volume_source_url": "https://www.pinterest.com/ideas/cute-and-warm-winter-outfits/914758341679/",
+   "reason": "exact ideas page fetched; no 'people searched this' count printed in fetched content",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "UNVERIFIED",
+    "note": "top-10 check not run for this exact phrase"
+   },
+   "serp_query_used": null,
+   "serp_note": null,
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "cute and warm winter outfits",
+    "secondary": [
+     "layers cold weather"
+    ],
+    "board_name": "Warm Winter Outfits",
+    "pin_title": "Cute and Warm Winter Outfits: Layers That Work in Freezing Weather",
+    "description": "How to layer for freezing days without looking bulky: thermal base, knit mid layer and a structured coat.",
+    "design_note": "Outfit photo with layering call-outs. Heuristic."
+   },
+   "note": ""
+  }
+ ],
+ "beauty": [
+  {
+   "keyword": "new years nails",
+   "volume": 2000000,
+   "volume_label": "PINTEREST_PRINTED",
+   "volume_source_url": "https://www.pinterest.com/ideas/new-years-nails/906471623113/",
+   "printed_text": "2m people searched this · Last updated 1d",
+   "retrieved_at": "2026-11-30 (TinyFish fetch_content)",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "High",
+    "exact_title_matches": 3,
+    "fresh_2026_dated": 3,
+    "filler_ideas_pages": 3,
+    "result_types": {
+     "pin": 1,
+     "board": 6,
+     "ideas_page": 3
+    },
+    "results_seen": 10,
+    "top_results": [
+     {
+      "title": "New Year Nails Ideas 2025",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "New Years Nails",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "110 NYE nails to ring in the new year ideas in 2026",
+      "type": "board",
+      "date": "2026-01-20",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "New Years Nail Designs Short Gel",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "290 Best New Years Nail Designs ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "27 New Year's Nails ideas in 2026",
+      "type": "board",
+      "date": "2026-01-05",
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "76 Best New Year's Eve Nails ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "220 Best New Years nails ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "23 New Year Nails for 2026 ideas",
+      "type": "board",
+      "date": "2026-03-23",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "80+ Classy Cute New Year's Eve Nails To Start A Sparkly 2025!",
+      "type": "Pin",
+      "date": null,
+      "exact_phrase_in_title": false
+     }
+    ],
+    "rule": "High: exact>=5 or (exact>=3 and fresh>=3); Medium: exact 2-4 or fresh>=3; else Low"
+   },
+   "serp_query_used": "new years nails",
+   "serp_note": "results from TinyFish search (include_domains=pinterest.com, US), not Pinterest's own ranking; board names seen are the board/page titles in top_results",
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "new years nails",
+    "secondary": [
+     "nye nails",
+     "new years nail designs short gel"
+    ],
+    "board_name": "New Years Nails",
+    "pin_title": "New Years Nails: Sparkly Short Designs to Try Before Midnight",
+    "description": "Glitter tips, chrome and champagne shades for short nails. Save a few designs to show your nail tech before your New Year's appointment.",
+    "design_note": "Close-up hand photo, glossy, one design per Pin. Heuristic."
+   },
+   "note": "Related printed: Classy, Simple, Short, Christmas, Glitter, Sparkly. Competition High: large evergreen boards."
+  },
+  {
+   "keyword": "oval christmas nails",
+   "volume": null,
+   "volume_label": "UNAVAILABLE",
+   "volume_source_url": "https://www.pinterest.com/ideas/oval-christmas-nails/908117148387/",
+   "reason": "exact ideas page fetched; no 'people searched this' count printed in fetched content",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 4,
+    "fresh_2026_dated": 2,
+    "filler_ideas_pages": 6,
+    "result_types": {
+     "pin": 4,
+     "board": 0,
+     "ideas_page": 6
+    },
+    "results_seen": 10,
+    "top_results": [
+     {
+      "title": "Oval Christmas Nails Simple Green French Tip",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "Winter nail ideas almond | Christmas oval nails with design",
+      "type": "Pin",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Oval Christmas Nails",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "Simple Christmas Nails Oval",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Oval Shaped Christmas Nails",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Long Oval Christmas Nails Red and Gold",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "Christmas nails oval short",
+      "type": "Pin",
+      "date": "2026-09-23",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Christmas nails oval short",
+      "type": "Pin",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Basic Christmas Nails Almond",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Cute Gingerbread & Red Ribbon Short Oval Christmas Nails for Holiday Aesthetic",
+      "type": "Pin",
+      "date": "2026-11-02",
+      "exact_phrase_in_title": true
+     }
+    ],
+    "rule": "High: exact>=5 or (exact>=3 and fresh>=3); Medium: exact 2-4 or fresh>=3; else Low"
+   },
+   "serp_query_used": "oval christmas nails",
+   "serp_note": "results from TinyFish search (include_domains=pinterest.com, US), not Pinterest's own ranking; board names seen are the board/page titles in top_results",
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "oval christmas nails",
+    "secondary": [
+     "simple christmas nails oval",
+     "short oval christmas nails"
+    ],
+    "board_name": "Oval Christmas Nails",
+    "pin_title": "Oval Christmas Nails: Short Red, Green and Gingerbread Designs",
+    "description": "Festive ideas for oval nails, from simple red to gingerbread details. Bring one to your appointment.",
+    "design_note": "Close-up of hands on festive background. Heuristic."
+   },
+   "note": "Lead volume (6k) not verifiable; seasonal window ends ~Dec 25."
+  }
+ ],
+ "food & recipes": [
+  {
+   "keyword": "new years eve appetizers",
+   "volume": 15000,
+   "volume_label": "PINTEREST_PRINTED",
+   "volume_source_url": "https://www.pinterest.com/ideas/new-years-eve-appetizers/953377041593/",
+   "printed_text": "15k people searched this · Last updated 1w",
+   "retrieved_at": "2026-11-30 (TinyFish fetch_content)",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "High",
+    "exact_title_matches": 6,
+    "fresh_2026_dated": 1,
+    "filler_ideas_pages": 2,
+    "result_types": {
+     "pin": 2,
+     "board": 6,
+     "ideas_page": 2
+    },
+    "results_seen": 10,
+    "top_results": [
+     {
+      "title": "New Year's Eve Appetizers",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "160 Best New Years Eve Appetizers ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "New Years Eve Appetizers",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "34 New Year's eve appetizers ideas",
+      "type": "board",
+      "date": "2025-12-27",
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "23 New Year's Eve Appetizers/ Finger Foods ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "Goat Cheese and Fig Crostini: Quick Holiday Appetizer",
+      "type": "Pin",
+      "date": "2026-10-17",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "24 New Year's Eve Party Food and Drinks ideas",
+      "type": "board",
+      "date": "2025-12-25",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Easy New Years Eve Finger Food ...",
+      "type": "Pin",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "82 NYE Appetizers ideas",
+      "type": "board",
+      "date": "2025-12-31",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "New Year's Eve Appetizers",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": true
+     }
+    ],
+    "rule": "High: exact>=5 or (exact>=3 and fresh>=3); Medium: exact 2-4 or fresh>=3; else Low"
+   },
+   "serp_query_used": "new years eve appetizers",
+   "serp_note": "results from TinyFish search (include_domains=pinterest.com, US), not Pinterest's own ranking; board names seen are the board/page titles in top_results",
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "new years eve appetizers",
+    "secondary": [
+     "nye finger foods",
+     "party appetizers"
+    ],
+    "board_name": "New Year's Eve Appetizers",
+    "pin_title": "New Year's Eve Appetizers: Easy Finger Foods to Make Ahead",
+    "description": "Make-ahead bites for midnight: dips, crostini and cheese boards you can prep earlier in the day. Save the ones that fit your guest count.",
+    "design_note": "Overhead shot of a party spread, bright. Heuristic."
+   },
+   "note": "Printed variants: 'new year's eve appetizers' page (932917402384) printed no count. Expires Dec 31."
+  }
+ ],
+ "diy & crafts": [
+  {
+   "keyword": "winter craft ideas for adults",
+   "volume": null,
+   "volume_label": "UNAVAILABLE",
+   "volume_source_url": "https://www.pinterest.com/ideas/winter-craft-ideas-for-adults/910214768752/",
+   "reason": "exact ideas page fetched; no 'people searched this' count printed in fetched content",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "Low",
+    "exact_title_matches": 1,
+    "fresh_2026_dated": 0,
+    "filler_ideas_pages": 3,
+    "result_types": {
+     "pin": 3,
+     "board": 4,
+     "ideas_page": 3
+    },
+    "results_seen": 10,
+    "top_results": [
+     {
+      "title": "Winter Craft Ideas for Adults",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "Easy Winter Crafts for Adults",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "30 Winter Crafts You'll Love (For Adults & Kids)",
+      "type": "Pin",
+      "date": "2024-11-01",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Home Decor, Recipes, DIY & Crafts",
+      "type": "Pin",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "120 Winter Crafts For Adults ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Winter Craft Ideas | Marianne Songbird",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "350 Winter adult crafts ideas in 2026",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "January Arts and Crafts for Adults",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "15 DIY Wiccan Crafts for a Magickal New Year",
+      "type": "Pin",
+      "date": "2024-12-17",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "590 Winter Crafts & Activities ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     }
+    ],
+    "rule": "High: exact>=5 or (exact>=3 and fresh>=3); Medium: exact 2-4 or fresh>=3; else Low"
+   },
+   "serp_query_used": "winter craft ideas for adults",
+   "serp_note": "results from TinyFish search (include_domains=pinterest.com, US), not Pinterest's own ranking; board names seen are the board/page titles in top_results",
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "winter craft ideas for adults",
+    "secondary": [
+     "easy winter crafts for adults",
+     "january crafts for adults"
+    ],
+    "board_name": "Winter Crafts for Adults",
+    "pin_title": "Winter Craft Ideas for Adults: Cozy Projects for Cold Weekends",
+    "description": "Candle jars, pinecone decor and simple textile projects you can finish in an evening. Materials stay cheap.",
+    "design_note": "Finished project hero shot. Heuristic."
+   },
+   "note": "Lead volume (4k) not verifiable. Window: Jan-Feb."
+  },
+  {
+   "keyword": "easy winter crafts for adults",
+   "volume": null,
+   "volume_label": "UNAVAILABLE",
+   "volume_source_url": "https://www.pinterest.com/ideas/easy-winter-crafts-for-adults/918060501727/",
+   "reason": "exact ideas page fetched; no 'people searched this' count printed in fetched content",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "Low",
+    "exact_title_matches": 1,
+    "fresh_2026_dated": 0,
+    "filler_ideas_pages": 3,
+    "result_types": {
+     "pin": 3,
+     "board": 4,
+     "ideas_page": 3
+    },
+    "results_seen": 10,
+    "top_results": [
+     {
+      "title": "Winter Craft Ideas for Adults",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "Easy Winter Crafts for Adults",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "30 Winter Crafts You'll Love (For Adults & Kids)",
+      "type": "Pin",
+      "date": "2024-11-01",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Home Decor, Recipes, DIY & Crafts",
+      "type": "Pin",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "120 Winter Crafts For Adults ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Winter Craft Ideas | Marianne Songbird",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "350 Winter adult crafts ideas in 2026",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "January Arts and Crafts for Adults",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "15 DIY Wiccan Crafts for a Magickal New Year",
+      "type": "Pin",
+      "date": "2024-12-17",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "590 Winter Crafts & Activities ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     }
+    ],
+    "rule": "High: exact>=5 or (exact>=3 and fresh>=3); Medium: exact 2-4 or fresh>=3; else Low"
+   },
+   "serp_query_used": "winter craft ideas for adults",
+   "serp_note": "results from TinyFish search (include_domains=pinterest.com, US), not Pinterest's own ranking; board names seen are the board/page titles in top_results",
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "easy winter crafts for adults",
+    "secondary": [],
+    "board_name": "Winter Crafts for Adults",
+    "pin_title": "Easy Winter Crafts for Adults: 8 Low-Cost Projects for January",
+    "description": "Quick projects with simple supplies to enjoy a quiet winter weekend.",
+    "design_note": "Step-collage thumbnail. Heuristic."
+   },
+   "note": "Competition shown is for the sibling phrase 'winter craft ideas for adults'."
+  }
+ ],
+ "wedding": [
+  {
+   "keyword": "2027 wedding trends",
+   "volume": 23000,
+   "volume_label": "PINTEREST_PRINTED",
+   "volume_source_url": "https://www.pinterest.com/ideas/2027-wedding-trends/907490185482/",
+   "printed_text": "23k people searched this · Last updated 3d",
+   "retrieved_at": "2026-11-30 (TinyFish fetch_content)",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 2,
+    "fresh_2026_dated": 0,
+    "filler_ideas_pages": 5,
+    "result_types": {
+     "pin": 0,
+     "board": 3,
+     "ideas_page": 5
+    },
+    "results_seen": 8,
+    "top_results": [
+     {
+      "title": "2027 Wedding Trends",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "2027 Wedding",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "140 Summer Wedding 2027 ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "180 Wedding 2027 ideas in 2026",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "8 2027 wedding ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "August Wedding Colors 2027",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Fall 2027 Wedding Colors",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "2027 Wedding Colors",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     }
+    ],
+    "rule": "High: exact>=5 or (exact>=3 and fresh>=3); Medium: exact 2-4 or fresh>=3; else Low"
+   },
+   "serp_query_used": "2027 wedding colors",
+   "serp_note": "results from TinyFish search (include_domains=pinterest.com, US), not Pinterest's own ranking; board names seen are the board/page titles in top_results",
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "2027 wedding trends",
+    "secondary": [
+     "2027 wedding colors",
+     "wedding color palette 2027"
+    ],
+    "board_name": "2027 Wedding Trends",
+    "pin_title": "2027 Wedding Trends: Colors, Flowers and Details Couples Are Saving",
+    "description": "Planning a 2027 wedding? See palettes, florals and table ideas to help you shape a theme before booking vendors.",
+    "design_note": "Moodboard-style palette image. Heuristic."
+   },
+   "note": "Competition shown is for sibling phrase '2027 wedding colors' (8 results)."
+  },
+  {
+   "keyword": "2027 wedding colors",
+   "volume": null,
+   "volume_label": "UNAVAILABLE",
+   "volume_source_url": "https://www.pinterest.com/ideas/2027-wedding-colors/924935271758/",
+   "reason": "exact ideas page fetched; no 'people searched this' count printed in fetched content",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 2,
+    "fresh_2026_dated": 0,
+    "filler_ideas_pages": 5,
+    "result_types": {
+     "pin": 0,
+     "board": 3,
+     "ideas_page": 5
+    },
+    "results_seen": 8,
+    "top_results": [
+     {
+      "title": "2027 Wedding Trends",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "2027 Wedding",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "140 Summer Wedding 2027 ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "180 Wedding 2027 ideas in 2026",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "8 2027 wedding ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "August Wedding Colors 2027",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Fall 2027 Wedding Colors",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "2027 Wedding Colors",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     }
+    ],
+    "rule": "High: exact>=5 or (exact>=3 and fresh>=3); Medium: exact 2-4 or fresh>=3; else Low"
+   },
+   "serp_query_used": "2027 wedding colors",
+   "serp_note": "results from TinyFish search (include_domains=pinterest.com, US), not Pinterest's own ranking; board names seen are the board/page titles in top_results",
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "2027 wedding colors",
+    "secondary": [
+     "2027 wedding color palette"
+    ],
+    "board_name": "2027 Wedding Colors",
+    "pin_title": "2027 Wedding Colors: Palettes That Photograph Beautifully",
+    "description": "Color combinations for 2027 weddings with ideas for flowers, stationery and bridesmaid looks.",
+    "design_note": "Swatch graphic plus one photo. Heuristic."
+   },
+   "note": "Lead volume (6k) not verifiable."
+  },
+  {
+   "keyword": "green and pink wedding theme",
+   "volume": null,
+   "volume_label": "UNAVAILABLE",
+   "volume_source_url": "https://www.pinterest.com/ideas/green-and-pink-wedding-theme/906984459965/",
+   "reason": "exact ideas page fetched; no 'people searched this' count printed in fetched content",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 3,
+    "fresh_2026_dated": 1,
+    "filler_ideas_pages": 8,
+    "result_types": {
+     "pin": 1,
+     "board": 1,
+     "ideas_page": 8
+    },
+    "results_seen": 10,
+    "top_results": [
+     {
+      "title": "Green and Pink Wedding Theme",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "Light Green and Pink Wedding Theme",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "Olive Green and Pink Wedding Theme",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "Green and Pink Wedding Colors",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Sage Green and Pink Wedding",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Wedding Color Schemes Green and Pink",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Pink and Green Wedding",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Pink and Green Wedding Decor",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Elegant Nautical Wedding Inspiration",
+      "type": "Pin",
+      "date": "2026-02-13",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Pistachio Green & Pink Wedding",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     }
+    ],
+    "rule": "High: exact>=5 or (exact>=3 and fresh>=3); Medium: exact 2-4 or fresh>=3; else Low"
+   },
+   "serp_query_used": "green and pink wedding theme",
+   "serp_note": "results from TinyFish search (include_domains=pinterest.com, US), not Pinterest's own ranking; board names seen are the board/page titles in top_results",
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "green and pink wedding theme",
+    "secondary": [
+     "sage green and pink wedding",
+     "pink and green wedding"
+    ],
+    "board_name": "Green and Pink Wedding",
+    "pin_title": "Green and Pink Wedding Theme: Fresh Palette, Florals and Table Ideas",
+    "description": "Mix soft pinks with sage or olive for a garden-style wedding. Ideas for bouquets, tablescapes and invitations.",
+    "design_note": "Tablescape photo with swatches. Heuristic."
+   },
+   "note": "Sibling page 'pink and green wedding' (912560868381) printed no count either."
+  }
+ ],
+ "fitness & wellness": [
+  {
+   "keyword": "new year fitness goals",
+   "volume": null,
+   "volume_label": "UNAVAILABLE",
+   "volume_source_url": "https://www.pinterest.com/ideas/new-year-goals-ideas-health-and-fitness/909109133966/",
+   "reason": "closest exact-slug page fetched is 'new year goals ideas health and fitness'; no count printed. Also fetched: fitness-new-year-goals-vision-board, new-year-fitness, new-years-fitness-challenge (no count)",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "Low",
+    "exact_title_matches": 1,
+    "fresh_2026_dated": 1,
+    "filler_ideas_pages": 7,
+    "result_types": {
+     "pin": 2,
+     "board": 1,
+     "ideas_page": 7
+    },
+    "results_seen": 10,
+    "top_results": [
+     {
+      "title": "New Year Goals Ideas Health and Fitness",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Want to Achieve Your New Year's Fitness Goals",
+      "type": "Pin",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "New Year Fitness Goals Instagram Post",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "Fitness New Year Goals Vision Board",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "New Year Fitness Quotes",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "New Year Fitness",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Fitness Goal Ideas",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "New Years Fitness Challenge",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "How to Crush Your New Year Fitness Goal",
+      "type": "Pin",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "13 New Years Workout ideas in 2026",
+      "type": "board",
+      "date": "2026-01-08",
+      "exact_phrase_in_title": false
+     }
+    ],
+    "rule": "High: exact>=5 or (exact>=3 and fresh>=3); Medium: exact 2-4 or fresh>=3; else Low"
+   },
+   "serp_query_used": "new year fitness goals",
+   "serp_note": "results from TinyFish search (include_domains=pinterest.com, US), not Pinterest's own ranking; board names seen are the board/page titles in top_results",
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "new year fitness goals",
+    "secondary": [
+     "fitness vision board",
+     "new years fitness challenge"
+    ],
+    "board_name": "New Year Fitness Goals",
+    "pin_title": "New Year Fitness Goals: A Realistic 4-Week Plan for Beginners",
+    "description": "Set small, trackable goals instead of big promises. Weekly workouts, simple habits and a printable tracker to keep going past January.",
+    "design_note": "Planner/checklist mockup, bold headline. Heuristic."
+   },
+   "note": "No exact-match 'new year fitness goals' ideas page found."
+  },
+  {
+   "keyword": "wellness routine",
+   "volume": null,
+   "volume_label": "UNAVAILABLE",
+   "volume_source_url": null,
+   "reason": "no exact-match pinterest.com/ideas page surfaced in TinyFish search results; 'healthy routine' (923171143858) fetched, no count",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "UNVERIFIED",
+    "note": "top-10 check not run for this exact phrase"
+   },
+   "serp_query_used": null,
+   "serp_note": null,
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "wellness routine",
+    "secondary": [
+     "daily wellness habits",
+     "healthy routine"
+    ],
+    "board_name": "Wellness Routine",
+    "pin_title": "Wellness Routine: A Simple Daily Reset You Can Keep All Winter",
+    "description": "Gentle morning and evening habits: water, light movement and screen-free time.",
+    "design_note": "Calm lifestyle photo. Heuristic."
+   },
+   "note": "Lead volume (63k) not verifiable."
+  }
+ ],
+ "gift ideas": [
+  {
+   "keyword": "stocking stuffers for women",
+   "volume": null,
+   "volume_label": "UNAVAILABLE",
+   "volume_source_url": "https://www.pinterest.com/ideas/stocking-stuffers-for-women/938772337555/",
+   "reason": "exact ideas page fetched; no 'people searched this' count printed in fetched content",
+   "trend_growth": "UNKNOWN",
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 2,
+    "fresh_2026_dated": 1,
+    "filler_ideas_pages": 5,
+    "result_types": {
+     "pin": 3,
+     "board": 2,
+     "ideas_page": 5
+    },
+    "results_seen": 10,
+    "top_results": [
+     {
+      "title": "Stocking Stuffers for Women",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "101 Stocking Stuffer Ideas For a Woman",
+      "type": "Pin",
+      "date": "2022-11-08",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Stocking Stuffer Ideas for Women",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Stocking Stuffers for Her",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Womens Stocking Stuffers",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Cozy Socks Gift Ideas: Easy Stocking Stuffers for Women",
+      "type": "Pin",
+      "date": "2026-11-14",
+      "exact_phrase_in_title": true
+     },
+     {
+      "title": "Gift Guide: Stocking Stuffers Under $15",
+      "type": "Pin",
+      "date": "2016-12-08",
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Stocking stuffers for mom",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "Aesthetic Stocking Stuffers",
+      "type": "ideas page",
+      "date": null,
+      "exact_phrase_in_title": false
+     },
+     {
+      "title": "390 [Stocking] Stuffers ideas",
+      "type": "board",
+      "date": null,
+      "exact_phrase_in_title": false
+     }
+    ],
+    "rule": "High: exact>=5 or (exact>=3 and fresh>=3); Medium: exact 2-4 or fresh>=3; else Low"
+   },
+   "serp_query_used": "stocking stuffers for women",
+   "serp_note": "results from TinyFish search (include_domains=pinterest.com, US), not Pinterest's own ranking; board names seen are the board/page titles in top_results",
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "stocking stuffers for women",
+    "secondary": [
+     "stocking stuffers for her",
+     "stocking stuffer ideas for women"
+    ],
+    "board_name": "Stocking Stuffers for Women",
+    "pin_title": "Stocking Stuffers for Women: Small Gifts Under $15 She'll Use",
+    "description": "Cozy socks, lip balm, tiny candles and treats that fit in a stocking. Quick list for last-minute shoppers.",
+    "design_note": "Flat-lay of small gifts. Heuristic."
+   },
+   "note": "Search snippet showed 7.1K but that is not accepted; window ends ~Dec 24."
+  }
+ ]
+}
