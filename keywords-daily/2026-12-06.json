@@ -1,0 +1,2476 @@
+{
+  "meta": {
+    "pulled": "2026-12-06",
+    "market": "US",
+    "volume": "Pinterest 'people searched this' (rounded by Pinterest) from pinterest.com/ideas pages; keywords with no visible count were skipped",
+    "competition_method": "Top-10 Pinterest results per keyword (TinyFish search, site:pinterest.com, US). exact = titles containing the exact phrase; fresh = results dated 2026; filler = Pinterest ideas pages or shopping/product pins in the top 10. Rated Low / Medium / High by hand. Competition checked for the top ~5 per niche; others are null.",
+    "new_or_rising": "'new' = keyword not in any earlier repo JSON; 'rising' = higher volume than before or a Pinterest Trends MoM growth signal",
+    "trend_signals": [
+      {
+        "trend": "Baby Girl Style",
+        "growth": "+10,001% MoM",
+        "source": "trends.pinterest.com Trends in the spotlight, Fashion"
+      },
+      {
+        "trend": "Neckline and Shoulder Jewelry",
+        "growth": "+10,001% MoM",
+        "source": "Trends in the spotlight, Fashion"
+      },
+      {
+        "trend": "Layered Brown Hairstyles",
+        "growth": "+3,000% MoM",
+        "source": "Trends in the spotlight, Beauty"
+      },
+      {
+        "trend": "Kid-Friendly Christmas Crafts",
+        "growth": "+2,000% MoM",
+        "source": "Trends in the spotlight, DIY and Crafts"
+      },
+      {
+        "trend": "Festive French Tip Nails",
+        "growth": "+1,500% MoM",
+        "source": "Trends in the spotlight, Beauty"
+      },
+      {
+        "trend": "whimsy christmas decor",
+        "growth": "+600%",
+        "source": "Editors' Picks (Throw a Whimsy Party)"
+      },
+      {
+        "trend": "fur coat outfit",
+        "growth": "+200%",
+        "source": "Editors' Picks (Opera-Inspired Accessories)"
+      },
+      {
+        "trend": "plaid skirt outfit",
+        "growth": "+20%",
+        "source": "Editors' Picks (Skirt Season)"
+      },
+      {
+        "trend": "Coffee makers & espresso machines",
+        "growth": "+95% MoM outbound clicks",
+        "source": "Shopping trends"
+      },
+      {
+        "trend": "Kitchen knives",
+        "growth": "+66% MoM outbound clicks",
+        "source": "Shopping trends"
+      },
+      {
+        "trend": "Stemware",
+        "growth": "+65% MoM outbound clicks",
+        "source": "Shopping trends"
+      },
+      {
+        "trend": "Placemats",
+        "growth": "+59% MoM outbound clicks",
+        "source": "Shopping trends"
+      },
+      {
+        "trend": "Gloves & mittens",
+        "growth": "+56% MoM outbound clicks",
+        "source": "Shopping trends"
+      },
+      {
+        "trend": "Seasonal & holiday decorations",
+        "growth": "+55% MoM outbound clicks",
+        "source": "Shopping trends"
+      },
+      {
+        "trend": "Cloth napkins",
+        "growth": "+54% MoM outbound clicks",
+        "source": "Shopping trends"
+      },
+      {
+        "trend": "Lamp shades",
+        "growth": "+49% MoM outbound clicks",
+        "source": "Shopping trends"
+      },
+      {
+        "trend": "Layered Brown Hairstyles",
+        "growth": "+3,000% MoM",
+        "source": "trends.pinterest.com Trends in the spotlight (Beauty), US, logged-out"
+      },
+      {
+        "trend": "Festive French Tip Nails",
+        "growth": "+1,000% to +1,500% MoM (two loads)",
+        "source": "trends.pinterest.com Trends in the spotlight (Beauty)"
+      },
+      {
+        "trend": "Kid-Friendly Christmas Crafts",
+        "growth": "+2,000% MoM",
+        "source": "trends.pinterest.com Trends in the spotlight (DIY and Crafts)"
+      },
+      {
+        "trend": "Baby Girl Style",
+        "growth": "+10,001% MoM",
+        "source": "trends.pinterest.com Trends in the spotlight (Fashion)"
+      },
+      {
+        "trend": "Neckline and Shoulder Jewelry",
+        "growth": "+10,001% MoM",
+        "source": "trends.pinterest.com Trends in the spotlight (Fashion)"
+      },
+      {
+        "trend": "whimsy christmas decor",
+        "growth": "+600%",
+        "source": "trends.pinterest.com Editors' Picks 'Throw a Whimsy Party' (Event Planning, Food and Drinks)"
+      },
+      {
+        "trend": "plaid skirt outfit",
+        "growth": "+20%",
+        "source": "Editors' Picks 'Skirt Season'"
+      },
+      {
+        "trend": "fur coat outfit",
+        "growth": "+200%",
+        "source": "Editors' Picks 'Opera-Inspired Accessories'"
+      },
+      {
+        "trend": "Coffee makers & espresso machines",
+        "growth": "+95% MoM outbound clicks",
+        "source": "Shopping trends"
+      },
+      {
+        "trend": "Kitchen knives",
+        "growth": "+66% MoM outbound clicks",
+        "source": "Shopping trends"
+      },
+      {
+        "trend": "Stemware",
+        "growth": "+65% MoM outbound clicks",
+        "source": "Shopping trends"
+      },
+      {
+        "trend": "Placemats",
+        "growth": "+59% MoM outbound clicks",
+        "source": "Shopping trends"
+      },
+      {
+        "trend": "Gloves & mittens",
+        "growth": "+56% MoM outbound clicks",
+        "source": "Shopping trends"
+      },
+      {
+        "trend": "Seasonal & holiday decorations",
+        "growth": "+55% MoM outbound clicks",
+        "source": "Shopping trends"
+      },
+      {
+        "trend": "Cloth napkins",
+        "growth": "+54% MoM outbound clicks",
+        "source": "Shopping trends"
+      },
+      {
+        "trend": "useful DIY gifts",
+        "growth": "+1,370% YoY",
+        "source": "Pinterest Newsroom holiday post, 2026-11-12"
+      },
+      {
+        "trend": "christmas appetizer ideas",
+        "growth": "+1,100% YoY",
+        "source": "Pinterest Newsroom holiday post, 2026-11-12"
+      },
+      {
+        "trend": "christmas coquette nails",
+        "growth": "+969% YoY",
+        "source": "Pinterest Newsroom holiday post, 2026-11-12"
+      },
+      {
+        "trend": "gift card presentation ideas",
+        "growth": "+620% YoY",
+        "source": "Pinterest Newsroom holiday post, 2026-11-12"
+      },
+      {
+        "trend": "mahjong",
+        "growth": "+252% YoY",
+        "source": "Pinterest Newsroom holiday post, 2026-11-12"
+      },
+      {
+        "trend": "luxury christmas wrapping paper",
+        "growth": "+246% YoY",
+        "source": "Pinterest Newsroom holiday post, 2026-11-12"
+      },
+      {
+        "trend": "Kid-Friendly Christmas Crafts",
+        "growth": "+2,000% MoM",
+        "source": "trends.pinterest.com Trends in the spotlight (DIY and Crafts)"
+      },
+      {
+        "trend": "Festive French Tip Nails",
+        "growth": "+1,000-1,500% MoM",
+        "source": "trends.pinterest.com Trends in the spotlight (Beauty)"
+      },
+      {
+        "trend": "Layered Brown Hairstyles",
+        "growth": "+3,000% MoM",
+        "source": "trends.pinterest.com Trends in the spotlight (Beauty)"
+      },
+      {
+        "trend": "Baby Girl Style",
+        "growth": "+10,001% MoM",
+        "source": "trends.pinterest.com Trends in the spotlight (Fashion)"
+      },
+      {
+        "trend": "Neckline and Shoulder Jewelry",
+        "growth": "+10,001% MoM",
+        "source": "trends.pinterest.com Trends in the spotlight (Fashion)"
+      },
+      {
+        "trend": "whimsy christmas decor",
+        "growth": "+600%",
+        "source": "trends.pinterest.com Editors' Picks (Throw a Whimsy Party)"
+      },
+      {
+        "trend": "fur coat outfit",
+        "growth": "+200%",
+        "source": "trends.pinterest.com Editors' Picks"
+      },
+      {
+        "trend": "plaid skirt outfit",
+        "growth": "+20%",
+        "source": "trends.pinterest.com Editors' Picks"
+      },
+      {
+        "trend": "Coffee makers & espresso machines",
+        "growth": "+95% MoM outbound clicks",
+        "source": "trends.pinterest.com Shopping trends (gift-relevant)"
+      },
+      {
+        "trend": "Stemware",
+        "growth": "+65% MoM outbound clicks",
+        "source": "trends.pinterest.com Shopping trends"
+      },
+      {
+        "trend": "Gloves & mittens",
+        "growth": "+56% MoM outbound clicks",
+        "source": "trends.pinterest.com Shopping trends (gift-relevant)"
+      },
+      {
+        "trend": "Seasonal & holiday decorations",
+        "growth": "+55% MoM outbound clicks",
+        "source": "trends.pinterest.com Shopping trends"
+      },
+      {
+        "trend": "useful DIY gifts",
+        "growth": "+1,370% (holiday season)",
+        "source": "Pinterest Newsroom, Nov 12 2026 holiday release"
+      },
+      {
+        "trend": "Mahjong",
+        "growth": "+252% (holiday season)",
+        "source": "Pinterest Newsroom, Nov 12 2026 holiday release"
+      }
+    ]
+  },
+  "niches": [
+    {
+      "niche": "home decor",
+      "keywords": [
+        {
+          "keyword": "bedroom ideas for small rooms",
+          "volume": 524000,
+          "competition": "Medium",
+          "exact": 0,
+          "fresh": 4,
+          "filler": 0,
+          "note": "No exact-title pins; top 10 is 'small bedroom layout' boards + a few fresh 2026 pins",
+          "url": "https://www.pinterest.com/ideas/bedroom-ideas-for-small-rooms/960140420977/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "cozy room",
+          "volume": 386000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Not competition-checked; very broad head term",
+          "url": "https://www.pinterest.com/ideas/cozy-room/902893524410/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "small living room",
+          "volume": 292000,
+          "competition": "High",
+          "exact": 6,
+          "fresh": 5,
+          "filler": 2,
+          "note": "Saturated: many '2026 small living room ideas' boards",
+          "url": "https://pinterest.com/ideas/small-living-room/916613000906",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "whimsical christmas",
+          "volume": 63000,
+          "competition": "High",
+          "exact": 9,
+          "fresh": 8,
+          "filler": 0,
+          "note": "Every top result is an exact, fresh Oct-Nov 2026 pin; editors' pick 'whimsy christmas decor' +600%",
+          "url": "https://www.pinterest.com/ideas/whimsical-christmas/926470218299/",
+          "growth": "+600% (whimsy christmas decor, Editors' Picks)",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "small apartment aesthetic",
+          "volume": 20000,
+          "competition": "Low",
+          "exact": 0,
+          "fresh": 5,
+          "filler": 2,
+          "note": "No exact titles; results are loose 'small apartment ideas' pins",
+          "url": "https://www.pinterest.com/ideas/small-apartment-aesthetic/920983466178/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "cozy apartment living room",
+          "volume": 18600,
+          "competition": "Medium",
+          "exact": 1,
+          "fresh": 4,
+          "filler": 3,
+          "note": "One exact Nov 2026 pin; rest are variants + 3 ideas pages",
+          "url": "https://pinterest.com/ideas/cozy-apartment-living-room/954243854069",
+          "new_or_rising": null,
+          "prev_seen": [
+            "google-trends-home-decor.json"
+          ]
+        },
+        {
+          "keyword": "small living room ideas apartment cozy",
+          "volume": 13000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Surfaced in cozy apartment living room SERP",
+          "url": "https://www.pinterest.com/ideas/small-living-room-ideas-apartment-cozy/901256682604/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "small outdoor entryway ideas",
+          "volume": 7000,
+          "competition": "Low",
+          "exact": 0,
+          "fresh": 6,
+          "filler": 4,
+          "note": "Only 'outdoor entryway ideas 2026' variants; 4 ideas pages in top 10",
+          "url": "https://www.pinterest.com/ideas/small-outdoor-entryway-ideas/916272432656/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "cozy christmas room",
+          "volume": 6000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/cozy-christmas-room/912232026666/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "super small bedroom ideas",
+          "volume": 5000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/super-small-bedroom-ideas/912631526848/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "cozy winter bedroom",
+          "volume": 3000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/cozy-winter-bedroom/909299958971/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "small bedroom decor aesthetic",
+          "volume": 3000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/small-bedroom-decor-aesthetic/899478597216/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "whimsical christmas decor ideas",
+          "volume": 2800,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Same 2.8k as Nov run",
+          "url": "https://pinterest.com/ideas/whimsical-christmas-decor-ideas/936563465452",
+          "new_or_rising": null,
+          "prev_seen": [
+            "home-decor-low-competition-2026-11.json",
+            "home-decor-trends-2026-11.json"
+          ]
+        },
+        {
+          "keyword": "ikea small bedroom",
+          "volume": 2000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/ikea-small-bedroom/950901684389",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "wall decor renter friendly",
+          "volume": 931,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Renter-friendly seed",
+          "url": "https://pinterest.com/ideas/wall-decor-renter-friendly/944888884127",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "small and cozy living room",
+          "volume": 779,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/small-and-cozy-living-room/917768653089/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "nyc studio apartments",
+          "volume": 621,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Studio apartment seed (bare 'studio apartment ideas' page had no visible count)",
+          "url": "https://www.pinterest.com/ideas/nyc-studio-apartments/942874828550/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "apartment balcony decor ideas",
+          "volume": 420,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Balcony seed; balcony is off-season in Dec",
+          "url": "https://www.pinterest.com/ideas/apartment-balcony-decor-ideas/939506775471/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "small apartment decorating christmas",
+          "volume": 409,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/small-apartment-decorating-christmas/949482166415",
+          "new_or_rising": null,
+          "prev_seen": [
+            "home-decor-trends-2026-11.json"
+          ]
+        },
+        {
+          "keyword": "cozy small entryway ideas",
+          "volume": 315,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "'entryway decor ideas' (46k in Nov) showed no count today, skipped",
+          "url": "https://pinterest.com/ideas/cozy-small-entryway-ideas/894319667604",
+          "new_or_rising": "new"
+        }
+      ],
+      "top_winners": [
+        {
+          "keyword": "small apartment aesthetic",
+          "volume": 20000,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "small outdoor entryway ideas",
+          "volume": 7000,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "bedroom ideas for small rooms",
+          "volume": 524000,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "cozy apartment living room",
+          "volume": 18600,
+          "competition": "Medium",
+          "new_or_rising": null
+        }
+      ]
+    },
+    {
+      "niche": "home organization",
+      "keywords": [
+        {
+          "keyword": "room organization",
+          "volume": 160000,
+          "competition": "Low",
+          "exact": 2,
+          "fresh": 1,
+          "filler": 2,
+          "note": "Weak generic top 10: old pins, hub boards, 2 ideas pages",
+          "url": "https://www.pinterest.com/ideas/room-organization/912226948230/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "bedroom organization",
+          "volume": 37000,
+          "competition": "Medium",
+          "exact": 6,
+          "fresh": 2,
+          "filler": 2,
+          "note": "Many exact titles but mostly old (2017-2018) pins",
+          "url": "https://www.pinterest.com/ideas/bedroom-organization/946166500541/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "apartment organization",
+          "volume": 20000,
+          "competition": "Medium",
+          "exact": 6,
+          "fresh": 3,
+          "filler": 1,
+          "note": "Lots of exact 'small apartment organization' boards, a few 2026",
+          "url": "https://www.pinterest.com/ideas/apartment-organization/959636363445/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "how to organize your room",
+          "volume": 15300,
+          "competition": "Low",
+          "exact": 0,
+          "fresh": 2,
+          "filler": 5,
+          "note": "Top 10 half ideas pages; no exact content pins",
+          "url": "https://pinterest.com/ideas/how-to-organize-your-room/934454855587",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "small apartment storage",
+          "volume": 7000,
+          "competition": "High",
+          "exact": 7,
+          "fresh": 4,
+          "filler": 1,
+          "note": "Saturated with '20-27 small apartment storage ideas' list pins incl. 2026",
+          "url": "https://www.pinterest.com/ideas/small-apartment-storage/902517574328/",
+          "new_or_rising": null,
+          "prev_seen": [
+            "google-trends-home-decor.json"
+          ]
+        },
+        {
+          "keyword": "sliding door closet organization ideas",
+          "volume": 6100,
+          "competition": "Low",
+          "exact": 2,
+          "fresh": 0,
+          "filler": 7,
+          "note": "7 of top 10 are ideas/shopping pages; exact pins are 2023 or older",
+          "url": "https://pinterest.com/ideas/sliding-door-closet-organization-ideas/942545802038",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "laundry room in garage ideas",
+          "volume": 3000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/laundry-room-in-garage-ideas/948374892551/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "storing christmas decorations",
+          "volume": 626,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Seasonal: post-holiday storage peaks late Dec-Jan",
+          "url": "https://www.pinterest.com/ideas/storing-christmas-decorations/905243349314/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "organizing small apartments",
+          "volume": 289,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/organizing-small-apartments/933677953994/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "laundry room ideas in garage",
+          "volume": 277,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/laundry-room-ideas-in-garage/900490797233/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "small apartment storage ideas space saving",
+          "volume": 266,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/small-apartment-storage-ideas-space-saving/908516182723/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "makeup storage shelves",
+          "volume": 258,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/makeup-storage-shelves/913541814089",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "garage and laundry room ideas",
+          "volume": 221,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/garage-and-laundry-room-ideas/943875846650/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "bathroom vertical storage",
+          "volume": 206,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/bathroom-vertical-storage/935419412805",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "acrylic makeup organizers",
+          "volume": 141,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/acrylic-makeup-organizers/915829331417",
+          "new_or_rising": "new"
+        }
+      ],
+      "top_winners": [
+        {
+          "keyword": "room organization",
+          "volume": 160000,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "how to organize your room",
+          "volume": 15300,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "sliding door closet organization ideas",
+          "volume": 6100,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "bedroom organization",
+          "volume": 37000,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "apartment organization",
+          "volume": 20000,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        }
+      ]
+    },
+    {
+      "niche": "fashion",
+      "keywords": [
+        {
+          "keyword": "fur coat outfit",
+          "volume": 545000,
+          "competition": "High",
+          "exact": 4,
+          "fresh": 7,
+          "filler": 2,
+          "note": "Fresh 2026 fur-coat pins dominate; editors' pick +200%",
+          "url": "https://pinterest.com/ideas/fur-coat-outfit/933673154133",
+          "growth": "+200% (Editors' Picks, Opera-Inspired Accessories)",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "brown fur coat outfit",
+          "volume": 88500,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Surfaced in fur coat outfit SERP; one Nov 2026 exact pin seen",
+          "url": "https://pinterest.com/ideas/brown-fur-coat-outfit/957874612336",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "winter 2026 outfits",
+          "volume": 52900,
+          "competition": "Medium",
+          "exact": 0,
+          "fresh": 8,
+          "filler": 1,
+          "note": "No exact titles; fresh results skew to men's outfits -> women's angle open",
+          "url": "https://pinterest.com/ideas/winter-2026-outfits/898103349841",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "winter 2026 fashion trends",
+          "volume": 42400,
+          "competition": "Medium",
+          "exact": 0,
+          "fresh": 5,
+          "filler": 4,
+          "note": "Several fresh trend-report pins (word-order variants), 4 ideas pages",
+          "url": "https://pinterest.com/ideas/winter-2026-fashion-trends/938650377158",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "office christmas party outfit",
+          "volume": 42000,
+          "competition": "Low",
+          "exact": 0,
+          "fresh": 3,
+          "filler": 3,
+          "note": "No exact-title pins; profile page + ideas pages in top 10; time-sensitive (next 2-3 weeks)",
+          "url": "https://www.pinterest.com/ideas/office-christmas-party-outfit/959292198114/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas party dress",
+          "volume": 41000,
+          "competition": "Low",
+          "exact": 2,
+          "fresh": 3,
+          "filler": 5,
+          "note": "Top 10 mostly product/shopping pins and ideas pages",
+          "url": "https://www.pinterest.com/ideas/christmas-party-dress/937917105164/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "2026 winter outfits",
+          "volume": 33800,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/2026-winter-outfits/953522176260",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "winter 2026 fashion trends women",
+          "volume": 6200,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/winter-2026-fashion-trends-women/935606101317",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "plaid skirt outfits",
+          "volume": 6000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/plaid-skirt-outfits/927759634909/",
+          "growth": "+20% (plaid skirt outfit, Editors' Picks Skirt Season)",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "fur coat outfit casual",
+          "volume": 4700,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/fur-coat-outfit-casual/946272598405",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "new years eve outfits dress",
+          "volume": 4000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/new-years-eve-outfits-dress/904900348683",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "winter fashion outfits 2026",
+          "volume": 3100,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/winter-fashion-outfits-2026/893557856163",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "all black christmas outfit",
+          "volume": 2300,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/all-black-christmas-outfit/936344207202",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "white new years eve outfit",
+          "volume": 2000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/white-new-years-eve-outfit/961865256203",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "new years eve party outfits",
+          "volume": 2000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/new-years-eve-party-outfits/955237737181",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "winter 2026 coat trends",
+          "volume": 1300,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/winter-2026-coat-trends/900915188741",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "fur coat and skirt outfit",
+          "volume": 922,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/fur-coat-and-skirt-outfit/944324991182/",
+          "new_or_rising": "new"
+        }
+      ],
+      "top_winners": [
+        {
+          "keyword": "office christmas party outfit",
+          "volume": 42000,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas party dress",
+          "volume": 41000,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "winter 2026 outfits",
+          "volume": 52900,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "winter 2026 fashion trends",
+          "volume": 42400,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        }
+      ]
+    },
+    {
+      "niche": "beauty",
+      "keywords": [
+        {
+          "keyword": "skin care routine",
+          "sub": "skincare",
+          "volume": 773000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Evergreen seed; repo had 'skincare routine' 540k (different ideas page). Not competition-checked (evergreen, known saturated).",
+          "url": "https://pinterest.com/ideas/skin-care-routine/901218983470",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "red christmas nails",
+          "sub": "nails",
+          "volume": 602000,
+          "competition": "High",
+          "exact": 6,
+          "fresh": 4,
+          "filler": 3,
+          "note": "Six exact-title pins/boards incl. listicles; fresh press-on shop pins (Glamnetic etc.)",
+          "url": "https://www.pinterest.com/ideas/red-christmas-nails/894966660186/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas makeup",
+          "sub": "makeup",
+          "volume": 344000,
+          "competition": "Medium",
+          "exact": 7,
+          "fresh": 1,
+          "filler": 0,
+          "note": "Many exact titles but almost all 2020-2023 boards/pins; only 1 fresh result -> fresh look pins can rank",
+          "url": "https://www.pinterest.com/ideas/christmas-makeup/923914470822/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "winter nails 2026",
+          "sub": "nails",
+          "volume": 173000,
+          "competition": "Medium",
+          "exact": 2,
+          "fresh": 6,
+          "filler": 4,
+          "note": "Fresh Oct-Nov 2026 pins, several are press-on/Glamnetic product pins + 1 ideas page",
+          "url": "https://www.pinterest.com/ideas/winter-nails-2026/914774338469/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "brown layered hair",
+          "sub": "hair",
+          "volume": 13000,
+          "competition": "Low",
+          "exact": 0,
+          "fresh": 1,
+          "filler": 4,
+          "note": "No exact-title content pins; 4 ideas pages in top 10. Trend 'Layered Brown Hairstyles' +3,000% MoM",
+          "url": "https://pinterest.com/ideas/brown-layered-hair/903289258447",
+          "growth": "+3,000% MoM (Layered Brown Hairstyles)",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "aesthetic christmas nails",
+          "sub": "nails",
+          "volume": 12000,
+          "competition": "Medium",
+          "exact": 2,
+          "fresh": 6,
+          "filler": 5,
+          "note": "2 ideas pages + 3 press-on shop pins; fresh Dec 2026 pins present",
+          "url": "https://www.pinterest.com/ideas/aesthetic-christmas-nails/946622129418/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "winter skincare",
+          "sub": "skincare",
+          "volume": 12000,
+          "competition": "Low",
+          "exact": 1,
+          "fresh": 2,
+          "filler": 4,
+          "note": "4 ideas pages in top 10, old boards (2019-2022); seasonal",
+          "url": "https://www.pinterest.com/ideas/winter-skincare/898075536956/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas nails 2026 trends",
+          "sub": "nails",
+          "volume": 7600,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/christmas-nails-2026-trends/950056035950",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "winter skin care routine",
+          "sub": "skincare",
+          "volume": 7000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/winter-skin-care-routine/960568892531/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "solid christmas nails",
+          "sub": "nails",
+          "volume": 3000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/solid-christmas-nails/909906766615/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas nails for teens",
+          "sub": "nails",
+          "volume": 3000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/christmas-nails-for-teens/898292734183/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "pink red christmas nails",
+          "sub": "nails",
+          "volume": 3000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/pink-red-christmas-nails/921185747878/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "long brown layered hair",
+          "sub": "hair",
+          "volume": 2000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/long-brown-layered-hair/910112627755/",
+          "growth": "+3,000% MoM (Layered Brown Hairstyles)",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "simple red christmas nail designs",
+          "sub": "nails",
+          "volume": 2000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/simple-red-christmas-nail-designs/895518893992",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "chrome red christmas nails",
+          "sub": "nails",
+          "volume": 2000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/chrome-red-christmas-nails/917377624033/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "cherry red christmas nails",
+          "sub": "nails",
+          "volume": 2000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/cherry-red-christmas-nails/949335190428/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "winter skincare routine",
+          "sub": "skincare",
+          "volume": 2000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/winter-skincare-routine/901794661240/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "chocolate brown hair layers",
+          "sub": "hair",
+          "volume": 932,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/chocolate-brown-hair-layers/898927702062/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "curly hair christmas hairstyles",
+          "sub": "hair",
+          "volume": 806,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/curly-hair-christmas-hairstyles/924742279152",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "white christmas french tip nails",
+          "sub": "nails",
+          "volume": 695,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/white-christmas-french-tip-nails/926011733000",
+          "growth": "+1,000-1,500% MoM (Festive French Tip Nails)",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "layered light brown hair",
+          "sub": "hair",
+          "volume": 637,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/layered-light-brown-hair/961279189658/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "new years eve makeup ideas glitter",
+          "sub": "makeup",
+          "volume": 560,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/new-years-eve-makeup-ideas-glitter/941792690288",
+          "new_or_rising": "new"
+        }
+      ],
+      "top_winners": [
+        {
+          "keyword": "brown layered hair",
+          "volume": 13000,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "winter skincare",
+          "volume": 12000,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas makeup",
+          "volume": 344000,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "winter nails 2026",
+          "volume": 173000,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "aesthetic christmas nails",
+          "volume": 12000,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        }
+      ]
+    },
+    {
+      "niche": "food/recipes",
+      "keywords": [
+        {
+          "keyword": "christmas appetizers",
+          "volume": 380000,
+          "competition": "High",
+          "exact": 6,
+          "fresh": 4,
+          "filler": 0,
+          "note": "Strong recipe-blog pins + boards; Pinterest newsroom: 'Christmas appetizer ideas' +1,100% YoY",
+          "url": "https://www.pinterest.com/ideas/christmas-appetizers/911152094220/",
+          "growth": "+1,100% YoY (newsroom, 'christmas appetizer ideas')",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas charcuterie board",
+          "volume": 156000,
+          "competition": "Medium",
+          "exact": 3,
+          "fresh": 4,
+          "filler": 0,
+          "note": "Fresh tree/Santa-shape boards; half of top 10 are 2022-2023 pins",
+          "url": "https://www.pinterest.com/ideas/christmas-charcuterie-board/935787574195/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas sugar cookies",
+          "volume": 71000,
+          "competition": "Medium",
+          "exact": 3,
+          "fresh": 1,
+          "filler": 0,
+          "note": "Top 10 is mostly old user boards; only 1 fresh result -> recipe pins can break in",
+          "url": "https://www.pinterest.com/ideas/christmas-sugar-cookies/939557449739/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "easy christmas dessert",
+          "volume": 12000,
+          "competition": "Medium",
+          "exact": 1,
+          "fresh": 5,
+          "filler": 0,
+          "note": "Only 1 exact title ('40+ Easy Christmas Desserts', Nov 2026); many fresh single-recipe pins",
+          "url": "https://www.pinterest.com/ideas/easy-christmas-dessert/902540914318/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas sugar cookie recipe",
+          "volume": 9000,
+          "competition": "Low",
+          "exact": 0,
+          "fresh": 4,
+          "filler": 0,
+          "note": "No exact-title pin; several results are on foreign Pinterest domains (pt/dk/co/cl)",
+          "url": "https://www.pinterest.com/ideas/christmas-sugar-cookie-recipe/899062309406/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas cookies 2026",
+          "volume": 4500,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/christmas-cookies-2026/909232589427",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "easy christmas charcuterie board",
+          "volume": 4000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Count shown on za.pinterest.com ideas page",
+          "url": "https://za.pinterest.com/ideas/easy-christmas-charcuterie-board/947877496420/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "traditional christmas desserts",
+          "volume": 3000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/traditional-christmas-desserts/911390077673/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "cream cheese christmas cookies",
+          "volume": 1000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/cream-cheese-christmas-cookies/949583726524/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas friends dinner",
+          "volume": 801,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/christmas-friends-dinner/895782622646/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "mini christmas sugar cookies",
+          "volume": 469,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/mini-christmas-sugar-cookies/904583760865/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "spiked hot chocolate bar",
+          "volume": 347,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/spiked-hot-chocolate-bar/952416637642/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas crackle recipe",
+          "volume": 304,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/christmas-crackle-recipe/910671761666/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "fun christmas eve dinner ideas families",
+          "volume": 223,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/fun-christmas-eve-dinner-ideas-families/921528906671/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas wreath charcuterie board ideas",
+          "volume": 179,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/christmas-wreath-charcuterie-board-ideas/914878714728",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas party platter ideas",
+          "volume": 167,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/christmas-party-platter-ideas/895836581842",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas eve family dinner",
+          "volume": 159,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/christmas-eve-family-dinner/938447961646/",
+          "new_or_rising": "new"
+        }
+      ],
+      "top_winners": [
+        {
+          "keyword": "christmas sugar cookie recipe",
+          "volume": 9000,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas charcuterie board",
+          "volume": 156000,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas sugar cookies",
+          "volume": 71000,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "easy christmas dessert",
+          "volume": 12000,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        }
+      ]
+    },
+    {
+      "niche": "DIY & crafts",
+      "keywords": [
+        {
+          "keyword": "salt dough ornaments",
+          "volume": 195000,
+          "competition": "Medium",
+          "exact": 5,
+          "fresh": 1,
+          "filler": 0,
+          "note": "Exact titles exist but nearly all 2017-2025; only 1 fresh 2026 pin (paw print)",
+          "url": "https://www.pinterest.com/ideas/salt-dough-ornaments/932499162543/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas crafts to sell",
+          "volume": 51000,
+          "competition": "High",
+          "exact": 5,
+          "fresh": 2,
+          "filler": 0,
+          "note": "Several big '55/100 crafts to sell' listicles + boards; 2026-dated listicles already live",
+          "url": "https://www.pinterest.com/ideas/christmas-crafts-to-sell/906375686620/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "diy christmas ornaments 2026",
+          "volume": 2300,
+          "competition": "Medium",
+          "exact": 2,
+          "fresh": 7,
+          "filler": 0,
+          "note": "Very fresh SERP (Sep-Nov 2026 pins) but only 2 exact titles",
+          "url": "https://pinterest.com/ideas/diy-christmas-ornaments-2026/897354590818",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "pinterest christmas crafts",
+          "volume": 561,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/pinterest-christmas-crafts/960579050416",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "saltdough tree ornaments",
+          "volume": 385,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/saltdough-tree-ornaments/910515089917/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas market crafts to sell",
+          "volume": 267,
+          "competition": "Low",
+          "exact": 0,
+          "fresh": 4,
+          "filler": 1,
+          "note": "No exact-title pin; results are generic 'crafts to sell' listicles",
+          "url": "https://www.pinterest.com/ideas/christmas-market-crafts-to-sell/907277722858/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "gingerbread cottage house",
+          "volume": 259,
+          "competition": "Low",
+          "exact": 2,
+          "fresh": 2,
+          "filler": 2,
+          "note": "Top 10 polluted by old Martha's Vineyard cottage pins; 2 ideas pages",
+          "url": "https://pinterest.com/ideas/gingerbread-cottage-house/929625276914",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "handprint ornaments salt dough",
+          "volume": 235,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Count from ca.pinterest.com",
+          "url": "https://ca.pinterest.com/ideas/handprint-ornaments-salt-dough/921086850255/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "salt dough ornaments no bake",
+          "volume": 182,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Count from in.pinterest.com",
+          "url": "https://in.pinterest.com/ideas/salt-dough-ornaments-no-bake/900223418108/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "easy christmas crafts to sell diy ideas",
+          "volume": 157,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/easy-christmas-crafts-to-sell-diy-ideas/934754891967/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "dried orange garland aesthetic",
+          "volume": 132,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/dried-orange-garland-aesthetic/927527270675/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "high end christmas crafts",
+          "volume": 94,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/high-end-christmas-crafts/930366984212/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "wooden handprint ornament",
+          "volume": 81,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/wooden-handprint-ornament/912930834958/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "handprint christmas decorations",
+          "volume": 70,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/handprint-christmas-decorations/949195903527/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "diy red and white christmas ornaments",
+          "volume": 58,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/diy-red-and-white-christmas-ornaments/954876368367",
+          "new_or_rising": "new"
+        }
+      ],
+      "top_winners": [
+        {
+          "keyword": "christmas market crafts to sell",
+          "volume": 267,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "gingerbread cottage house",
+          "volume": 259,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "salt dough ornaments",
+          "volume": 195000,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "diy christmas ornaments 2026",
+          "volume": 2300,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        }
+      ]
+    },
+    {
+      "niche": "wedding",
+      "keywords": [
+        {
+          "keyword": "wedding dress ideas",
+          "volume": 151000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Broad evergreen head term; not competition-checked",
+          "url": "https://www.pinterest.com/ideas/wedding-dress-ideas/908442370825/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "unique wedding ideas",
+          "volume": 140000,
+          "competition": "Medium",
+          "exact": 3,
+          "fresh": 0,
+          "filler": 1,
+          "note": "Exact-title boards (Bridal Musings 900+ pins, 140-pin planner board) but no fresh 2026 pins; boards are old",
+          "url": "https://www.pinterest.com/ideas/unique-wedding-ideas/945316061545/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "weddings",
+          "volume": 133000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Category hub; too broad to target",
+          "url": "https://pinterest.com/ideas/weddings/903260720461",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "bridesmaid hairstyles half up half down",
+          "volume": 88000,
+          "competition": "Low",
+          "exact": 0,
+          "fresh": 0,
+          "filler": 3,
+          "note": "Top 10 = older half-up boards (2022-2024) and 3 ideas pages; no exact-title 2026 pin",
+          "url": "https://www.pinterest.com/ideas/bridesmaid-hairstyles-half-up-half-down/939004581311/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "winter wedding guest dress",
+          "volume": 55000,
+          "competition": "Medium",
+          "exact": 4,
+          "fresh": 2,
+          "filler": 2,
+          "note": "Petal & Pup brand board + Nov 2026 guide pin + '2027' list pin; seasonal peak Dec-Jan",
+          "url": "https://www.pinterest.com/ideas/winter-wedding-guest-dress/954064048519/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "2026 wedding dress",
+          "volume": 28000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Year-specific; demand will shift to 2027 wedding dress",
+          "url": "https://pinterest.com/ideas/2026-wedding-dress/947418726005",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "wedding 2026",
+          "volume": 28000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Year-specific",
+          "url": "https://pinterest.com/ideas/wedding-2026/922774761570",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "2027 wedding trends",
+          "volume": 27400,
+          "competition": "High",
+          "exact": 3,
+          "fresh": 5,
+          "filler": 2,
+          "note": "Rising forward-looking term; already 4-5 fresh Oct-Nov 2026 list pins (destination, bridal style, 16 unique trends)",
+          "url": "https://pinterest.com/ideas/2027-wedding-trends/907490185482",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "wedding guest outfit winter",
+          "volume": 20000,
+          "competition": "Low",
+          "exact": 0,
+          "fresh": 1,
+          "filler": 4,
+          "note": "Results are 'winter wedding guest dress' variants + 4 ideas/shopping pages; no exact 'outfit' title",
+          "url": "https://www.pinterest.com/ideas/wedding-guest-outfit-winter/935988531296/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "winter wedding outfits",
+          "volume": 12000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Seasonal; not competition-checked",
+          "url": "https://www.pinterest.com/ideas/winter-wedding-outfits/954708578751/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "elegant winter wedding",
+          "volume": 9000,
+          "competition": "Medium",
+          "exact": 0,
+          "fresh": 2,
+          "filler": 0,
+          "note": "No exact title, but strong vendor boards (Perfect Palette, CV Linens, Kate Aspen) fill top 10",
+          "url": "https://www.pinterest.com/ideas/elegant-winter-wedding/912222951361/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "bridesmaid hair medium length",
+          "volume": 8000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Not competition-checked",
+          "url": "https://pinterest.com/ideas/bridesmaid-hair-medium-length/922630589609",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "indoor wedding reception decorations",
+          "volume": 5000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Winter-season venue angle",
+          "url": "https://www.pinterest.com/ideas/indoor-wedding-reception-decorations/914318440336/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "short hair bridesmaid",
+          "volume": 4000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Not competition-checked",
+          "url": "https://pinterest.com/ideas/short-hair-bridesmaid/928605074696",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "indoor winter wedding",
+          "volume": 3000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Seasonal",
+          "url": "https://www.pinterest.com/ideas/indoor-winter-wedding/940901467062/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "snow wedding photos",
+          "volume": 2000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Seasonal",
+          "url": "https://pinterest.com/ideas/snow-wedding-photos/918879853231",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas winter wedding",
+          "volume": 1000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "December-seasonal",
+          "url": "https://www.pinterest.com/ideas/christmas-winter-wedding/930909113300/",
+          "new_or_rising": "new"
+        }
+      ],
+      "top_winners": [
+        {
+          "keyword": "bridesmaid hairstyles half up half down",
+          "volume": 88000,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "wedding guest outfit winter",
+          "volume": 20000,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "unique wedding ideas",
+          "volume": 140000,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "winter wedding guest dress",
+          "volume": 55000,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "elegant winter wedding",
+          "volume": 9000,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        }
+      ]
+    },
+    {
+      "niche": "fitness/wellness",
+      "keywords": [
+        {
+          "keyword": "pilates at home",
+          "volume": 53000,
+          "competition": "Medium",
+          "exact": 4,
+          "fresh": 0,
+          "filler": 2,
+          "note": "Several exact-ish 'At-Home Pilates' pins/boards but all 2023-2025; no 2026 pin in top 10 — fresh content can rank",
+          "url": "https://www.pinterest.com/ideas/pilates-at-home/927949200436/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "gym women",
+          "volume": 50000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Broad/aesthetic term; not competition-checked",
+          "url": "https://www.pinterest.com/ideas/gym-women/951837276099/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "weekly workout plans",
+          "volume": 31000,
+          "competition": "Medium",
+          "exact": 5,
+          "fresh": 2,
+          "filler": 3,
+          "note": "Many exact-title boards (mostly 2020-2022) + one Sep 2026 '7-Day Weekly Workout Plan' pin; strong New Year ramp",
+          "url": "https://pinterest.com/ideas/weekly-workout-plans/907260136461",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "at home pilates workout",
+          "volume": 16000,
+          "competition": "Low",
+          "exact": 2,
+          "fresh": 0,
+          "filler": 4,
+          "note": "Count seen on ch.pinterest.com ideas page; top 10 is 4 ideas pages + old pins/boards; no 2026 pins",
+          "url": "https://ch.pinterest.com/ideas/at-home-pilates-workout/944872395931/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "yoga exercises",
+          "volume": 8000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Not competition-checked",
+          "url": "https://www.pinterest.com/ideas/yoga-exercises/925920015129/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "beginner pilates at home",
+          "volume": 5000,
+          "competition": "Medium",
+          "exact": 2,
+          "fresh": 3,
+          "filler": 2,
+          "note": "Fresh Nov 2026 and Feb 2026 beginner pilates pins already ranking",
+          "url": "https://www.pinterest.com/ideas/beginner-pilates-at-home/907978846314/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "calisthenics workout plan 30 day",
+          "volume": 2900,
+          "competition": "High",
+          "exact": 4,
+          "fresh": 4,
+          "filler": 4,
+          "note": "Crowded with fresh 2026 '30 day calisthenics for women' pins + Etsy printables",
+          "url": "https://pinterest.com/ideas/calisthenics-workout-plan-30-day/907482377461",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "youtube workout plan",
+          "volume": 1000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Not checked",
+          "url": "https://www.pinterest.com/ideas/youtube-workout-plan/929193752633/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "free 28 day wall pilates workout",
+          "volume": 991,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Wall pilates long-tail; freebie intent",
+          "url": "https://pinterest.com/ideas/free-28-day-wall-pilates-workout/919776266657",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "mental wellness tips",
+          "volume": 748,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Wellness",
+          "url": "https://www.pinterest.com/ideas/mental-wellness-tips/944717626553/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "full body workout at gym for women",
+          "volume": 708,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/full-body-workout-at-gym-for-women/895022024156/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "5x5 workout",
+          "volume": 660,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/5x5-workout/928739193429",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "wall pilates workout plan free printable",
+          "volume": 488,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Printable/lead-magnet angle",
+          "url": "https://pinterest.com/ideas/wall-pilates-workout-plan-free-printable/894519735897",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "5 days gym workout plan",
+          "volume": 412,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/5-days-gym-workout-plan/894538655840",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "new years habits",
+          "volume": 290,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Seasonal (New Year) — expect growth into January",
+          "url": "https://www.pinterest.com/ideas/new-years-habits/903504039522/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "beginner yoga stretches",
+          "volume": 285,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/beginner-yoga-stretches/907169615183/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "how to reset for the new year",
+          "volume": 114,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Seasonal; fresh 'Reset before 2027' pins appearing",
+          "url": "https://pinterest.com/ideas/how-to-reset-for-the-new-year/932690913312",
+          "new_or_rising": "new"
+        }
+      ],
+      "top_winners": [
+        {
+          "keyword": "at home pilates workout",
+          "volume": 16000,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "pilates at home",
+          "volume": 53000,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "weekly workout plans",
+          "volume": 31000,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "beginner pilates at home",
+          "volume": 5000,
+          "competition": "Medium",
+          "new_or_rising": "new"
+        }
+      ]
+    },
+    {
+      "niche": "gift ideas",
+      "keywords": [
+        {
+          "keyword": "christmas wishlist",
+          "volume": 2000000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Huge seasonal head term (2m); mostly personal wishlist intent; not competition-checked",
+          "url": "https://www.pinterest.com/ideas/christmas-wishlist/938143552341/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "gift ideas for boyfriend",
+          "volume": 759000,
+          "competition": "Low",
+          "exact": 0,
+          "fresh": 0,
+          "filler": 3,
+          "note": "Top 10 = old boards (2017-2025), Valentine's pins and 3 ideas/shopping pages; no fresh 2026 Christmas pin for exact phrase",
+          "url": "https://www.pinterest.com/ideas/gift-ideas-for-boyfriend/909856300440/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "men gifts",
+          "volume": 61000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Not competition-checked",
+          "url": "https://www.pinterest.com/ideas/men-gifts/928877797072/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "stocking stuffer ideas",
+          "volume": 55000,
+          "competition": "Low",
+          "exact": 2,
+          "fresh": 2,
+          "filler": 1,
+          "note": "Top 10 mostly old boards (2017-2021); 2 fresh Nov 2026 'for her' pins; peak window now through Dec 24",
+          "url": "https://www.pinterest.com/ideas/stocking-stuffer-ideas/920052235367/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "sentimental gifts for boyfriend",
+          "volume": 54000,
+          "competition": "Low",
+          "exact": 1,
+          "fresh": 0,
+          "filler": 4,
+          "note": "Only exact pin is from 2019; ideas/shopping pages fill top 10 (an earlier search showed 56k)",
+          "url": "https://www.pinterest.com/ideas/sentimental-gifts-for-boyfriend/938673325229/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "gifts for mom christmas",
+          "volume": 21800,
+          "competition": "High",
+          "exact": 5,
+          "fresh": 3,
+          "filler": 4,
+          "note": "Several fresh Nov 2026 'Christmas gifts for mom' list pins (10/31+/45+ ideas)",
+          "url": "https://pinterest.com/ideas/gifts-for-mom-christmas/947238764516",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "thoughtful gifts for him",
+          "volume": 4000,
+          "competition": "Low",
+          "exact": 0,
+          "fresh": 1,
+          "filler": 2,
+          "note": "No exact title; boards and Valentine's pins; open for a Christmas-angle list pin",
+          "url": "https://www.pinterest.com/ideas/thoughtful-gifts-for-him/908767674166/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "men gift ideas aesthetic",
+          "volume": 3000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Not checked",
+          "url": "https://www.pinterest.com/ideas/men-gift-ideas-aesthetic/948501527450/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "best gifts for her",
+          "volume": 1000,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Not checked",
+          "url": "https://www.pinterest.com/ideas/best-gifts-for-her/947621325377/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "inexpensive stocking stuffers",
+          "volume": 724,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "Budget angle",
+          "url": "https://www.pinterest.com/ideas/inexpensive-stocking-stuffers/900853844853/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "vintage christmas gift ideas",
+          "volume": 422,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/vintage-christmas-gift-ideas/905930157297",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "christmas gift guide for him",
+          "volume": 307,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://www.pinterest.com/ideas/christmas-gift-guide-for-him/922972578626/",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "2026 christmas gift trends",
+          "volume": 306,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/2026-christmas-gift-trends/900890579173",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "thrifty christmas gifts",
+          "volume": 268,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/thrifty-christmas-gifts/954015793917",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "traditional stocking stuffers",
+          "volume": 187,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/traditional-stocking-stuffers/945491863355",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "under 50 christmas gifts",
+          "volume": 151,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/under-50-christmas-gifts/894141680967",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "presents for him christmas",
+          "volume": 148,
+          "competition": null,
+          "exact": null,
+          "fresh": null,
+          "filler": null,
+          "note": "",
+          "url": "https://pinterest.com/ideas/presents-for-him-christmas/941162382685",
+          "new_or_rising": "new"
+        }
+      ],
+      "top_winners": [
+        {
+          "keyword": "gift ideas for boyfriend",
+          "volume": 759000,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "stocking stuffer ideas",
+          "volume": 55000,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "sentimental gifts for boyfriend",
+          "volume": 54000,
+          "competition": "Low",
+          "new_or_rising": "new"
+        },
+        {
+          "keyword": "thoughtful gifts for him",
+          "volume": 4000,
+          "competition": "Low",
+          "new_or_rising": "new"
+        }
+      ]
+    }
+  ],
+  "top_winners_all": [
+    {
+      "keyword": "gift ideas for boyfriend",
+      "volume": 759000,
+      "competition": "Low",
+      "new_or_rising": "new",
+      "niche": "gift ideas"
+    },
+    {
+      "keyword": "bedroom ideas for small rooms",
+      "volume": 524000,
+      "competition": "Medium",
+      "new_or_rising": "new",
+      "niche": "home decor"
+    },
+    {
+      "keyword": "christmas makeup",
+      "volume": 344000,
+      "competition": "Medium",
+      "new_or_rising": "new",
+      "niche": "beauty"
+    },
+    {
+      "keyword": "salt dough ornaments",
+      "volume": 195000,
+      "competition": "Medium",
+      "new_or_rising": "new",
+      "niche": "DIY & crafts"
+    },
+    {
+      "keyword": "winter nails 2026",
+      "volume": 173000,
+      "competition": "Medium",
+      "new_or_rising": "new",
+      "niche": "beauty"
+    },
+    {
+      "keyword": "room organization",
+      "volume": 160000,
+      "competition": "Low",
+      "new_or_rising": "new",
+      "niche": "home organization"
+    },
+    {
+      "keyword": "christmas charcuterie board",
+      "volume": 156000,
+      "competition": "Medium",
+      "new_or_rising": "new",
+      "niche": "food/recipes"
+    },
+    {
+      "keyword": "unique wedding ideas",
+      "volume": 140000,
+      "competition": "Medium",
+      "new_or_rising": "new",
+      "niche": "wedding"
+    },
+    {
+      "keyword": "bridesmaid hairstyles half up half down",
+      "volume": 88000,
+      "competition": "Low",
+      "new_or_rising": "new",
+      "niche": "wedding"
+    },
+    {
+      "keyword": "christmas sugar cookies",
+      "volume": 71000,
+      "competition": "Medium",
+      "new_or_rising": "new",
+      "niche": "food/recipes"
+    },
+    {
+      "keyword": "winter wedding guest dress",
+      "volume": 55000,
+      "competition": "Medium",
+      "new_or_rising": "new",
+      "niche": "wedding"
+    },
+    {
+      "keyword": "stocking stuffer ideas",
+      "volume": 55000,
+      "competition": "Low",
+      "new_or_rising": "new",
+      "niche": "gift ideas"
+    },
+    {
+      "keyword": "sentimental gifts for boyfriend",
+      "volume": 54000,
+      "competition": "Low",
+      "new_or_rising": "new",
+      "niche": "gift ideas"
+    },
+    {
+      "keyword": "pilates at home",
+      "volume": 53000,
+      "competition": "Medium",
+      "new_or_rising": "new",
+      "niche": "fitness/wellness"
+    },
+    {
+      "keyword": "winter 2026 outfits",
+      "volume": 52900,
+      "competition": "Medium",
+      "new_or_rising": "new",
+      "niche": "fashion"
+    },
+    {
+      "keyword": "winter 2026 fashion trends",
+      "volume": 42400,
+      "competition": "Medium",
+      "new_or_rising": "new",
+      "niche": "fashion"
+    },
+    {
+      "keyword": "office christmas party outfit",
+      "volume": 42000,
+      "competition": "Low",
+      "new_or_rising": "new",
+      "niche": "fashion"
+    },
+    {
+      "keyword": "christmas party dress",
+      "volume": 41000,
+      "competition": "Low",
+      "new_or_rising": "new",
+      "niche": "fashion"
+    },
+    {
+      "keyword": "bedroom organization",
+      "volume": 37000,
+      "competition": "Medium",
+      "new_or_rising": "new",
+      "niche": "home organization"
+    },
+    {
+      "keyword": "weekly workout plans",
+      "volume": 31000,
+      "competition": "Medium",
+      "new_or_rising": "new",
+      "niche": "fitness/wellness"
+    }
+  ]
+}
