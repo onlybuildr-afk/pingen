@@ -1,0 +1,1514 @@
+{
+ "meta": {
+  "pulled": "2026-12-11",
+  "market": "US",
+  "method": "Volume = Pinterest 'people searched this' (Pinterest-rounded) from pinterest.com/ideas pages via TinyFish search (US); only counts visible on a page are used. Growth from trends.pinterest.com logged-out view. Competition checked for ~5 top keywords per niche: top-10 results of site:pinterest.com search; exact = titles containing the exact phrase, fresh = dated 2026, filler = ideas/shopping placeholder pages. Rated Low/Medium/High by hand. Unchecked keywords have competition null.",
+  "caveats": [
+   "Home organization head terms (laundry, garage, bathroom closet, small apartment) carry volumes from home-organization-keywords-2026-11.json (pulled 2026-11-24); today's SERPs did not expose a count. Marked volume_source=prior.",
+   "Pantry competition was checked on 'pantry organization ideas' (no count seen today).",
+   "Keywords seen with no visible count (e.g. new year's eve appetizers, 2027 wedding trends, new year goals 2027) were skipped.",
+   "No earlier keywords-daily file existed; new_or_rising compares against all earlier repo JSON files."
+  ],
+  "trend_signals": [
+   {
+    "trend": "Baby Girl Style",
+    "growth": "+10,001% MoM",
+    "category": "Fashion"
+   },
+   {
+    "trend": "Neckline and Shoulder Jewelry",
+    "growth": "+10,001% MoM",
+    "category": "Fashion"
+   },
+   {
+    "trend": "Layered Brown Hairstyles",
+    "growth": "+3,000% MoM",
+    "category": "Beauty"
+   },
+   {
+    "trend": "Kid-Friendly Christmas Crafts",
+    "growth": "+2,000% MoM",
+    "category": "DIY & Crafts"
+   },
+   {
+    "trend": "Festive French Tip Nails",
+    "growth": "+1,000% MoM",
+    "category": "Beauty"
+   }
+  ]
+ },
+ "home decor": {
+  "keywords": [
+   {
+    "keyword": "apartment design",
+    "volume": 107000,
+    "competition": "Medium",
+    "exact": 3,
+    "fresh": 4,
+    "filler": 2,
+    "note": "Several fresh 2026 dedicated pins; plus old boards and a topics page.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "small cozy bedroom",
+    "volume": 17800,
+    "competition": "Low",
+    "exact": 1,
+    "fresh": 2,
+    "filler": 3,
+    "note": "Only 8 results; ideas pages and old boards dominate.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "renter friendly wallpaper",
+    "volume": 4900,
+    "competition": "High",
+    "exact": 7,
+    "fresh": 1,
+    "filler": 2,
+    "note": "Most titles match exactly; brand boards (Peel & Paper) and many dedicated pins.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "interior design small apartment",
+    "volume": 3000,
+    "competition": "Medium",
+    "exact": 1,
+    "fresh": 4,
+    "filler": 1,
+    "note": "Few exact titles but several fresh 2026 pins and boards.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "400 sq ft studio apartment ideas",
+    "volume": 2000,
+    "competition": "Low",
+    "exact": 1,
+    "fresh": 0,
+    "filler": 6,
+    "note": "Dominated by ideas placeholders; no fresh results.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "ikea small bedroom",
+    "volume": 2000,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "cosy small apartment",
+    "volume": 986,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "wall decor renter friendly",
+    "volume": 931,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "nyc studio apartments",
+    "volume": 621,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "300 sq ft studio apartment",
+    "volume": 567,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "dubai studio apartment ideas",
+    "volume": 517,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "small neutral bedroom ideas",
+    "volume": 403,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "small apartment decorating ideas on a budget",
+    "volume": 285,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "one bedroom apartment decorating ideas",
+    "volume": 269,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "renter friendly whimsical decor",
+    "volume": 244,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "280 sq ft studio apartment ideas",
+    "volume": 116,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "475 sq ft studio apartment ideas",
+    "volume": 110,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "bedroom wall decor rental friendly",
+    "volume": 100,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas entryway bench decor",
+    "volume": 84,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas small entryway decor",
+    "volume": 73,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "white christmas entryway decor",
+    "volume": 64,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   }
+  ],
+  "top_winners": [
+   {
+    "keyword": "apartment design",
+    "volume": 107000,
+    "competition": "Medium"
+   },
+   {
+    "keyword": "small cozy bedroom",
+    "volume": 17800,
+    "competition": "Low"
+   },
+   {
+    "keyword": "interior design small apartment",
+    "volume": 3000,
+    "competition": "Medium"
+   },
+   {
+    "keyword": "400 sq ft studio apartment ideas",
+    "volume": 2000,
+    "competition": "Low"
+   }
+  ]
+ },
+ "home organization": {
+  "keywords": [
+   {
+    "keyword": "laundry room organization",
+    "volume": 181000,
+    "competition": "High",
+    "exact": 6,
+    "fresh": 4,
+    "filler": 0,
+    "note": "Many exact-title boards and fresh 2026 boards/pins.",
+    "url": null,
+    "new_or_rising": false,
+    "volume_source": "prior (2026-11-24 file)"
+   },
+   {
+    "keyword": "garage organization ideas",
+    "volume": 262000,
+    "competition": "High",
+    "exact": 4,
+    "fresh": 8,
+    "filler": 0,
+    "note": "Mostly 2026 boards and fresh dedicated pins.",
+    "url": null,
+    "new_or_rising": false,
+    "volume_source": "prior (2026-11-24 file)"
+   },
+   {
+    "keyword": "bathroom closet organization",
+    "volume": 35000,
+    "competition": "Medium",
+    "exact": 1,
+    "fresh": 4,
+    "filler": 0,
+    "note": "Few exact titles, several 2026 boards.",
+    "url": null,
+    "new_or_rising": false,
+    "volume_source": "prior (2026-11-24 file)"
+   },
+   {
+    "keyword": "small apartment organization",
+    "volume": 9000,
+    "competition": "High",
+    "exact": 4,
+    "fresh": 2,
+    "filler": 3,
+    "note": "Four exact titles, three ideas pages.",
+    "url": null,
+    "new_or_rising": false,
+    "volume_source": "prior (2026-11-24 file)"
+   },
+   {
+    "keyword": "aesthetic kitchen organization ideas",
+    "volume": 299,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "mini pantry organization",
+    "volume": 200,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "before and after laundry room",
+    "volume": 144,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "pass through laundry room to garage",
+    "volume": 69,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   }
+  ],
+  "top_winners": [
+   {
+    "keyword": "bathroom closet organization",
+    "volume": 35000,
+    "competition": "Medium"
+   }
+  ]
+ },
+ "fashion": {
+  "keywords": [
+   {
+    "keyword": "office christmas party outfit",
+    "volume": 44000,
+    "competition": "Low",
+    "exact": 1,
+    "fresh": 2,
+    "filler": 6,
+    "note": "Mostly ideas-page placeholders.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "work holiday party outfit",
+    "volume": 42000,
+    "competition": "Medium",
+    "exact": 1,
+    "fresh": 3,
+    "filler": 1,
+    "note": "Three fresh 2026 pins; one exact title.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas party dress",
+    "volume": 41000,
+    "competition": "Medium",
+    "exact": 5,
+    "fresh": 2,
+    "filler": 5,
+    "note": "Exact titles mostly ideas/shopping placeholders.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "formal winter outfits",
+    "volume": 25000,
+    "competition": "Low",
+    "exact": 2,
+    "fresh": 0,
+    "filler": 3,
+    "note": "Only 7 results, none fresh.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas night out outfit",
+    "volume": 16000,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "new years eve outfits dress",
+    "volume": 4000,
+    "competition": "Low",
+    "exact": 1,
+    "fresh": 2,
+    "filler": 4,
+    "note": "Mostly ideas-page placeholders.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "white new years eve outfit",
+    "volume": 2000,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "new years eve party outfits",
+    "volume": 2000,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas party outfits 2025",
+    "volume": 1000,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "new years eve outfits black dress",
+    "volume": 736,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "new years eve outfits sparkle",
+    "volume": 668,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "office winter wear women",
+    "volume": 389,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "winter office outfits women boots",
+    "volume": 328,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "new years eve outfits baddie party",
+    "volume": 295,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "aesthetic christmas party outfits",
+    "volume": 255,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "canada winter work outfit",
+    "volume": 132,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   }
+  ],
+  "top_winners": [
+   {
+    "keyword": "office christmas party outfit",
+    "volume": 44000,
+    "competition": "Low"
+   },
+   {
+    "keyword": "work holiday party outfit",
+    "volume": 42000,
+    "competition": "Medium"
+   },
+   {
+    "keyword": "christmas party dress",
+    "volume": 41000,
+    "competition": "Medium"
+   },
+   {
+    "keyword": "formal winter outfits",
+    "volume": 25000,
+    "competition": "Low"
+   },
+   {
+    "keyword": "new years eve outfits dress",
+    "volume": 4000,
+    "competition": "Low"
+   }
+  ]
+ },
+ "beauty": {
+  "keywords": [
+   {
+    "keyword": "christmas nails 2025",
+    "volume": 149000,
+    "competition": "High",
+    "exact": 2,
+    "fresh": 5,
+    "filler": 1,
+    "note": "Many fresh dedicated nail pins plus large boards.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "brown layered hair",
+    "volume": 12000,
+    "competition": "Low",
+    "exact": 3,
+    "fresh": 1,
+    "filler": 6,
+    "note": "Ideas-page placeholders dominate. | Pinterest Trends: Layered Brown Hairstyles +3,000% MoM",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "winter skincare",
+    "volume": 12000,
+    "competition": "Medium",
+    "exact": 4,
+    "fresh": 3,
+    "filler": 5,
+    "note": "Four exact titles; ideas pages prominent.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "brown hair with layers",
+    "volume": 11000,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "french tip nails christmas",
+    "volume": 9000,
+    "competition": "High",
+    "exact": 2,
+    "fresh": 5,
+    "filler": 3,
+    "note": "Five fresh 2026 pins (press-on sellers). | Pinterest Trends: Festive French Tip Nails +1,000% MoM",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "snowflake french tip nails",
+    "volume": 2900,
+    "competition": "Medium",
+    "exact": 3,
+    "fresh": 4,
+    "filler": 3,
+    "note": "Four fresh Nov-Dec 2026 pins.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas nails red french",
+    "volume": 2400,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "french tips christmas nails",
+    "volume": 2000,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "winter skincare routine",
+    "volume": 2000,
+    "competition": "Medium",
+    "exact": 3,
+    "fresh": 3,
+    "filler": 5,
+    "note": "Dedicated Nov 2026 pins rank at top.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "medium length christmas nails",
+    "volume": 2000,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "medium brown hair with layers",
+    "volume": 976,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "white christmas french tip nails",
+    "volume": 695,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "hair colors for cool winter",
+    "volume": 687,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas french tip nails almond",
+    "volume": 469,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas green french tip nails",
+    "volume": 417,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "short brown hair with bangs and layers",
+    "volume": 344,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "haircut ideas for brown hair",
+    "volume": 339,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "long layered brown hair with highlights",
+    "volume": 316,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "honey brown layered hair",
+    "volume": 286,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "face framing layers dark brown hair",
+    "volume": 256,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "french tip nails christmas simple",
+    "volume": 191,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "winter skin care routine for oily skin",
+    "volume": 190,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   }
+  ],
+  "top_winners": [
+   {
+    "keyword": "brown layered hair",
+    "volume": 12000,
+    "competition": "Low"
+   },
+   {
+    "keyword": "winter skincare",
+    "volume": 12000,
+    "competition": "Medium"
+   },
+   {
+    "keyword": "snowflake french tip nails",
+    "volume": 2900,
+    "competition": "Medium"
+   },
+   {
+    "keyword": "winter skincare routine",
+    "volume": 2000,
+    "competition": "Medium"
+   }
+  ]
+ },
+ "food/recipes": {
+  "keywords": [
+   {
+    "keyword": "christmas cookies aesthetic",
+    "volume": 13000,
+    "competition": "Medium",
+    "exact": 3,
+    "fresh": 5,
+    "filler": 1,
+    "note": "Mixed old/new; several fresh Nov 2026 pins.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "unique christmas cookies",
+    "volume": 11000,
+    "competition": "Medium",
+    "exact": 0,
+    "fresh": 6,
+    "filler": 0,
+    "note": "Near-exact only; many fresh Oct-Nov 2026 pins.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas cookies 2026",
+    "volume": 4500,
+    "competition": "High",
+    "exact": 0,
+    "fresh": 6,
+    "filler": 0,
+    "note": "Big brand boards plus dedicated 2026 pins.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas cookie inspo",
+    "volume": 3100,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "vintage christmas cookies",
+    "volume": 2000,
+    "competition": "Medium",
+    "exact": 2,
+    "fresh": 2,
+    "filler": 1,
+    "note": "Mostly 2014-2024 pins.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas cookie assortment",
+    "volume": 273,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "plaid christmas cookies",
+    "volume": 232,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "new year's eve food spread",
+    "volume": 141,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas cookie day ideas",
+    "volume": 67,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "mini christmas twix cookies",
+    "volume": 66,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas shortbread cookies with icing",
+    "volume": 38,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   }
+  ],
+  "top_winners": [
+   {
+    "keyword": "christmas cookies aesthetic",
+    "volume": 13000,
+    "competition": "Medium"
+   },
+   {
+    "keyword": "unique christmas cookies",
+    "volume": 11000,
+    "competition": "Medium"
+   },
+   {
+    "keyword": "vintage christmas cookies",
+    "volume": 2000,
+    "competition": "Medium"
+   }
+  ]
+ },
+ "diy & crafts": {
+  "keywords": [
+   {
+    "keyword": "mistletoes footprint craft",
+    "volume": 28500,
+    "competition": "High",
+    "exact": 5,
+    "fresh": 1,
+    "filler": 2,
+    "note": "Many exact-title pins, mostly 2018-2023.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "cheap christmas crafts for kids",
+    "volume": 670,
+    "competition": "Low",
+    "exact": 0,
+    "fresh": 2,
+    "filler": 0,
+    "note": "No exact titles; two 2026 pins.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "kid friendly christmas crafts",
+    "volume": 314,
+    "competition": "Low",
+    "exact": 0,
+    "fresh": 1,
+    "filler": 0,
+    "note": "No exact titles; big generic boards. | Pinterest Trends: Kid-Friendly Christmas Crafts +2,000% MoM",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas crafts for kids 5-7",
+    "volume": 69,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas crafts for kids 8-12",
+    "volume": 37,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "santa windsock craft",
+    "volume": 15,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   }
+  ],
+  "top_winners": [
+   {
+    "keyword": "cheap christmas crafts for kids",
+    "volume": 670,
+    "competition": "Low"
+   },
+   {
+    "keyword": "kid friendly christmas crafts",
+    "volume": 314,
+    "competition": "Low"
+   }
+  ]
+ },
+ "wedding": {
+  "keywords": [
+   {
+    "keyword": "wedding 2027 ideas",
+    "volume": 1000,
+    "competition": "Low",
+    "exact": 1,
+    "fresh": 2,
+    "filler": 4,
+    "note": "Ideas pages dominate.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "fall 2027 wedding",
+    "volume": 395,
+    "competition": "Low",
+    "exact": 2,
+    "fresh": 4,
+    "filler": 5,
+    "note": "Mostly ideas placeholders.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "may 2027 wedding",
+    "volume": 174,
+    "competition": "Low",
+    "exact": 4,
+    "fresh": 1,
+    "filler": 8,
+    "note": "Exact titles are mostly ideas pages.",
+    "url": null,
+    "new_or_rising": true
+   }
+  ],
+  "top_winners": [
+   {
+    "keyword": "wedding 2027 ideas",
+    "volume": 1000,
+    "competition": "Low"
+   },
+   {
+    "keyword": "fall 2027 wedding",
+    "volume": 395,
+    "competition": "Low"
+   }
+  ]
+ },
+ "fitness/wellness": {
+  "keywords": [
+   {
+    "keyword": "home workout aesthetic",
+    "volume": 50000,
+    "competition": "Low",
+    "exact": 1,
+    "fresh": 4,
+    "filler": 4,
+    "note": "Many ideas-page placeholders.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "new year's resolutions",
+    "volume": 21000,
+    "competition": "High",
+    "exact": 8,
+    "fresh": 1,
+    "filler": 4,
+    "note": "Eight exact/near-exact titles, mostly older.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "beginner workout at home",
+    "volume": 20000,
+    "competition": "Medium",
+    "exact": 1,
+    "fresh": 4,
+    "filler": 1,
+    "note": "One exact title, four 2026 pins with close variants.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "new years 2027",
+    "volume": 558,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "new year resolution board ideas",
+    "volume": 593,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "new year's resolutions ideas",
+    "volume": 487,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "new year's resolutions funny",
+    "volume": 465,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "new year resolution craft",
+    "volume": 381,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "happy new year resolutions",
+    "volume": 322,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "new year changes",
+    "volume": 292,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "new year resolution categories",
+    "volume": 108,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "new year resolution ideas for women",
+    "volume": 38,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   }
+  ],
+  "top_winners": [
+   {
+    "keyword": "home workout aesthetic",
+    "volume": 50000,
+    "competition": "Low"
+   },
+   {
+    "keyword": "beginner workout at home",
+    "volume": 20000,
+    "competition": "Medium"
+   }
+  ]
+ },
+ "gift ideas": {
+  "keywords": [
+   {
+    "keyword": "christmas wishlist",
+    "volume": 2000000,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas presents",
+    "volume": 124000,
+    "competition": "High",
+    "exact": 5,
+    "fresh": 2,
+    "filler": 0,
+    "note": "Five exact-title pins.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas lists",
+    "volume": 23000,
+    "competition": "Low",
+    "exact": 1,
+    "fresh": 2,
+    "filler": 6,
+    "note": "Ideas pages dominate.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "gift ideas for christmas",
+    "volume": 14000,
+    "competition": "High",
+    "exact": 0,
+    "fresh": 5,
+    "filler": 2,
+    "note": "Big boards plus five fresh Nov 2026 pins.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "adult christmas gift ideas",
+    "volume": 2000,
+    "competition": "Low",
+    "exact": 0,
+    "fresh": 3,
+    "filler": 4,
+    "note": "Ideas and shopping pages dominate.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas gifts aesthetic ideas",
+    "volume": 501,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "2026 christmas gift trends",
+    "volume": 306,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "secret santa stocking stuffer ideas",
+    "volume": 157,
+    "competition": "Low",
+    "exact": 0,
+    "fresh": 1,
+    "filler": 3,
+    "note": "No exact titles; ideas pages and older boards.",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "what should i get my girlfriend for christmas",
+    "volume": 133,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   },
+   {
+    "keyword": "christmas gift wish list ideas",
+    "volume": 60,
+    "competition": null,
+    "exact": null,
+    "fresh": null,
+    "filler": null,
+    "note": "Not competition-checked",
+    "url": null,
+    "new_or_rising": true
+   }
+  ],
+  "top_winners": [
+   {
+    "keyword": "christmas lists",
+    "volume": 23000,
+    "competition": "Low"
+   },
+   {
+    "keyword": "adult christmas gift ideas",
+    "volume": 2000,
+    "competition": "Low"
+   }
+  ]
+ },
+ "top_winners_all": [
+  {
+   "keyword": "apartment design",
+   "volume": 107000,
+   "competition": "Medium",
+   "niche": "home decor"
+  },
+  {
+   "keyword": "home workout aesthetic",
+   "volume": 50000,
+   "competition": "Low",
+   "niche": "fitness/wellness"
+  },
+  {
+   "keyword": "office christmas party outfit",
+   "volume": 44000,
+   "competition": "Low",
+   "niche": "fashion"
+  },
+  {
+   "keyword": "work holiday party outfit",
+   "volume": 42000,
+   "competition": "Medium",
+   "niche": "fashion"
+  },
+  {
+   "keyword": "christmas party dress",
+   "volume": 41000,
+   "competition": "Medium",
+   "niche": "fashion"
+  },
+  {
+   "keyword": "bathroom closet organization",
+   "volume": 35000,
+   "competition": "Medium",
+   "niche": "home organization"
+  },
+  {
+   "keyword": "formal winter outfits",
+   "volume": 25000,
+   "competition": "Low",
+   "niche": "fashion"
+  },
+  {
+   "keyword": "christmas lists",
+   "volume": 23000,
+   "competition": "Low",
+   "niche": "gift ideas"
+  },
+  {
+   "keyword": "beginner workout at home",
+   "volume": 20000,
+   "competition": "Medium",
+   "niche": "fitness/wellness"
+  },
+  {
+   "keyword": "small cozy bedroom",
+   "volume": 17800,
+   "competition": "Low",
+   "niche": "home decor"
+  },
+  {
+   "keyword": "christmas cookies aesthetic",
+   "volume": 13000,
+   "competition": "Medium",
+   "niche": "food/recipes"
+  },
+  {
+   "keyword": "brown layered hair",
+   "volume": 12000,
+   "competition": "Low",
+   "niche": "beauty"
+  },
+  {
+   "keyword": "winter skincare",
+   "volume": 12000,
+   "competition": "Medium",
+   "niche": "beauty"
+  },
+  {
+   "keyword": "unique christmas cookies",
+   "volume": 11000,
+   "competition": "Medium",
+   "niche": "food/recipes"
+  },
+  {
+   "keyword": "new years eve outfits dress",
+   "volume": 4000,
+   "competition": "Low",
+   "niche": "fashion"
+  }
+ ]
+}
