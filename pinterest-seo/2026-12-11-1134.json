@@ -1,0 +1,1815 @@
+{
+ "meta": {
+  "run_id": "2026-12-11-1134",
+  "market": "US",
+  "pulled_utc": "2026-12-11T10:38Z",
+  "tools": "TinyFish search + fetch_content only",
+  "focus": "boards, search volume, competition",
+  "notes": [
+   "Volume: 0 of 12 verified. Exact-match ideas pages were fetched for 2 keywords (bathroom decor ideas, travel essentials for women) but TinyFish returned no 'people searched this' line; for the other 10 no exact-match ideas page surfaced.",
+   "Saves counts are not shown in TinyFish results: NOT_SHOWN everywhere.",
+   "Dates come from the search result date field only; undated results are not counted as fresh.",
+   "Trend growth: UNKNOWN for all, no trends page was fetched.",
+   "Visuals: images were not fetched, so no visual description beyond snippet wording.",
+   "Related-phrase counts seen in snippets (e.g. 'skin care routine' 773K) were deliberately NOT used."
+  ],
+  "searches_run": 25,
+  "fetches_run": 4
+ },
+ "keywords": {
+  "bathroom decor ideas": {
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No printed 'people searched this' line captured: exact-match ideas page was fetched (markdown and html) but TinyFish returned only the page chrome and related-topic chips, no count line.",
+    "exact_match_ideas_url_found": "https://www.pinterest.com/ideas/bathroom-decor-ideas/928829573532/",
+    "retrieval_time_utc": "2026-12-11T10:38Z",
+    "PINTEREST_PRINTED": null
+   },
+   "top_pins": [
+    {
+     "rank": 1,
+     "url": "https://pinterest.com/thriftedtaylord/cozy-bathroom-design-and-decor",
+     "title": "8 Cozy Bathroom Design and Decor ideas in 2026 | bathroom decor, decor, bathroom design",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": "2026-06-23",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 2,
+     "url": "https://pinterest.com/pin/389139224076934236",
+     "title": "Small Bathroom Idea: Make the Tub Wall the Star",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-08-29",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 3,
+     "url": "https://pinterest.com/coastal_home_furniture/coastal-bathrooms",
+     "title": "59 Coastal Bathrooms ideas in 2026 | coastal bathrooms, nautical decor, ship lap walls",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 4,
+     "url": "https://ca.pinterest.com/thesweetestdigs/bathroom-design/",
+     "title": "900+ Best bathroom design ideas | diy bathroom makeover ...",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 5,
+     "url": "https://uk.pinterest.com/idealhomemag/bathroom-ideas/",
+     "title": "280 Bathroom Ideas in 2026 | gorgeous bathroom ... - Pinterest",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 6,
+     "url": "https://mx.pinterest.com/pin/346917977570161773",
+     "title": "Cottagecore Bathroom Decor Ideas with Vintage Amber Glass Soap Dispenser",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": "2026-09-05",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 7,
+     "url": "https://in.pinterest.com/pin/1477812375686438/",
+     "title": "Bathroom Sink Decor Ideas | Modern Vanity Styling & Bathroom ...",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 8,
+     "url": "https://pinterest.com/pin/home-decor-inspo-caveluxe-bathroom-ideas-youll-want-to-steal--207376757838549048",
+     "title": "Home Decor Inspo: Cave-Luxe Bathroom Ideas You'll Want to Steal",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-07-27",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 9,
+     "url": "https://www.pinterest.com/ideas_bar/bathroom-decor-ideas/",
+     "title": "18 Bathroom Decor Ideas | spa inspiration, calm color palette ...",
+     "type": "board",
+     "exact_phrase_in_title": true,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 10,
+     "url": "https://pinterest.com/pin/294141419412943444",
+     "title": "Black and White Bathroom Decor with Glass Blocks",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2019-06-16",
+     "saves": "NOT_SHOWN"
+    }
+   ],
+   "common_title_wording": "Spa, cozy, neutral, small, coastal, 2026 appear in titles/descriptions",
+   "visuals": "Not inspected (images not fetched); descriptions mention warm neutrals, textures, vanities, tile",
+   "boards_seen": [
+    {
+     "url": "https://www.pinterest.com/ideas_bar/bathroom-decor-ideas/",
+     "name": "18 Bathroom Decor Ideas",
+     "description": "Curated stylish and functional bathroom decor, modern minimalism to spa-inspired, every style and budget",
+     "pin_count": "NOT_SHOWN (title says 18)"
+    },
+    {
+     "url": "https://pinterest.com/thriftedtaylord/cozy-bathroom-design-and-decor",
+     "name": "8 Cozy Bathroom Design and Decor ideas in 2026",
+     "description": "Warm neutral decor, layered textures, spa-like feel",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://pinterest.com/coastal_home_furniture/coastal-bathrooms",
+     "name": "59 Coastal Bathrooms ideas in 2026",
+     "description": "Light airy coastal bathrooms",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://ca.pinterest.com/thesweetestdigs/bathroom-design/",
+     "name": "900+ Best bathroom design ideas",
+     "description": "Gallery wall, furniture in bathrooms, styling tricks",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://uk.pinterest.com/idealhomemag/bathroom-ideas/",
+     "name": "280 Bathroom Ideas in 2026",
+     "description": "Pretty and practical bathrooms",
+     "pin_count": "NOT_SHOWN"
+    }
+   ],
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 2,
+    "fresh_2026_dated": 4,
+    "filler_ideas_pages": 0,
+    "rule": "heuristic_rule: High if exact>=5; Medium if exact 2-4 or fresh>=5; else Low. Exact = case-insensitive contiguous phrase in title (singular/plural variants not counted). Fresh = result carries a 2026 date field. Filler = pinterest.com/ideas pages only; product pins not classified."
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "No page fetched printed a growth figure"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "bathroom decor ideas",
+    "secondary": [
+     "small bathroom decor",
+     "spa bathroom decor",
+     "bathroom sink styling"
+    ],
+    "board_name": "Bathroom Decor Ideas: Spa, Small & Cozy",
+    "pin_title": "Bathroom Decor Ideas for a Calm, Spa-Like Space You Can Style This Weekend",
+    "description": "Looking for bathroom decor ideas that feel calm without a full remodel? Explore simple ways to style a vanity, layer towels and textures, add greenery and choose lighting that makes a small bathroom feel like a spa. Save this to your bathroom board and pick one corner to refresh first.",
+    "design_note": "Vertical image of one styled vanity with warm light; short overlay text 'Bathroom decor ideas'; neutral palette matching top results' spa/neutral tone."
+   }
+  },
+  "travel essentials for women": {
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No printed 'people searched this' line captured: exact-match ideas page was fetched (markdown and html) but TinyFish returned only the page chrome and related-topic chips, no count line.",
+    "exact_match_ideas_url_found": "https://www.pinterest.com/ideas/travel-essentials-for-women/904973420430/",
+    "retrieval_time_utc": "2026-12-11T10:38Z",
+    "PINTEREST_PRINTED": null
+   },
+   "top_pins": [
+    {
+     "rank": 1,
+     "url": "https://www.pinterest.com/pin/travel-essentials-for-women-carry-on--7881368094301381/",
+     "title": "Travel Essentials For Women: 14 Favorites Worthy of Packing",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 2,
+     "url": "https://www.pinterest.com/pin/travel-essentials-for-women-pack-smart-and-travel-light--417145984260099454/",
+     "title": "Travel Essentials for Women: Pack Smart and Travel Light",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 3,
+     "url": "https://in.pinterest.com/pin/convenience-kits-international-womens-travel-bath-and-body-kit-trial-size-10pc-whole-body-cleansing-unscented-in--137289488910883232",
+     "title": "Convenience Kits International Women's Travel Bath and Body Kit - Trial Size - 10pc",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2024-03-15",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 4,
+     "url": "https://uk.pinterest.com/pin/32-ultimate-travel-essentials-every-woman-needs-in-her-bag-video--781304235392799116/",
+     "title": "32 Ultimate Travel Essentials Every Woman Needs in Her Bag",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 5,
+     "url": "https://pinterest.com/pin/503488433370026496",
+     "title": "Minimalist Travel Packing Starts With These 15 Travel Essentials for Women (the No BS List)!",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": "2026-10-26",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 6,
+     "url": "https://pinterest.com/pin/536632111874227791",
+     "title": "6 Travel Toiletry Bags for Women | Cute Amazon Finds for Organized Packing",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-09-14",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 7,
+     "url": "https://www.pinterest.com/pin/ultimate-travel-essentials-list-every-woman-needs-15-best-travel-essentials--503488433369317263/",
+     "title": "Ultimate Travel Essentials List Every Woman Needs",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 8,
+     "url": "https://pinterest.com/pin/616430267791259777",
+     "title": "Youzey The Jade - Green Marble Cosmetic Bag | Chic Travel Essential",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-06-23",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 9,
+     "url": "https://pinterest.com/unefemme/travel-essentials",
+     "title": "Discover 150 Travel Essentials and best travel accessories ideas in 2026 | ...",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 10,
+     "url": "https://pinterest.com/pin/694961786281978082",
+     "title": "Wrapables Cosmetic Pouch, Makeup and Toiletry Travel Bag, Green Floral",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2024-10-16",
+     "saves": "NOT_SHOWN"
+    }
+   ],
+   "common_title_wording": "Pack, carry-on, organizer, toiletry, Amazon finds, list, minimalist",
+   "visuals": "Not inspected; snippets mention packing cubes, toiletry bags, cosmetic pouches",
+   "boards_seen": [
+    {
+     "url": "https://pinterest.com/unefemme/travel-essentials",
+     "name": "Discover 150 Travel Essentials and best travel accessories ideas in 2026",
+     "description": "Travel essentials for women, long-flight must-haves, international packing tips",
+     "pin_count": "NOT_SHOWN (title says 150)"
+    },
+    {
+     "url": "https://pinterest.com/princesad1995/travel-essentials-for-women",
+     "name": "Travel essentials for women",
+     "description": "NOT_SHOWN",
+     "pin_count": "588 Pins (seen in a related search snippet)"
+    }
+   ],
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 3,
+    "fresh_2026_dated": 3,
+    "filler_ideas_pages": 0,
+    "rule": "heuristic_rule: High if exact>=5; Medium if exact 2-4 or fresh>=5; else Low. Exact = case-insensitive contiguous phrase in title (singular/plural variants not counted). Fresh = result carries a 2026 date field. Filler = pinterest.com/ideas pages only; product pins not classified."
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "No page fetched printed a growth figure"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "travel essentials for women",
+    "secondary": [
+     "carry on essentials",
+     "flight must haves",
+     "packing list"
+    ],
+    "board_name": "Travel Essentials for Women",
+    "pin_title": "Travel Essentials for Women: A Carry-On Packing List for Easy, Comfortable Trips",
+    "description": "Pack with less stress using this travel essentials for women guide. Think organizers for tech and toiletries, comfort items for long flights, and carry-on friendly basics that keep your bag tidy. Save it to your trip board and build your own list from the pieces you will really use.",
+    "design_note": "Flat-lay of an open carry-on with organized items; clear overlay 'Travel essentials for women'; soft neutral background."
+   }
+  },
+  "skincare routine": {
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No printed 'people searched this' line captured: no exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in search; only related-phrase pages did, and those counts were not used.",
+    "exact_match_ideas_url_found": "none surfaced",
+    "retrieval_time_utc": "2026-12-11T10:38Z",
+    "PINTEREST_PRINTED": null
+   },
+   "top_pins": [
+    {
+     "rank": 1,
+     "url": "https://pinterest.com/pin/save-this-easy-and-affordable-skincare-routine-step-1-cleanse-step-2-tone-with-niacinamide-brightening-toner-step-3-video--760615824597569652",
+     "title": "Save this easy and affordable skincare routine: Step 1: Cleanse Step 2: Tone ... [Video]",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": "2024-05-22",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 2,
+     "url": "https://in.pinterest.com/pin/843299099023119586",
+     "title": "7-Days Skin Cycling Routine for healthier, glowing skin",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-09-16",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 3,
+     "url": "https://pinterest.com/pin/achieve-youthful-skin-with-lancme-rnergie-collection--46795283620226051",
+     "title": "Easy Skincare Routine With Lancome Renergie Collection",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": "2023-01-19",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 4,
+     "url": "https://in.pinterest.com/pin/cosrx-morning-skincare-routine-low-ph-good-morning-gel-cleanser-low-ph-good-night-soft-peeling-gel-cleanse-and-exfoliate-sensitive-skin-pha-korean-skin-ca-in-2024--1149754979858975083",
+     "title": "COSRX Morning Skincare Routine - Cleanse and Exfoliate Sensitive Skin",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": "2024-05-07",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 5,
+     "url": "https://in.pinterest.com/pin/korean-skincare-routine-step-by-step--865605990867917569",
+     "title": "Korean Skincare Routine Step By Step",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": "2024-02-17",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 6,
+     "url": "https://pinterest.com/pin/624311567146519212",
+     "title": "Medicube PDRN Daily Glow Routine | Korean Skincare 3 Step Routine",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-10-23",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 7,
+     "url": "https://pinterest.com/pin/377669118769947361",
+     "title": "Skincare cycle routine",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2025-04-27",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 8,
+     "url": "https://pinterest.com/who_laylamariee/skin-care",
+     "title": "900+ Skin care ideas in 2026 | skin care, skin, body skin care",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 9,
+     "url": "https://pinterest.com/pin/33847434696146164",
+     "title": "Morning & Night Skin Care Routine | Step-by-Step Order Guide",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-02-02",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 10,
+     "url": "https://pinterest.com/obagi/skincare-routines",
+     "title": "Discover 19 Skincare Routines and skincare ideas | skincare routine, ...",
+     "type": "board",
+     "exact_phrase_in_title": true,
+     "date": "2024-12-23",
+     "saves": "NOT_SHOWN"
+    }
+   ],
+   "common_title_wording": "Step-by-step, morning/night, Korean, skin cycling, easy, glow",
+   "visuals": "Not inspected; snippets mention step lists and product callouts; brand pins (Lancome, COSRX, Medicube, Obagi) present",
+   "boards_seen": [
+    {
+     "url": "https://pinterest.com/who_laylamariee/skin-care",
+     "name": "900+ Skin care ideas in 2026",
+     "description": "AM & PM routine guide (cleanser, vitamin C serum)",
+     "pin_count": "NOT_SHOWN (title says 900+)"
+    },
+    {
+     "url": "https://pinterest.com/obagi/skincare-routines",
+     "name": "Discover 19 Skincare Routines and skincare ideas",
+     "description": "Brand board",
+     "pin_count": "NOT_SHOWN"
+    }
+   ],
+   "competition": {
+    "rating": "High",
+    "exact_title_matches": 5,
+    "fresh_2026_dated": 3,
+    "filler_ideas_pages": 0,
+    "rule": "heuristic_rule: High if exact>=5; Medium if exact 2-4 or fresh>=5; else Low. Exact = case-insensitive contiguous phrase in title (singular/plural variants not counted). Fresh = result carries a 2026 date field. Filler = pinterest.com/ideas pages only; product pins not classified."
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "No page fetched printed a growth figure"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "skincare routine",
+    "secondary": [
+     "morning and night skincare",
+     "skin barrier routine",
+     "simple skincare steps"
+    ],
+    "board_name": "Skincare Routines: Morning & Night",
+    "pin_title": "Simple Skincare Routine: Morning and Night Steps for a Healthy-Looking Glow",
+    "description": "Build a simple skincare routine you can keep up. Start with a gentle cleanser, add moisturizer and sunscreen in the morning, and keep evenings calm and consistent. This is general inspiration, not medical advice, so adjust for your own skin. Save it to your skincare board.",
+    "design_note": "Clean shelfie of unbranded bottles in order, labeled AM / PM; soft light; large title text. Avoid brand logos."
+   }
+  },
+  "living room decor ideas": {
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No printed 'people searched this' line captured: no exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in search; only related-phrase pages did, and those counts were not used.",
+    "exact_match_ideas_url_found": "none surfaced",
+    "retrieval_time_utc": "2026-12-11T10:38Z",
+    "PINTEREST_PRINTED": null
+   },
+   "top_pins": [
+    {
+     "rank": 1,
+     "url": "https://pinterest.com/pin/113293746874931602",
+     "title": "Cozy Luxury Living Room Decor Inspiration",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-10-15",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 2,
+     "url": "https://pinterest.com/pin/62065301110780906",
+     "title": "Cozy Earthy Living Room Ideas | Warm Neutral Interior Design",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-09-09",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 3,
+     "url": "https://at.pinterest.com/pin/1094234040750091678",
+     "title": "Quiet Luxury Living Room | Elegant Neutral Home Decor Inspiration",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-08-16",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 4,
+     "url": "https://pinterest.com/pin/380343131407806792",
+     "title": "Warm Modern Living Room | Venetian Plaster, Velvet & Travertine",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-07-27",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 5,
+     "url": "https://pinterest.com/pin/1151091986059232819",
+     "title": "Warm Minimalist Living Room Decor Ideas for a Cozy Home",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-09-05",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 6,
+     "url": "https://pinterest.com/pin/391813236357742221",
+     "title": "19 Premium Parisian-Modern Living Room | Sage Green Luxury Interior Design",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-09-18",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 7,
+     "url": "https://sk.pinterest.com/pin/381820874682079519",
+     "title": "Modern Organic Living Room Decor Inspiration with Earth Tone Elegance",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-11-14",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 8,
+     "url": "https://pinterest.com/arthouse_saloon/living-room-interior-design-and-decoration-ideas",
+     "title": "900+ Living Room Interior Design and Decoration Ideas in 2026 | ...",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 9,
+     "url": "https://pinterest.com/pin/658158933103480297",
+     "title": "Luxury Modern TV Wall Ideas | Organic Modern Living Room Decor",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-11-02",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 10,
+     "url": "https://pinterest.com/pin/1091630397218038649",
+     "title": "why does a mustard curved sofa make the whole living room feel warmer?",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-11-18",
+     "saves": "NOT_SHOWN"
+    }
+   ],
+   "common_title_wording": "Cozy, warm, neutral, modern, organic, luxury, Inspiration/Ideas; titles often descriptive rather than the exact keyword",
+   "visuals": "Not inspected; snippets mention earthy tones, curved sofas, travertine, sage and rust accents",
+   "boards_seen": [
+    {
+     "url": "https://pinterest.com/arthouse_saloon/living-room-interior-design-and-decoration-ideas",
+     "name": "900+ Living Room Interior Design and Decoration Ideas in 2026",
+     "description": "Deep green walls with light wood furniture example",
+     "pin_count": "NOT_SHOWN"
+    }
+   ],
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 0,
+    "fresh_2026_dated": 9,
+    "filler_ideas_pages": 0,
+    "rule": "heuristic_rule: High if exact>=5; Medium if exact 2-4 or fresh>=5; else Low. Exact = case-insensitive contiguous phrase in title (singular/plural variants not counted). Fresh = result carries a 2026 date field. Filler = pinterest.com/ideas pages only; product pins not classified."
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "No page fetched printed a growth figure"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "living room decor ideas",
+    "secondary": [
+     "cozy living room",
+     "warm neutral living room",
+     "organic modern living room"
+    ],
+    "board_name": "Living Room Decor Ideas",
+    "pin_title": "Living Room Decor Ideas: Layer Warm Neutrals, Texture and Lamplight for a Cozy Feel",
+    "description": "Living room decor ideas for a space that feels warm and lived in. Mix soft neutrals with natural wood, add texture through throws and pillows, and layer lamps at different heights. Save this for your living room board and start with one change, like lighting or a rug.",
+    "design_note": "Wide-angle styled sofa corner with lamp glow, earthy palette; title overlay in simple serif. Differentiate with a specific angle rather than generic wide shot."
+   }
+  },
+  "home organization ideas": {
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No printed 'people searched this' line captured: no exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in search; only related-phrase pages did, and those counts were not used.",
+    "exact_match_ideas_url_found": "none surfaced",
+    "retrieval_time_utc": "2026-12-11T10:38Z",
+    "PINTEREST_PRINTED": null
+   },
+   "top_pins": [
+    {
+     "rank": 1,
+     "url": "https://pinterest.com/leviandrachel/best-organization-ideas",
+     "title": "Best Organization Ideas | Rachel Miller | Pinterest",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 2,
+     "url": "https://www.pinterest.com/twotwentyone/home-organization/",
+     "title": "900+ Best Home Organization ideas in 2026",
+     "type": "board",
+     "exact_phrase_in_title": true,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 3,
+     "url": "https://pinterest.com/suzettegebhardt/home-organization",
+     "title": "Home Organization | Suzette Gebhardt | ... | Pinterest",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 4,
+     "url": "https://pinterest.com/theorderlyspace/home-organization-ideas",
+     "title": "Home Organization Ideas | The Orderly Space | Pinterest",
+     "type": "board",
+     "exact_phrase_in_title": true,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 5,
+     "url": "https://pinterest.com/fillingthejars/simple-home-organization",
+     "title": "Simple Home Organization | Filling the Jars | ...",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 6,
+     "url": "https://pinterest.com/theorganizedmomlife/organization-ideas-for-the-home",
+     "title": "Organization ideas for the home | The Organized Mom Life | Pinterest",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 7,
+     "url": "https://www.pinterest.com/loverenovations/organization/",
+     "title": "900+ Best Organization ideas in 2026 | konmari method for books, ...",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 8,
+     "url": "https://www.pinterest.com/cmossburg/home-organizing-ideas/",
+     "title": "540 Home Organizing Ideas in 2026",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 9,
+     "url": "https://pinterest.com/shannongolddesign/organization-ideas-for-the-home",
+     "title": "51 Organization Ideas for the Home | art supply organization, ...",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": "2022-03-25",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 10,
+     "url": "https://pinterest.com/chelleycreates/easy-organization-ideas",
+     "title": "Easy Organization Ideas! | Chelley Creates | ... | Pinterest",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    }
+   ],
+   "common_title_wording": "Best, simple, easy, decluttering, room names (kitchen, pantry, garage); results are all boards",
+   "visuals": "Not inspected",
+   "boards_seen": [
+    {
+     "url": "https://www.pinterest.com/twotwentyone/home-organization/",
+     "name": "900+ Best Home Organization ideas in 2026",
+     "description": "Kitchen, bathroom, holiday, Konmari, kids' room, toy, garage organization",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://pinterest.com/theorderlyspace/home-organization-ideas",
+     "name": "Home Organization Ideas",
+     "description": "Simple systems, decluttering tips, calm functional homes",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://pinterest.com/suzettegebhardt/home-organization",
+     "name": "Home Organization",
+     "description": "Pantry, playroom organization, yearly organizing",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://pinterest.com/fillingthejars/simple-home-organization",
+     "name": "Simple Home Organization",
+     "description": "Tips, hacks, decluttering, command centers, budget",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://pinterest.com/theorganizedmomlife/organization-ideas-for-the-home",
+     "name": "Organization ideas for the home",
+     "description": "Room-by-room hacks, storage, planners",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://www.pinterest.com/cmossburg/home-organizing-ideas/",
+     "name": "540 Home Organizing Ideas in 2026",
+     "description": "Kitchen cabinet, hidden storage",
+     "pin_count": "NOT_SHOWN (title says 540)"
+    }
+   ],
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 2,
+    "fresh_2026_dated": 0,
+    "filler_ideas_pages": 0,
+    "rule": "heuristic_rule: High if exact>=5; Medium if exact 2-4 or fresh>=5; else Low. Exact = case-insensitive contiguous phrase in title (singular/plural variants not counted). Fresh = result carries a 2026 date field. Filler = pinterest.com/ideas pages only; product pins not classified."
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "No page fetched printed a growth figure"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "home organization ideas",
+    "secondary": [
+     "decluttering",
+     "pantry organization",
+     "small space storage"
+    ],
+    "board_name": "Home Organization Ideas by Room",
+    "pin_title": "Home Organization Ideas: Room-by-Room Systems That Keep Clutter From Coming Back",
+    "description": "Home organization ideas that focus on simple systems you can maintain. Sort by zone, give every item a home, and use clear bins and labels in kitchens, closets and entryways. Save this to your organization board and tackle one drawer or shelf today.",
+    "design_note": "Before/after split or a tidy shelf with labeled bins; bold 'Home organization ideas' overlay. Page is board-dominated, so a Pin (not a board) has room to rank."
+   }
+  },
+  "sweater outfit ideas": {
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No printed 'people searched this' line captured: no exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in search; only related-phrase pages did, and those counts were not used.",
+    "exact_match_ideas_url_found": "none surfaced",
+    "retrieval_time_utc": "2026-12-11T10:38Z",
+    "PINTEREST_PRINTED": null
+   },
+   "top_pins": [
+    {
+     "rank": 1,
+     "url": "https://pinterest.com/pin/148055906500493056",
+     "title": "Burgundy + blush striped knit sweater | cozy fall outfit idea",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-11-11",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 2,
+     "url": "https://pinterest.com/pin/1127588825502467838",
+     "title": "Cozy Sweater Outfit Ideas - Monochrome Brown Look",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": "2026-07-19",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 3,
+     "url": "https://pinterest.com/pin/707065210307192454",
+     "title": "Black & Cream Color Block Sweater | Chic Winter Outfit Ideas",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-11-14",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 4,
+     "url": "https://pinterest.com/pin/623959723436114044",
+     "title": "Chocolate Brown Cable-Knit Sweater for Fall",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-11-14",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 5,
+     "url": "https://www.pinterest.com/nemenpour/sweaters/",
+     "title": "400 Best Sweaters ideas | peplum sweater, ...",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 6,
+     "url": "https://ca.pinterest.com/shunter_ca/sweater-outfits/",
+     "title": "900+ Best Sweater outfits ideas in 2026",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 7,
+     "url": "https://pinterest.com/pin/755408537544612923",
+     "title": "Shop This All-Black Off-Shoulder Sweater and Mini Skirt Outfit",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-10-31",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 8,
+     "url": "https://www.pinterest.com/hbombties/mens-sweater-outfits/",
+     "title": "45 Best Men's Sweater Outfits ideas",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 9,
+     "url": "https://pinterest.com/pin/3096293492189260",
+     "title": "Cozy Sweater and Jeans Outfit for Women: Effortless Fall Style",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-09-25",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 10,
+     "url": "https://pinterest.com/pin/1151021617300515246",
+     "title": "Burgundy Plaid Sweater Outfit Ideas for Fall",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": "2026-10-20",
+     "saves": "NOT_SHOWN"
+    }
+   ],
+   "common_title_wording": "Cozy, fall/winter, oversized, color names, 'for Women'",
+   "visuals": "Not inspected; snippets mention knits, wide-leg trousers, ankle boots, jeans",
+   "boards_seen": [
+    {
+     "url": "https://ca.pinterest.com/shunter_ca/sweater-outfits/",
+     "name": "900+ Best Sweater outfits ideas in 2026",
+     "description": "cashmere cardigan, trendy cardigan outfit",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://www.pinterest.com/nemenpour/sweaters/",
+     "name": "400 Best Sweaters ideas",
+     "description": "peplum, half-sleeve cardigan",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://www.pinterest.com/hbombties/mens-sweater-outfits/",
+     "name": "45 Best Men's Sweater Outfits ideas",
+     "description": "Men's sweater style",
+     "pin_count": "NOT_SHOWN"
+    }
+   ],
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 2,
+    "fresh_2026_dated": 7,
+    "filler_ideas_pages": 0,
+    "rule": "heuristic_rule: High if exact>=5; Medium if exact 2-4 or fresh>=5; else Low. Exact = case-insensitive contiguous phrase in title (singular/plural variants not counted). Fresh = result carries a 2026 date field. Filler = pinterest.com/ideas pages only; product pins not classified."
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "No page fetched printed a growth figure"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "sweater outfit ideas",
+    "secondary": [
+     "cozy sweater outfit",
+     "oversized sweater outfit",
+     "winter sweater outfits"
+    ],
+    "board_name": "Sweater Outfit Ideas",
+    "pin_title": "Sweater Outfit Ideas: Easy Ways to Style a Knit with Jeans, Trousers and Boots",
+    "description": "Sweater outfit ideas for cold days. See how a chunky knit works with straight jeans, wide-leg trousers or a midi skirt, and how boots, scarves and simple jewelry change the look. Save this to your winter outfits board and pick a combination from your own closet.",
+    "design_note": "Collage or single mirror-style outfit shot in one color family; overlay 'Sweater outfit ideas'. Seasonal (winter) angle for December."
+   }
+  },
+  "scarf outfit ideas": {
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No printed 'people searched this' line captured: no exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in search; only related-phrase pages did, and those counts were not used.",
+    "exact_match_ideas_url_found": "none surfaced",
+    "retrieval_time_utc": "2026-12-11T10:38Z",
+    "PINTEREST_PRINTED": null
+   },
+   "top_pins": [
+    {
+     "rank": 1,
+     "url": "https://pinterest.com/pin/9-scarf-outfit-ideas-for-summer-vacation-2026-neck-head-triangle-scarfs--16677461116889527",
+     "title": "9 Scarf Outfit Ideas for Summer Vacation 2026 Neck, Head & Triangle scarfs",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": "2026-07-17",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 2,
+     "url": "https://pinterest.com/echonewyork/outfit-ideas-with-scarves",
+     "title": "180 Outfit Ideas with Scarves in 2026 | ...",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 3,
+     "url": "https://pinterest.com/pin/444097213278601287",
+     "title": "Silk Scarf Outfit Ideas You'll Love in 2026",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": "2026-08-28",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 4,
+     "url": "https://pinterest.com/pin/561401909824100059",
+     "title": "Square scarf outfit women",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-11-08",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 5,
+     "url": "https://pinterest.com/ideas/beige-silk-scarf-elegant-outfit/919051283033",
+     "title": "Beige Silk Scarf Elegant Outfit | Pinterest",
+     "type": "ideas_page",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 6,
+     "url": "https://pinterest.com/ideas/beige-silk-scarf-outfit/945400415137",
+     "title": "Beige Silk Scarf Outfit | Pinterest",
+     "type": "ideas_page",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 7,
+     "url": "https://pinterest.com/ideas/brown-scarf-outfit/916153874768",
+     "title": "Brown Scarf Outfit | Pinterest",
+     "type": "ideas_page",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 8,
+     "url": "https://pinterest.com/pin/180988478772597718",
+     "title": "Fall Outfit Ideas 2026: Tapestry Scarf & Cozy Sweater Look",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-10-21",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 9,
+     "url": "https://es.pinterest.com/pin/732609064430406240",
+     "title": "Cozy Winter Outfit Ideas for Women | Chic Camel Coat, Scarf & Boots",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-10-26",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 10,
+     "url": "https://pinterest.com/utterlymelanie",
+     "title": "Melanie Utter | Fashion + Aesthetic Inspo (utterlymelanie) - Profile | Pinterest",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    }
+   ],
+   "common_title_wording": "Silk scarf, neck, summer, winter, 2026, women",
+   "visuals": "Not inspected; snippets mention plaid, silk, tapestry scarves with sweaters and coats",
+   "boards_seen": [
+    {
+     "url": "https://pinterest.com/echonewyork/outfit-ideas-with-scarves",
+     "name": "180 Outfit Ideas with Scarves in 2026",
+     "description": "Silk scarves at the neck, cozy wraps over jackets (brand board)",
+     "pin_count": "NOT_SHOWN (title says 180)"
+    }
+   ],
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 2,
+    "fresh_2026_dated": 5,
+    "filler_ideas_pages": 3,
+    "rule": "heuristic_rule: High if exact>=5; Medium if exact 2-4 or fresh>=5; else Low. Exact = case-insensitive contiguous phrase in title (singular/plural variants not counted). Fresh = result carries a 2026 date field. Filler = pinterest.com/ideas pages only; product pins not classified."
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "No page fetched printed a growth figure"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "scarf outfit ideas",
+    "secondary": [
+     "silk scarf outfit",
+     "winter scarf outfit",
+     "how to wear a scarf"
+    ],
+    "board_name": "Scarf Outfit Ideas",
+    "pin_title": "Scarf Outfit Ideas for Winter: Wool and Silk Scarves Styled with Coats and Knits",
+    "description": "Scarf outfit ideas for cold-weather days. See how a wool scarf layers with a long coat, how a silk scarf softens a plain knit, and which colors pair well with neutrals. Save this to your winter style board and try one new way to tie your scarf this week.",
+    "design_note": "Close crop of a scarf tied over a coat, plus an inset full-length shot; overlay 'Scarf outfit ideas'. Winter angle; top results skew summer/silk, so a wool-winter focus is an open gap (heuristic)."
+   }
+  },
+  "loungewear outfits": {
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No printed 'people searched this' line captured: no exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in search; only related-phrase pages did, and those counts were not used.",
+    "exact_match_ideas_url_found": "none surfaced",
+    "retrieval_time_utc": "2026-12-11T10:38Z",
+    "PINTEREST_PRINTED": null
+   },
+   "top_pins": [
+    {
+     "rank": 1,
+     "url": "https://pinterest.com/pin/246079567134941461",
+     "title": "Women's Casual Lounge Set | Comfy Two Piece Jogger Outfit for Everyday Style | clothing sets",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-08-03",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 2,
+     "url": "https://pinterest.com/pin/706642997874962826",
+     "title": "Striped Pajama Set for Women | Pink & Yellow Loungewear",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-11-18",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 3,
+     "url": "https://pinterest.com/pin/462463455511596286",
+     "title": "Cute Pink Striped Matching Set for Women | Cozy Lounge Set & Comfy Outfit Ideas",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-10-27",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 4,
+     "url": "https://pinterest.com/pin/light-blue-loungewear-set--33425222226070003",
+     "title": "Light Blue Loungewear Set",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2022-03-25",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 5,
+     "url": "https://pinterest.com/pin/469078117469706223",
+     "title": "Cute Loungewear Outfit: The Colorful Stripe Set For Fall",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-10-12",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 6,
+     "url": "https://pinterest.com/pin/1037727939161365484",
+     "title": "Cozy Morning Routine Outfit | Neutral Knit Sweater & Slippers Look",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-10-22",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 7,
+     "url": "https://in.pinterest.com/pin/1033294708264659048/",
+     "title": "Cozy fit sweats for winter loungewear | Trendy long sleeve ...",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 8,
+     "url": "https://ca.pinterest.com/1st2/loungewear/",
+     "title": "550 Loungewear ideas in 2026 | lounge wear, chic loungewear ...",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 9,
+     "url": "https://ca.pinterest.com/tapiannta/lounge-wear/",
+     "title": "140 Lounge Wear ideas | sporty tracksuit with drawstring ...",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 10,
+     "url": "https://pinterest.com/pin/318207529946178305",
+     "title": "Cute Pink Loungewear Sets for Women: Cozy Yet Chic Outfit Ideas",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-10-25",
+     "saves": "NOT_SHOWN"
+    }
+   ],
+   "common_title_wording": "Set, cozy, striped, pink, matching, for women",
+   "visuals": "Not inspected; descriptions mention pink/striped sets, joggers, slippers, kitchen settings",
+   "boards_seen": [
+    {
+     "url": "https://ca.pinterest.com/1st2/loungewear/",
+     "name": "550 Loungewear ideas in 2026",
+     "description": "Neutral socks, cozy loungewear, oversized sweaters",
+     "pin_count": "NOT_SHOWN (title says 550)"
+    },
+    {
+     "url": "https://ca.pinterest.com/tapiannta/lounge-wear/",
+     "name": "140 Lounge Wear ideas",
+     "description": "Tracksuits, joggers",
+     "pin_count": "NOT_SHOWN (title says 140)"
+    }
+   ],
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 0,
+    "fresh_2026_dated": 6,
+    "filler_ideas_pages": 0,
+    "rule": "heuristic_rule: High if exact>=5; Medium if exact 2-4 or fresh>=5; else Low. Exact = case-insensitive contiguous phrase in title (singular/plural variants not counted). Fresh = result carries a 2026 date field. Filler = pinterest.com/ideas pages only; product pins not classified."
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "No page fetched printed a growth figure"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "loungewear outfits",
+    "secondary": [
+     "cozy loungewear sets",
+     "matching lounge set",
+     "work from home outfits"
+    ],
+    "board_name": "Loungewear Outfits",
+    "pin_title": "Loungewear Outfits for Cozy Days at Home: Matching Sets, Knits and Soft Layers",
+    "description": "Loungewear outfits that feel relaxed but still put together. Pair a soft matching set with a knit layer, add warm socks or slippers, and keep colors simple for easy mixing. Save this to your cozy outfits board and plan a comfortable look for your next slow weekend.",
+    "design_note": "Indoor lifestyle shot (kitchen or sofa) in neutral tones; overlay 'Loungewear outfits'. Exact plural phrase appears in no top-10 title, so using it in the title is a differentiator (heuristic)."
+   }
+  },
+  "desk setup ideas": {
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No printed 'people searched this' line captured: no exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in search; only related-phrase pages did, and those counts were not used.",
+    "exact_match_ideas_url_found": "none surfaced",
+    "retrieval_time_utc": "2026-12-11T10:38Z",
+    "PINTEREST_PRINTED": null
+   },
+   "top_pins": [
+    {
+     "rank": 1,
+     "url": "https://pinterest.com/pin/427067977189587475",
+     "title": "Modern Minimalist Desk Setup | Cozy Study Space Ideas",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-10-26",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 2,
+     "url": "https://pinterest.com/pin/860398703862871509",
+     "title": "Minimalist Desk Setup Ideas for Small Spaces That Actually Work",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": "2026-11-21",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 3,
+     "url": "https://pinterest.com/pin/1114852082777787844",
+     "title": "Cozy Aesthetic Desk Setup | Warm Lo-Fi Workspace Inspiration",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-04-18",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 4,
+     "url": "https://uk.pinterest.com/creative_asset/desk-setup/",
+     "title": "900+ Desk Setup ideas | pc gaming setup, computer desk setup, ...",
+     "type": "board",
+     "exact_phrase_in_title": true,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 5,
+     "url": "https://pinterest.com/pin/201536152070558679",
+     "title": "Aesthetic Content Creator Desk Setup | Pink Home Office Inspiration",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-10-11",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 6,
+     "url": "https://in.pinterest.com/pin/cozy-minimalist-coding-desk-setup--12877548933354532",
+     "title": "Cozy Minimalist Coding Desk Setup | Aesthetic Dark Academia Office Inspiration",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-07-07",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 7,
+     "url": "https://www.pinterest.com/abenalol/cozy-desk-setup/",
+     "title": "900+ Cozy Desk setup ideas in 2026",
+     "type": "board",
+     "exact_phrase_in_title": true,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 8,
+     "url": "https://pinterest.com/pin/329959110223459744",
+     "title": "Cozy Evening Study Desk Setup",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-08-29",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 9,
+     "url": "https://de.pinterest.com/azalortv/desk-setup/",
+     "title": "900+ Best Desk setup ideas",
+     "type": "board",
+     "exact_phrase_in_title": true,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 10,
+     "url": "https://www.pinterest.com/vivandtimhome/minimal-desk-setup/",
+     "title": "63 Best Minimal Desk Setup ideas | minimalist workspace with keyboard ...",
+     "type": "board",
+     "exact_phrase_in_title": true,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    }
+   ],
+   "common_title_wording": "Minimalist, cozy, aesthetic, study, small spaces, Inspiration",
+   "visuals": "Not inspected; descriptions mention warm lighting, plants, ultra-wide monitor, desk mat, polaroid wall",
+   "boards_seen": [
+    {
+     "url": "https://uk.pinterest.com/creative_asset/desk-setup/",
+     "name": "900+ Desk Setup ideas",
+     "description": "Desk inspiration and layouts, DIY or IKEA",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://www.pinterest.com/abenalol/cozy-desk-setup/",
+     "name": "900+ Cozy Desk setup ideas in 2026",
+     "description": "Cozy plant gaming setup, cottagecore PC setup",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://de.pinterest.com/azalortv/desk-setup/",
+     "name": "900+ Best Desk setup ideas",
+     "description": "Music production, computer setup, gaming room",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://www.pinterest.com/vivandtimhome/minimal-desk-setup/",
+     "name": "63 Best Minimal Desk Setup ideas",
+     "description": "Minimal desk setup, minimalist workstations",
+     "pin_count": "NOT_SHOWN"
+    }
+   ],
+   "competition": {
+    "rating": "High",
+    "exact_title_matches": 5,
+    "fresh_2026_dated": 6,
+    "filler_ideas_pages": 0,
+    "rule": "heuristic_rule: High if exact>=5; Medium if exact 2-4 or fresh>=5; else Low. Exact = case-insensitive contiguous phrase in title (singular/plural variants not counted). Fresh = result carries a 2026 date field. Filler = pinterest.com/ideas pages only; product pins not classified."
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "No page fetched printed a growth figure"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "desk setup ideas",
+    "secondary": [
+     "minimalist desk setup",
+     "cozy desk setup",
+     "small space home office"
+    ],
+    "board_name": "Desk Setup Ideas",
+    "pin_title": "Desk Setup Ideas for Small Spaces: Cozy, Minimal Workspace Layouts That Stay Tidy",
+    "description": "Desk setup ideas for a small home office or study corner. Compare minimal and cozy styles, plan cable and storage spots, add warm task lighting and a plant, and choose a monitor or laptop layout that suits how you work. Save this to your workspace board for your next refresh.",
+    "design_note": "Top-down or 3/4 desk photo with warm lamp light; overlay 'Desk setup ideas'. Competition is high with many boards, so a narrower niche (small space, cozy) is advised (heuristic)."
+   }
+  },
+  "table setting ideas": {
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No printed 'people searched this' line captured: no exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in search; only related-phrase pages did, and those counts were not used.",
+    "exact_match_ideas_url_found": "none surfaced",
+    "retrieval_time_utc": "2026-12-11T10:38Z",
+    "PINTEREST_PRINTED": null
+   },
+   "top_pins": [
+    {
+     "rank": 1,
+     "url": "https://pinterest.com/pin/791226228291373920",
+     "title": "Nature Inspired Table Setting With Monstera Leaves, Runner, Wooden Slices, Napkins & Thank you Tags",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2021-07-30",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 2,
+     "url": "https://pinterest.com/pin/66991113213405376",
+     "title": "Holiday Table Setting Ideas With Glassware and Linens",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": "2026-11-11",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 3,
+     "url": "https://pinterest.com/juliawheeler/tablescapes",
+     "title": "8 Tablescapes ideas | thanksgiving table settings, ...",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": "2025-11-09",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 4,
+     "url": "https://www.pinterest.com/doxiemama/elegant-table-settings/",
+     "title": "820 Best Elegant Table Settings..... ideas",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 5,
+     "url": "https://pinterest.com/pin/492722015480390008",
+     "title": "Classic White Linen Table Setting for Thanksgiving or Christmas",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2018-11-20",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 6,
+     "url": "https://pinterest.com/pin/1056023812695476543",
+     "title": "9 Simple Christmas Table Settings with Foraged Touches",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-11-15",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 7,
+     "url": "https://pinterest.com/pin/633952085092125844",
+     "title": "Blue & White Table Setting in a Provencal Olive Grove",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-06-07",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 8,
+     "url": "https://www.pinterest.com/rachelelisedesign/table-settings/",
+     "title": "900+ Best Table Settings ideas",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 9,
+     "url": "https://www.pinterest.com/lindachenier/table-settings-themes/",
+     "title": "560 Table settings/themes ideas in 2026",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 10,
+     "url": "https://www.pinterest.com/fashionablehost/tablesetting-inspiration/",
+     "title": "720 Tablesetting Inspiration ideas | fashionable hostess, ...",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    }
+   ],
+   "common_title_wording": "Holiday, Thanksgiving, Christmas, elegant, linen, glassware, tablescape",
+   "visuals": "Not inspected; snippets mention layered plates, amber glassware, napkins, foraged greenery",
+   "boards_seen": [
+    {
+     "url": "https://www.pinterest.com/doxiemama/elegant-table-settings/",
+     "name": "820 Best Elegant Table Settings ideas",
+     "description": "Purple decor, wine glasses, chiffon runner",
+     "pin_count": "NOT_SHOWN (title says 820)"
+    },
+    {
+     "url": "https://www.pinterest.com/rachelelisedesign/table-settings/",
+     "name": "900+ Best Table Settings ideas",
+     "description": "Wedding table settings, moody tables",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://www.pinterest.com/lindachenier/table-settings-themes/",
+     "name": "560 Table settings/themes ideas in 2026",
+     "description": "Farmers market, fall centerpiece",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://www.pinterest.com/fashionablehost/tablesetting-inspiration/",
+     "name": "720 Tablesetting Inspiration ideas",
+     "description": "NOT_SHOWN",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://pinterest.com/juliawheeler/tablescapes",
+     "name": "8 Tablescapes ideas",
+     "description": "Thanksgiving table decor",
+     "pin_count": "NOT_SHOWN"
+    }
+   ],
+   "competition": {
+    "rating": "Low",
+    "exact_title_matches": 1,
+    "fresh_2026_dated": 3,
+    "filler_ideas_pages": 0,
+    "rule": "heuristic_rule: High if exact>=5; Medium if exact 2-4 or fresh>=5; else Low. Exact = case-insensitive contiguous phrase in title (singular/plural variants not counted). Fresh = result carries a 2026 date field. Filler = pinterest.com/ideas pages only; product pins not classified."
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "No page fetched printed a growth figure"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "table setting ideas",
+    "secondary": [
+     "holiday table setting",
+     "tablescape ideas",
+     "simple dinner table"
+    ],
+    "board_name": "Table Setting Ideas",
+    "pin_title": "Table Setting Ideas for Holiday Dinners: Layered Plates, Linen Napkins and Candlelight",
+    "description": "Table setting ideas for a dinner that feels special without feeling fussy. Layer plates, fold linen napkins, mix glassware and add candles and greenery along the center. Save this to your hosting board and set a trial place setting before guests arrive.",
+    "design_note": "Overhead shot of one place setting plus the full table in a second frame; overlay 'Table setting ideas'. Seasonal (Christmas/New Year) angle is timely for December."
+   }
+  },
+  "lighting ideas": {
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No printed 'people searched this' line captured: no exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in search; only related-phrase pages did, and those counts were not used.",
+    "exact_match_ideas_url_found": "none surfaced",
+    "retrieval_time_utc": "2026-12-11T10:38Z",
+    "PINTEREST_PRINTED": null
+   },
+   "top_pins": [
+    {
+     "rank": 1,
+     "url": "https://pinterest.com/pin/360428776453493448",
+     "title": "10 Cozy Bedroom Lighting Ideas for a Warm & Relaxing Space",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": "2026-07-26",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 2,
+     "url": "https://pinterest.com/pin/16747829862889884",
+     "title": "Moody Lighting Ideas | Black & Gold Fixtures for a Dark Academia Home",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": "2026-09-21",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 3,
+     "url": "https://pinterest.com/pin/1108730002048440241",
+     "title": "20 Fresh Lighting Ideas for Living Room 2026",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": "2026-09-22",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 4,
+     "url": "https://pinterest.com/pin/364299057380764734",
+     "title": "18 Modern Bedroom Lighting Ideas You'll Love",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": "2025-09-09",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 5,
+     "url": "https://pinterest.com/pin/1045257394792071622",
+     "title": "19 Living Room Lighting Ideas for Cozy Evenings, Warm Layers & Beautiful Glow",
+     "type": "pin",
+     "exact_phrase_in_title": true,
+     "date": "2026-11-27",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 6,
+     "url": "https://pinterest.com/roomandboard/modern-lighting-ideas",
+     "title": "Modern Lighting Ideas | Room & Board | Pinterest",
+     "type": "board",
+     "exact_phrase_in_title": true,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 7,
+     "url": "https://pinterest.com/lampsplus/ceiling-light-ideas",
+     "title": "Ceiling Light Ideas | Lamps Plus | Pinterest",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 8,
+     "url": "https://pinterest.com/dazumalighting/ceiling-lighting-ideas",
+     "title": "Ceiling Lighting Ideas | Dazuma | Pinterest",
+     "type": "board",
+     "exact_phrase_in_title": true,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 9,
+     "url": "https://pinterest.com/pin/801851908708085321",
+     "title": "How to Light a Dark Green Living Room",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-11-08",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 10,
+     "url": "https://pinterest.com/lampsplus/outdoor-light-ideas",
+     "title": "Outdoor Light Ideas | Lamps Plus | Pinterest",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    }
+   ],
+   "common_title_wording": "Cozy, living room, bedroom, modern, layered, warm, ceiling",
+   "visuals": "Not inspected; snippets mention lamps, sconces, pendants, LED strips, chandeliers",
+   "boards_seen": [
+    {
+     "url": "https://pinterest.com/roomandboard/modern-lighting-ideas",
+     "name": "Modern Lighting Ideas",
+     "description": "Brand board, modern lighting for every room",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://pinterest.com/lampsplus/ceiling-light-ideas",
+     "name": "Ceiling Light Ideas",
+     "description": "Flush mount, semi-flush, hallway ceiling lights",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://pinterest.com/dazumalighting/ceiling-lighting-ideas",
+     "name": "Ceiling Lighting Ideas",
+     "description": "Ceiling spotlights, minimalist",
+     "pin_count": "NOT_SHOWN"
+    },
+    {
+     "url": "https://pinterest.com/lampsplus/outdoor-light-ideas",
+     "name": "Outdoor Light Ideas",
+     "description": "Porch, patio, landscape lighting",
+     "pin_count": "NOT_SHOWN"
+    }
+   ],
+   "competition": {
+    "rating": "High",
+    "exact_title_matches": 7,
+    "fresh_2026_dated": 5,
+    "filler_ideas_pages": 0,
+    "rule": "heuristic_rule: High if exact>=5; Medium if exact 2-4 or fresh>=5; else Low. Exact = case-insensitive contiguous phrase in title (singular/plural variants not counted). Fresh = result carries a 2026 date field. Filler = pinterest.com/ideas pages only; product pins not classified."
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "No page fetched printed a growth figure"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "lighting ideas",
+    "secondary": [
+     "living room lighting ideas",
+     "bedroom lighting ideas",
+     "layered lighting"
+    ],
+    "board_name": "Lighting Ideas for Every Room",
+    "pin_title": "Lighting Ideas for a Cozy Home: Layer Lamps, Sconces and Warm Bulbs Room by Room",
+    "description": "Lighting ideas that make a home feel warm in the dark months. Layer table and floor lamps with sconces, choose warm bulbs, and add a dimmer or accent light where you relax. Save this to your home decor board and test one new lamp placement tonight.",
+    "design_note": "Evening room photo with several lit sources visible; overlay 'Lighting ideas'. Heavy exact-title competition, so choose a room-specific variant as primary if ranking is hard (heuristic)."
+   }
+  },
+  "men winter outfits": {
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No printed 'people searched this' line captured: no exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in search; only related-phrase pages did, and those counts were not used.",
+    "exact_match_ideas_url_found": "none surfaced",
+    "retrieval_time_utc": "2026-12-11T10:38Z",
+    "PINTEREST_PRINTED": null
+   },
+   "top_pins": [
+    {
+     "rank": 1,
+     "url": "https://pinterest.com/pin/123215739808226664",
+     "title": "6 Winter Outfits for Men | Stylish & Easy Cold-Weather Looks",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-09-27",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 2,
+     "url": "https://pinterest.com/pin/795377984236876660",
+     "title": "Men's Winter Outfit Ideas | Casual Winter Travel Outfits for Men & Cold Weather Street Style",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-10-09",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 3,
+     "url": "https://pinterest.com/pin/1134555331162649459",
+     "title": "Camel Overcoat & Black Turtleneck | Old Money Winter Menswear 2026, New York Luxury Street Style",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-10-31",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 4,
+     "url": "https://pinterest.com/pin/718324209375897262",
+     "title": "Men's Winter Street Style",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-11-08",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 5,
+     "url": "https://ch.pinterest.com/pin/672373419415821231",
+     "title": "Winter Street Style Outfit for Men",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-11-22",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 6,
+     "url": "https://pinterest.com/pin/70437491849929",
+     "title": "Camel Coat Quiet Luxury Outfit for Men",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-11-02",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 7,
+     "url": "https://pinterest.com/pin/730286895918296286",
+     "title": "Men's Winter Outfit: Wool Overcoat, Taupe Knit",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-11-23",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 8,
+     "url": "https://pinterest.com/pin/mens-fall-outfit-idea-brown-sherpa-jacket-black-jeans-chelsea-boots-casual-winter-style--465067099045165260",
+     "title": "Men's Fall Outfit Idea: Brown Sherpa Jacket + Black Jeans + Chelsea Boots (Casual Winter Style)",
+     "type": "pin",
+     "exact_phrase_in_title": false,
+     "date": "2026-07-01",
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 9,
+     "url": "https://www.pinterest.com/puri0315/a-winter-outfit/",
+     "title": "460 A Winter Outfit ideas in 2026 | black puffer men outfit, men's parka outfit, ...",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    },
+    {
+     "rank": 10,
+     "url": "https://au.pinterest.com/beamodern/mens-winter-outfits/",
+     "title": "69 Best Men's winter outfits ideas",
+     "type": "board",
+     "exact_phrase_in_title": false,
+     "date": null,
+     "saves": "NOT_SHOWN"
+    }
+   ],
+   "common_title_wording": "Men's, winter, overcoat, turtleneck, old money, street style, casual",
+   "visuals": "Not inspected; snippets mention camel overcoat, turtleneck, Chelsea boots, puffer jackets",
+   "boards_seen": [
+    {
+     "url": "https://www.pinterest.com/puri0315/a-winter-outfit/",
+     "name": "460 A Winter Outfit ideas in 2026",
+     "description": "Black puffer, parka, down vest outfits",
+     "pin_count": "NOT_SHOWN (title says 460)"
+    },
+    {
+     "url": "https://au.pinterest.com/beamodern/mens-winter-outfits/",
+     "name": "69 Best Men's winter outfits ideas",
+     "description": "Overcoat casual, long coat outfits",
+     "pin_count": "NOT_SHOWN (title says 69)"
+    }
+   ],
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 0,
+    "fresh_2026_dated": 8,
+    "filler_ideas_pages": 0,
+    "rule": "heuristic_rule: High if exact>=5; Medium if exact 2-4 or fresh>=5; else Low. Exact = case-insensitive contiguous phrase in title (singular/plural variants not counted). Fresh = result carries a 2026 date field. Filler = pinterest.com/ideas pages only; product pins not classified."
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "No page fetched printed a growth figure"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "men winter outfits",
+    "secondary": [
+     "mens winter outfit ideas",
+     "old money winter outfit men",
+     "winter street style men"
+    ],
+    "board_name": "Men's Winter Outfits",
+    "pin_title": "Men Winter Outfits: Overcoat, Knit and Boots Combinations for Cold Days",
+    "description": "Men winter outfits that stay warm and look sharp. See how a wool overcoat works over a knit or turtleneck, how to layer a puffer for casual days, and which boots and scarves suit neutral palettes. Save this to your menswear board and plan a few repeatable outfits.",
+    "design_note": "Full-length street-style photo with coat and boots visible, muted palette; overlay 'Men winter outfits'. Strict exact phrase appears in no top-10 title; near variants ('Men's Winter Outfit(s)') do (heuristic)."
+   }
+  }
+ }
+}
