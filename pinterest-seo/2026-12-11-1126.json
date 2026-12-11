@@ -1,0 +1,1682 @@
+{
+ "meta": {
+  "run": "2026-12-11-1126",
+  "market": "US",
+  "pulled": "2026-12-11",
+  "tools": "TinyFish search (include_domains=pinterest.com, location=US) and fetch_content only",
+  "method_note": "SERP = TinyFish search results restricted to pinterest.com, not Pinterest's own logged-out ranking; may differ. Search query used is recorded per keyword. Saves never shown. Dates shown only when the search result carried one (a bare year means the title contains '2026', not a Pin date). Volume taken only from the exact-match pinterest.com/ideas/<slug>/<id>/ page fetched by TinyFish; search snippets not used. Only travel essentials printed a count. Trend growth not checked (no trends page fetched). Competition rule (heuristic_rule): High if exact-title >=4 of 10; Medium if 2-3; Low if 0-1; filler = ideas pages + shopping pages.",
+  "keywords_asked": 12,
+  "keywords_checked": 12,
+  "volumes_verified": 1
+ },
+ "keywords": [
+  {
+   "keyword": "winter outfit ideas",
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "Exact-match ideas page fetched with TinyFish but it printed no 'people searched this' line.",
+    "url": "https://pinterest.com/ideas/winter-outfit-ideas/905735895114"
+   },
+   "serp_query": "winter outfit ideas pinterest ideas",
+   "top_results": [
+    {
+     "title": "Cozy Winter Outfit Ideas for Women | Chic Camel Coat, Scarf & Boots",
+     "url": "https://es.pinterest.com/pin/732609064430406240",
+     "type": "Pin",
+     "date": "2026-10-26",
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Casual Winter Outfits",
+     "url": "https://www.pinterest.com/pinterestingpla/casual-winter-outfits/",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Winter Outfits Aesthetic",
+     "url": "https://www.pinterest.com/ideas/winter-outfits-aesthetic/958152834661/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "210 Winter Fashion ideas",
+     "url": "https://www.pinterest.com/belindaselene/winter-fashion/",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Men’s Winter Outfit Ideas | Casual Winter Travel Outfits for Men & Cold Weather Street Style",
+     "url": "https://pinterest.com/pin/795377984236876660",
+     "type": "Pin",
+     "date": "2026-10-09",
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Winter Wonderland Vibe: Black Leg Warmers & Earmuffs Chic & Warm Winter Outfit Ideas",
+     "url": "https://pinterest.com/pin/777645060709444085",
+     "type": "Pin",
+     "date": "2026-10-02",
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Cute Winter Outfits",
+     "url": "https://www.pinterest.com/ideas/cute-winter-outfits/900416457308/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Cool Winter",
+     "url": "https://www.pinterest.com/alywidman/cool-winter/",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "300 Winter outfits ideas",
+     "url": "https://de.pinterest.com/jleconteberlin/winter-outfits/",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Cozy Winter Outfit Inspo ❄️ Casual Girl Look in Snowy Cottage Aesthetic",
+     "url": "https://pinterest.com/pin/219972763045685454",
+     "type": "Pin",
+     "date": "2026-05-13",
+     "saves": null,
+     "exact_phrase_in_title": false
+    }
+   ],
+   "common_wording": "Titles lean on 'ideas', 'outfit(s)', 'cozy', 'women' and style qualifiers; boards use '900+ ... ideas in 2026' patterns where present.",
+   "visuals": "NOT_CHECKED: fetched content did not include image descriptions.",
+   "boards": [
+    {
+     "url": "https://www.pinterest.com/pinterestingpla/casual-winter-outfits/",
+     "name": "Casual Winter Outfits",
+     "description_wording": null,
+     "pin_count": null
+    },
+    {
+     "url": "https://www.pinterest.com/belindaselene/winter-fashion/",
+     "name": "210 Winter Fashion ideas",
+     "description_wording": null,
+     "pin_count": "210"
+    },
+    {
+     "url": "https://www.pinterest.com/alywidman/cool-winter/",
+     "name": "Cool Winter",
+     "description_wording": null,
+     "pin_count": null
+    },
+    {
+     "url": "https://de.pinterest.com/jleconteberlin/winter-outfits/",
+     "name": "300 Winter outfits ideas",
+     "description_wording": null,
+     "pin_count": "300"
+    }
+   ],
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 3,
+    "fresh_2026_dated": 4,
+    "filler_ideas_or_shopping": 2,
+    "boards_in_top10": 4,
+    "rule": "heuristic_rule"
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "trends page not fetched"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "winter outfit ideas",
+    "secondary": [
+     "cozy winter outfits",
+     "camel coat outfit",
+     "layered knit outfit"
+    ],
+    "board": "Winter Outfit Ideas: Cozy Layers & Cold-Weather Looks",
+    "title": "Winter Outfit Ideas: Cozy Layered Looks for Cold Days",
+    "description": "Build a warm winter wardrobe with layered knits, long coats, scarves and boots. Save these cozy winter outfit ideas for work, weekends and holiday plans, and mix pieces you already own for easy cold-weather style.",
+    "design": "Vertical 2:3 flat-lay or full-length outfit photo, neutral winter palette, short overlaid headline 'Winter Outfit Ideas'."
+   }
+  },
+  {
+   "keyword": "winter coats for women",
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in TinyFish search; slug-only URLs return an empty shell without the id.",
+    "url": null
+   },
+   "serp_query": "\"winter coats for women\" Pinterest ideas people searched this",
+   "top_results": [
+    {
+     "title": "Classy Winter Coats for Women",
+     "url": "https://www.pinterest.com/ideas/classy-winter-coats-for-women/904059577644/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Formal Winter Coats for Women | Pinterest",
+     "url": "https://pinterest.com/ideas/formal-winter-coats-for-women/895245727263",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Winter Coats for women",
+     "url": "https://pinterest.com/pin/winter-coats-for-women--32369691066554423",
+     "type": "Pin",
+     "date": "2024-11-10",
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Winter Coats Women Aesthetic",
+     "url": "https://www.pinterest.com/ideas/winter-coats-women-aesthetic/898787374401/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Women's Winter Coats",
+     "url": "https://www.pinterest.com/ideas/women%E2%80%99s-winter-coats/903490197088/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Long Winter Coats Women",
+     "url": "https://www.pinterest.com/ideas/long-winter-coats-women/954363797029/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Zara Winter Coat",
+     "url": "https://pinterest.com/ideas/zara-winter-coat/932047588029",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Winter Coat 2024",
+     "url": "https://www.pinterest.com/ideas/winter-coat-2024/942020489671/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "74 Winter Coats for Extreme Cold ideas | winter coats women, coats for women, winter coat",
+     "url": "https://pinterest.com/outfitideasfor/winter-coats-for-extreme-cold",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Petite Winter Coats",
+     "url": "https://www.pinterest.com/ideas/petite-winter-coats/930739853381/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    }
+   ],
+   "common_wording": "Titles lean on 'ideas', 'outfit(s)', 'cozy', 'women' and style qualifiers; boards use '900+ ... ideas in 2026' patterns where present.",
+   "visuals": "NOT_CHECKED: fetched content did not include image descriptions.",
+   "boards": [
+    {
+     "url": "https://pinterest.com/outfitideasfor/winter-coats-for-extreme-cold",
+     "name": "74 Winter Coats for Extreme Cold ideas | winter coats women, coats for women, winter coat",
+     "description_wording": null,
+     "pin_count": "74"
+    }
+   ],
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 3,
+    "fresh_2026_dated": 0,
+    "filler_ideas_or_shopping": 8,
+    "boards_in_top10": 1,
+    "rule": "heuristic_rule"
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "trends page not fetched"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "winter coats for women",
+    "secondary": [
+     "long wool coat outfit",
+     "puffer coat outfit",
+     "camel coat"
+    ],
+    "board": "Winter Coats for Women",
+    "title": "Winter Coats for Women: Wool, Puffer & Long Coat Styling",
+    "description": "Find the right winter coat for your climate and style. Compare long wool coats, puffers and tailored outerwear, then see how to pair each with knits, boots and scarves for warm, polished cold-weather outfits.",
+    "design": "Vertical 2:3 street-style photo of one standout coat, text overlay 'Winter Coats for Women', warm neutral tones."
+   }
+  },
+  {
+   "keyword": "boots outfit",
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in TinyFish search; slug-only URLs return an empty shell without the id.",
+    "url": null
+   },
+   "serp_query": "\"boots outfit\" Pinterest ideas people searched this",
+   "top_results": [
+    {
+     "title": "Black Suede Slouch Boots Outfit | Pinterest",
+     "url": "https://pinterest.com/ideas/black-suede-slouch-boots-outfit/937943542360",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Brown Mid Calf Boots Outfit | Pinterest",
+     "url": "https://pinterest.com/ideas/brown-mid-calf-boots-outfit/925957903942",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Black Boots Outfit | Pinterest",
+     "url": "https://pinterest.com/ideas/black-boots-outfit/913625605697",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Brown Over the Knee Boots Outfit",
+     "url": "https://pinterest.com/ideas/brown-over-the-knee-boots-outfit/933970889399",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Outfits with Dark Brown Boots",
+     "url": "https://pinterest.com/ideas/outfits-with-dark-brown-boots/897516075614",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Suede Boots Outfit | Pinterest",
+     "url": "https://pinterest.com/ideas/suede-boots-outfit/947259830642",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Black Chunky Boots Outfit Winter | Pinterest",
+     "url": "https://pinterest.com/ideas/black-chunky-boots-outfit-winter/900111056265",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Brown Chelsea Boots Outfit | Pinterest",
+     "url": "https://pinterest.com/ideas/brown-chelsea-boots-outfit/955575708059",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Long Brown Boots Outfits Fall",
+     "url": "https://pinterest.com/ideas/long-brown-boots-outfits-fall/899911737497",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Black Chelsea Boots Outfit 🖤 Cozy Fall & Winter Style",
+     "url": "https://pinterest.com/pin/386394843055834596",
+     "type": "Pin",
+     "date": "2026-10-17",
+     "saves": null,
+     "exact_phrase_in_title": true
+    }
+   ],
+   "common_wording": "Titles lean on 'ideas', 'outfit(s)', 'cozy', 'women' and style qualifiers; boards use '900+ ... ideas in 2026' patterns where present.",
+   "visuals": "NOT_CHECKED: fetched content did not include image descriptions.",
+   "boards": [],
+   "competition": {
+    "rating": "High",
+    "exact_title_matches": 9,
+    "fresh_2026_dated": 1,
+    "filler_ideas_or_shopping": 9,
+    "boards_in_top10": 0,
+    "rule": "heuristic_rule"
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "trends page not fetched"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "boots outfit",
+    "secondary": [
+     "brown boots outfit",
+     "chelsea boots outfit",
+     "winter boots outfit"
+    ],
+    "board": "Boots Outfit Ideas",
+    "title": "Boots Outfit Styling: Chelsea, Knee-High & Ankle Boots",
+    "description": "See how to wear ankle, Chelsea and knee-high boots with jeans, skirts, dresses and long coats. Save these boots outfit combinations for fall and winter, from relaxed weekends to dressed-up evenings.",
+    "design": "Vertical 2:3 close-to-full-length outfit shot with the boots clearly visible, headline 'Boots Outfit'."
+   }
+  },
+  {
+   "keyword": "home decor ideas",
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in TinyFish search; slug-only URLs return an empty shell without the id.",
+    "url": null
+   },
+   "serp_query": "\"home decor ideas\" Pinterest ideas people searched this",
+   "top_results": [
+    {
+     "title": "Simple Home Decoration",
+     "url": "https://www.pinterest.com/ideas/simple-home-decoration/917850441817/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Decorate your space with home decor ideas from Pinterest | Pinterest",
+     "url": "https://pinterest.com/ideas/home-decor/935249274030",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Home Decoration Ideas",
+     "url": "https://pinterest.com/ideas/home-decoration-ideas/914066086767",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Unique Home Decor Ideas",
+     "url": "https://www.pinterest.com/ideas/unique-home-decor-ideas/910648261653/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Cute Home Decor Crafts",
+     "url": "https://www.pinterest.com/ideas/cute-home-decor-crafts/909390956090/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Trendy Home Decor Ideas",
+     "url": "https://pinterest.com/ideas/trendy-home-decor-ideas/955442990865",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "900+ Home decor ideas in 2026 | home, home decor, dream spaces",
+     "url": "https://pinterest.com/pinterest/home-decor",
+     "type": "board",
+     "date": "2026-10-12",
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Home Decor Ideas | Transform Your Home with Ease",
+     "url": "https://www.pinterest.com/pin/2392606047526589/",
+     "type": "Pin",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Simple Home Decor Ideas",
+     "url": "https://www.pinterest.com/ideas/simple-home-decor-ideas/905836600345/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Latest Home Decor Trends",
+     "url": "https://pinterest.com/ideas/latest-home-decor-trends/917591997222",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    }
+   ],
+   "common_wording": "Titles lean on 'ideas', 'outfit(s)', 'cozy', 'women' and style qualifiers; boards use '900+ ... ideas in 2026' patterns where present.",
+   "visuals": "NOT_CHECKED: fetched content did not include image descriptions.",
+   "boards": [
+    {
+     "url": "https://pinterest.com/pinterest/home-decor",
+     "name": "900+ Home decor ideas in 2026 | home, home decor, dream spaces",
+     "description_wording": null,
+     "pin_count": "900+"
+    }
+   ],
+   "competition": {
+    "rating": "High",
+    "exact_title_matches": 6,
+    "fresh_2026_dated": 1,
+    "filler_ideas_or_shopping": 8,
+    "boards_in_top10": 1,
+    "rule": "heuristic_rule"
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "trends page not fetched"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "home decor ideas",
+    "secondary": [
+     "cozy home decor",
+     "affordable home decor",
+     "living room decor"
+    ],
+    "board": "Home Decor Ideas",
+    "title": "Home Decor Ideas for a Warm, Lived-In Space",
+    "description": "Refresh your rooms with practical home decor ideas: layered textiles, warm lighting, wall art and simple styling touches. Save what suits your space and build a home that feels welcoming through every season.",
+    "design": "Vertical 2:3 styled-room photo with natural light, minimal overlay text 'Home Decor Ideas'."
+   }
+  },
+  {
+   "keyword": "christmas decor ideas",
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "Exact-match ideas page fetched with TinyFish but it printed no 'people searched this' line.",
+    "url": "https://pinterest.com/ideas/christmas-decor-ideas/906570266861"
+   },
+   "serp_query": "\"christmas decor ideas\" Pinterest ideas people searched this",
+   "top_results": [
+    {
+     "title": "Christmas Decor Ideas | Pinterest",
+     "url": "https://pinterest.com/ideas/christmas-decor-ideas/906570266861",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Christmas Decorating Ideas for the Home | Pinterest",
+     "url": "https://pinterest.com/ideas/christmas-decorating-ideas-for-the-home/924535148156",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Christmas Decor Ideas Home | Pinterest",
+     "url": "https://pinterest.com/ideas/christmas-decor-ideas-home/913848151814",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Cozy Christmas Decor Ideas",
+     "url": "https://pinterest.com/ideas/cozy-christmas-decor-ideas/921637174283",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Swan Lake Christmas Decor Ideas | Pink Nutcrackers & Ballerina-Inspired Christmas Aesthetic",
+     "url": "https://pinterest.com/pin/382383824637505478",
+     "type": "Pin",
+     "date": "2026-10-29",
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Blue & Champagne Christmas Decor Ideas | Elegant Christmas 2026",
+     "url": "https://pinterest.com/pin/397583473378516435",
+     "type": "Pin",
+     "date": "2026-11-12",
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Pinterest Christmas Decorating Ideas for Inside Living Room",
+     "url": "https://www.pinterest.com/ideas/pinterest-christmas-decorating-ideas-for-inside-living-room/920830865503/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Christmas Decoration Examples",
+     "url": "https://www.pinterest.com/ideas/christmas-decoration-examples/926571560474/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Minimalist Christmas Decor",
+     "url": "https://www.pinterest.com/ideas/minimalist-christmas-decor/940924243853/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "900+ Christmas Decorating ideas in 2026",
+     "url": "https://www.pinterest.com/onekindesign/christmas-decorating/",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    }
+   ],
+   "common_wording": "Titles lean on 'ideas', 'outfit(s)', 'cozy', 'women' and style qualifiers; boards use '900+ ... ideas in 2026' patterns where present.",
+   "visuals": "NOT_CHECKED: fetched content did not include image descriptions.",
+   "boards": [
+    {
+     "url": "https://www.pinterest.com/onekindesign/christmas-decorating/",
+     "name": "900+ Christmas Decorating ideas in 2026",
+     "description_wording": null,
+     "pin_count": "900+"
+    }
+   ],
+   "competition": {
+    "rating": "High",
+    "exact_title_matches": 5,
+    "fresh_2026_dated": 2,
+    "filler_ideas_or_shopping": 7,
+    "boards_in_top10": 1,
+    "rule": "heuristic_rule"
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "trends page not fetched"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "christmas decor ideas",
+    "secondary": [
+     "cozy christmas decor",
+     "christmas mantel decor",
+     "small apartment christmas decor"
+    ],
+    "board": "Christmas Decor Ideas",
+    "title": "Christmas Decor Ideas: Cozy Mantels, Trees & Tablescapes",
+    "description": "Decorate for the holidays with warm lights, natural garlands, ornaments and layered textures. Save Christmas decor ideas for the mantel, tree, entryway and dining table, from classic red and green to soft neutral palettes.",
+    "design": "Vertical 2:3 photo of one styled spot (mantel or tree corner) with warm glow, headline 'Christmas Decor Ideas'."
+   }
+  },
+  {
+   "keyword": "cozy bedroom ideas",
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in TinyFish search; slug-only URLs return an empty shell without the id.",
+    "url": null
+   },
+   "serp_query": "\"cozy bedroom ideas\" Pinterest ideas people searched this",
+   "top_results": [
+    {
+     "title": "Cozy Bed",
+     "url": "https://www.pinterest.com/ideas/cozy-bed/959354957883/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Sage Green Cozy Bedroom",
+     "url": "https://pinterest.com/ideas/sage-green-cozy-bedroom/921793490807",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Cozy Bedroom",
+     "url": "https://www.pinterest.com/ideas/cozy-bedroom/936122140305/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Aesthetic Bed Ideas Cozy | Pinterest",
+     "url": "https://pinterest.com/ideas/aesthetic-bed-ideas-cozy/923600982118",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Cozy Room Aesthetic",
+     "url": "https://www.pinterest.com/ideas/cozy-room-aesthetic/923916801775/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "900+ Best Cozy bedroom ideas",
+     "url": "https://www.pinterest.com/paigeyancey12/cozy-bedroom/",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Cozy Bedroom for Couples",
+     "url": "https://www.pinterest.com/ideas/cozy-bedroom-for-couples/918379092237/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Warm Cozy Bedroom",
+     "url": "https://www.pinterest.com/ideas/warm-cozy-bedroom/960858825734/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "180 Cozy bedroom ideas in 2026 | cozy bedroom, bedroom inspirations, bedroom makeover",
+     "url": "https://pinterest.com/kyrieavalosrolf/cozy-bedroom",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Appartment Decor Ideas Cozy Bedroom",
+     "url": "https://pinterest.com/ideas/appartment-decor-ideas-cozy-bedroom/908479755556",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    }
+   ],
+   "common_wording": "Titles lean on 'ideas', 'outfit(s)', 'cozy', 'women' and style qualifiers; boards use '900+ ... ideas in 2026' patterns where present.",
+   "visuals": "NOT_CHECKED: fetched content did not include image descriptions.",
+   "boards": [
+    {
+     "url": "https://www.pinterest.com/paigeyancey12/cozy-bedroom/",
+     "name": "900+ Best Cozy bedroom ideas",
+     "description_wording": null,
+     "pin_count": "900+"
+    },
+    {
+     "url": "https://pinterest.com/kyrieavalosrolf/cozy-bedroom",
+     "name": "180 Cozy bedroom ideas in 2026 | cozy bedroom, bedroom inspirations, bedroom makeover",
+     "description_wording": null,
+     "pin_count": "180"
+    }
+   ],
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 2,
+    "fresh_2026_dated": 0,
+    "filler_ideas_or_shopping": 8,
+    "boards_in_top10": 2,
+    "rule": "heuristic_rule"
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "trends page not fetched"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "cozy bedroom ideas",
+    "secondary": [
+     "warm bedroom decor",
+     "layered bedding",
+     "bedroom lighting"
+    ],
+    "board": "Cozy Bedroom Ideas",
+    "title": "Cozy Bedroom Ideas: Layered Bedding, Warm Light & Soft Textures",
+    "description": "Turn your bedroom into a calm winter retreat with layered bedding, warm lamps, soft rugs and natural textures. Save cozy bedroom ideas that work for small rooms and renters, using swaps that do not need a renovation.",
+    "design": "Vertical 2:3 bed-focused photo in warm evening light, headline 'Cozy Bedroom Ideas'."
+   }
+  },
+  {
+   "keyword": "kitchen organization ideas",
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in TinyFish search; slug-only URLs return an empty shell without the id.",
+    "url": null
+   },
+   "serp_query": "\"kitchen organization ideas\" Pinterest ideas people searched this",
+   "top_results": [
+    {
+     "title": "Kitchen Organization Ideas Without Cabinet",
+     "url": "https://www.pinterest.com/ideas/kitchen-organization-ideas-without-cabinet/901093363601/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "89 ! Studio Dearborn Kitchen Organization ! ideas | kitchen design, kitchen, kitchen organization",
+     "url": "https://pinterest.com/studiodearborn/studio-dearborn-kitchen-organization",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Modular Kitchen Organization Ideas",
+     "url": "https://www.pinterest.com/ideas/modular-kitchen-organization-ideas/919670801218/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Aesthetic Kitchen Organization Ideas",
+     "url": "https://www.pinterest.com/ideas/aesthetic-kitchen-organization-ideas/929975460434/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "460 Organizing Your Kitchen ideas | kitchen organization, kitchen hacks organization, cool kitchens",
+     "url": "https://pinterest.com/marthastewart/organizing-your-kitchen",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "340 Kitchen Organization Ideas in 2026 | kitchen organization, kitchen, unclutter",
+     "url": "https://pinterest.com/growinganything/kitchen-organization-ideas",
+     "type": "board",
+     "date": "2026",
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "54 KITCHEN 🍽️ | Organized Marie ideas in 2026 | kitchen organization, clever storage solutions, organization",
+     "url": "https://pinterest.com/organizedmarie/kitchen-organized-marie",
+     "type": "board",
+     "date": "2026",
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Indian Kitchen Organization Ideas",
+     "url": "https://www.pinterest.com/ideas/indian-kitchen-organization-ideas/948421504552/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "89 Kitchen organization ideas in 2026 | kitchen organization, organization hacks, organization",
+     "url": "https://pinterest.com/chaylorandmads/kitchen-organization",
+     "type": "board",
+     "date": "2026",
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Kitchen Organization",
+     "url": "https://pinterest.com/fromh2hdesign/kitchen-organization",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    }
+   ],
+   "common_wording": "Titles lean on 'ideas', 'outfit(s)', 'cozy', 'women' and style qualifiers; boards use '900+ ... ideas in 2026' patterns where present.",
+   "visuals": "NOT_CHECKED: fetched content did not include image descriptions.",
+   "boards": [
+    {
+     "url": "https://pinterest.com/studiodearborn/studio-dearborn-kitchen-organization",
+     "name": "89 ! Studio Dearborn Kitchen Organization ! ideas | kitchen design, kitchen, kitchen organization",
+     "description_wording": null,
+     "pin_count": "89"
+    },
+    {
+     "url": "https://pinterest.com/marthastewart/organizing-your-kitchen",
+     "name": "460 Organizing Your Kitchen ideas | kitchen organization, kitchen hacks organization, cool kitchens",
+     "description_wording": null,
+     "pin_count": "460"
+    },
+    {
+     "url": "https://pinterest.com/growinganything/kitchen-organization-ideas",
+     "name": "340 Kitchen Organization Ideas in 2026 | kitchen organization, kitchen, unclutter",
+     "description_wording": null,
+     "pin_count": "340"
+    },
+    {
+     "url": "https://pinterest.com/organizedmarie/kitchen-organized-marie",
+     "name": "54 KITCHEN 🍽️ | Organized Marie ideas in 2026 | kitchen organization, clever storage solutions, organization",
+     "description_wording": null,
+     "pin_count": "54"
+    },
+    {
+     "url": "https://pinterest.com/chaylorandmads/kitchen-organization",
+     "name": "89 Kitchen organization ideas in 2026 | kitchen organization, organization hacks, organization",
+     "description_wording": null,
+     "pin_count": "89"
+    },
+    {
+     "url": "https://pinterest.com/fromh2hdesign/kitchen-organization",
+     "name": "Kitchen Organization",
+     "description_wording": null,
+     "pin_count": null
+    }
+   ],
+   "competition": {
+    "rating": "High",
+    "exact_title_matches": 6,
+    "fresh_2026_dated": 3,
+    "filler_ideas_or_shopping": 4,
+    "boards_in_top10": 6,
+    "rule": "heuristic_rule"
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "trends page not fetched"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "kitchen organization ideas",
+    "secondary": [
+     "pantry organization",
+     "kitchen drawer organizer",
+     "small kitchen storage"
+    ],
+    "board": "Kitchen Organization Ideas",
+    "title": "Kitchen Organization Ideas for Pantry, Drawers & Counters",
+    "description": "Get a kitchen that is easier to cook in with simple storage fixes for the pantry, cabinets, drawers and countertops. Save kitchen organization ideas that suit small kitchens and work with the containers and shelves you may already own.",
+    "design": "Vertical 2:3 tidy pantry or drawer photo with labeled containers, headline 'Kitchen Organization Ideas'."
+   }
+  },
+  {
+   "keyword": "bathroom decor ideas",
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "Exact-match ideas page fetched with TinyFish but it printed no 'people searched this' line.",
+    "url": "https://www.pinterest.com/ideas/bathroom-decor-ideas/928829573532/"
+   },
+   "serp_query": "\"bathroom decor ideas\" Pinterest ideas people searched this",
+   "top_results": [
+    {
+     "title": "Bathroom Decor Ideas on a Budget",
+     "url": "https://www.pinterest.com/ideas/bathroom-decor-ideas-on-a-budget/940517484825/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Bathroom Decor Ideas",
+     "url": "https://www.pinterest.com/ideas/bathroom-decor-ideas/928829573532/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Dark Moody Bathroom Ideas",
+     "url": "https://pinterest.com/ideas/dark-moody-bathroom-ideas/943668928189",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "White Bathrooms with Wood Accents",
+     "url": "https://pinterest.com/ideas/white-bathrooms-with-wood-accents/929008789559",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "900+ Best Bathroom Decor ideas",
+     "url": "https://www.pinterest.com/mykukun/bathroom-decor/",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Pinterest Bathroom Ideas",
+     "url": "https://www.pinterest.com/ideas/pinterest-bathroom-ideas/933745686826/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "160 Bathroom Decor Ideas in 2026 | aesthetic bathroom, tiny bathrooms, modern bathroom decor",
+     "url": "https://pinterest.com/diycozyliving/bathroom-decor-ideas",
+     "type": "board",
+     "date": "2026-07-04",
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "200 Bathroom Decor Ideas in 2026 | bathroom decor, powder room small, bathroom",
+     "url": "https://pinterest.com/homlyideas/bathroom-decor-ideas",
+     "type": "board",
+     "date": "2026",
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Bathroom Decor Ideas Amazon",
+     "url": "https://www.pinterest.com/ideas/bathroom-decor-ideas-amazon/947741561602/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "24 Bathroom Decor Ideas in 2026 | beautiful bathroom decor, elegant tiles, bathroom decor",
+     "url": "https://pinterest.com/homedecorandhousedecorating/bathroom-decor-ideas",
+     "type": "board",
+     "date": "2026",
+     "saves": null,
+     "exact_phrase_in_title": true
+    }
+   ],
+   "common_wording": "Titles lean on 'ideas', 'outfit(s)', 'cozy', 'women' and style qualifiers; boards use '900+ ... ideas in 2026' patterns where present.",
+   "visuals": "NOT_CHECKED: fetched content did not include image descriptions.",
+   "boards": [
+    {
+     "url": "https://www.pinterest.com/mykukun/bathroom-decor/",
+     "name": "900+ Best Bathroom Decor ideas",
+     "description_wording": null,
+     "pin_count": "900+"
+    },
+    {
+     "url": "https://pinterest.com/diycozyliving/bathroom-decor-ideas",
+     "name": "160 Bathroom Decor Ideas in 2026 | aesthetic bathroom, tiny bathrooms, modern bathroom decor",
+     "description_wording": null,
+     "pin_count": "160"
+    },
+    {
+     "url": "https://pinterest.com/homlyideas/bathroom-decor-ideas",
+     "name": "200 Bathroom Decor Ideas in 2026 | bathroom decor, powder room small, bathroom",
+     "description_wording": null,
+     "pin_count": "200"
+    },
+    {
+     "url": "https://pinterest.com/homedecorandhousedecorating/bathroom-decor-ideas",
+     "name": "24 Bathroom Decor Ideas in 2026 | beautiful bathroom decor, elegant tiles, bathroom decor",
+     "description_wording": null,
+     "pin_count": "24"
+    }
+   ],
+   "competition": {
+    "rating": "High",
+    "exact_title_matches": 7,
+    "fresh_2026_dated": 3,
+    "filler_ideas_or_shopping": 6,
+    "boards_in_top10": 4,
+    "rule": "heuristic_rule"
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "trends page not fetched"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "bathroom decor ideas",
+    "secondary": [
+     "small bathroom decor",
+     "spa bathroom ideas",
+     "guest bathroom decor"
+    ],
+    "board": "Bathroom Decor Ideas",
+    "title": "Bathroom Decor Ideas: Spa Touches for Small & Guest Baths",
+    "description": "Style your bathroom with towels, plants, mirrors, lighting and small accents that make the room feel calm and clean. Save bathroom decor ideas for small spaces, guest baths and rentals, with easy swaps instead of remodeling.",
+    "design": "Vertical 2:3 bright bathroom vignette (towels, plant, mirror), headline 'Bathroom Decor Ideas'."
+   }
+  },
+  {
+   "keyword": "jewelry ideas",
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in TinyFish search; slug-only URLs return an empty shell without the id.",
+    "url": null
+   },
+   "serp_query": "\"jewelry ideas\" Pinterest ideas people searched this",
+   "top_results": [
+    {
+     "title": "Nautical Jewelry",
+     "url": "https://pinterest.com/ideas/nautical-jewelry/905913872979",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Handmade Aesthetic Jewelry",
+     "url": "https://www.pinterest.com/ideas/handmade-aesthetic-jewelry/930319465688/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Best Everyday Jewelry",
+     "url": "https://pinterest.com/ideas/best-everyday-jewelry/899604294036",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Silver and Gold Jewelry Mixing",
+     "url": "https://pinterest.com/ideas/silver-and-gold-jewelry-mixing/945437676094",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "190 Best Trendy Jewelry ideas",
+     "url": "https://www.pinterest.com/rosssimons/trendy-jewelry/",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Pinterest Jewellery Ideas",
+     "url": "https://www.pinterest.com/ideas/pinterest-jewellery-ideas/955286994229/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Jewelry Inspo",
+     "url": "https://www.pinterest.com/ideas/jewelry-inspo/944920609470/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "360 Best JEWELRY ideas",
+     "url": "https://www.pinterest.com/newdarlings/jewelry/",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Handmade Jewelry Design Ideas",
+     "url": "https://www.pinterest.com/ideas/handmade-jewelry-design-ideas/905856785806/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "900+ Best DIY Jewelry Ideas | jewelry making, jewelry, diy jewelry",
+     "url": "https://pinterest.com/emilywarne/diy-jewelry-ideas",
+     "type": "board",
+     "date": "2025-11-08",
+     "saves": null,
+     "exact_phrase_in_title": true
+    }
+   ],
+   "common_wording": "Titles lean on 'ideas', 'outfit(s)', 'cozy', 'women' and style qualifiers; boards use '900+ ... ideas in 2026' patterns where present.",
+   "visuals": "NOT_CHECKED: fetched content did not include image descriptions.",
+   "boards": [
+    {
+     "url": "https://www.pinterest.com/rosssimons/trendy-jewelry/",
+     "name": "190 Best Trendy Jewelry ideas",
+     "description_wording": null,
+     "pin_count": "190"
+    },
+    {
+     "url": "https://www.pinterest.com/newdarlings/jewelry/",
+     "name": "360 Best JEWELRY ideas",
+     "description_wording": null,
+     "pin_count": "360"
+    },
+    {
+     "url": "https://pinterest.com/emilywarne/diy-jewelry-ideas",
+     "name": "900+ Best DIY Jewelry Ideas | jewelry making, jewelry, diy jewelry",
+     "description_wording": null,
+     "pin_count": "900+"
+    }
+   ],
+   "competition": {
+    "rating": "Medium",
+    "exact_title_matches": 3,
+    "fresh_2026_dated": 0,
+    "filler_ideas_or_shopping": 7,
+    "boards_in_top10": 3,
+    "rule": "heuristic_rule"
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "trends page not fetched"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "jewelry ideas",
+    "secondary": [
+     "everyday jewelry",
+     "gold and silver mixing",
+     "jewelry stacking"
+    ],
+    "board": "Jewelry Ideas",
+    "title": "Jewelry Ideas: Everyday Layers, Stacks & Mixed Metals",
+    "description": "Explore jewelry ideas for everyday wear: delicate necklace layers, ring and bracelet stacks, and mixed gold and silver looks. Save the styles you like and see how small pieces can finish a winter outfit.",
+    "design": "Vertical 2:3 close-up of layered jewelry on a neutral background, headline 'Jewelry Ideas'."
+   }
+  },
+  {
+   "keyword": "handbags for women",
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in TinyFish search; slug-only URLs return an empty shell without the id.",
+    "url": null
+   },
+   "serp_query": "\"handbags for women\" Pinterest ideas people searched this",
+   "top_results": [
+    {
+     "title": "Everyday Handbags for Women",
+     "url": "https://www.pinterest.com/ideas/everyday-handbags-for-women/894753118965/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Discover 900+ Handbags for Women and bags ideas | purses, purses and bags, bags designer and more",
+     "url": "https://pinterest.com/oneawesomemomma/handbags-for-women",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Hobo Crossbody Bag | Pinterest",
+     "url": "https://pinterest.com/ideas/hobo-crossbody-bag/903462734389",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Small Hand Bags",
+     "url": "https://pinterest.com/ideas/small-hand-bags/959572641956",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "900+ Handmade Handbags For Women ideas | handmade handbags, leather handbags, leather",
+     "url": "https://pinterest.com/everhandmade/handmade-handbags-for-women",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Inspired Handbags",
+     "url": "https://www.pinterest.com/ideas/inspired-handbags/895138616531/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "150 Beautiful Handbags for Women",
+     "url": "https://www.pinterest.com/herfashionedlife/beautiful-handbags-for-women-designer-handbags/",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "900+ Best Women's Bags ideas",
+     "url": "https://www.pinterest.com/fineleather/womens-bags/",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Casual Handbags For Women - Shop on Pinterest",
+     "url": "https://pinterest.com/shopping/casual-handbags-for-women/939951798515",
+     "type": "shopping page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Aesthetic Bags",
+     "url": "https://www.pinterest.com/ideas/aesthetic-bags/913227483515/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    }
+   ],
+   "common_wording": "Titles lean on 'ideas', 'outfit(s)', 'cozy', 'women' and style qualifiers; boards use '900+ ... ideas in 2026' patterns where present.",
+   "visuals": "NOT_CHECKED: fetched content did not include image descriptions.",
+   "boards": [
+    {
+     "url": "https://pinterest.com/oneawesomemomma/handbags-for-women",
+     "name": "Discover 900+ Handbags for Women and bags ideas | purses, purses and bags, bags designer and more",
+     "description_wording": null,
+     "pin_count": null
+    },
+    {
+     "url": "https://pinterest.com/everhandmade/handmade-handbags-for-women",
+     "name": "900+ Handmade Handbags For Women ideas | handmade handbags, leather handbags, leather",
+     "description_wording": null,
+     "pin_count": "900+"
+    },
+    {
+     "url": "https://www.pinterest.com/herfashionedlife/beautiful-handbags-for-women-designer-handbags/",
+     "name": "150 Beautiful Handbags for Women",
+     "description_wording": null,
+     "pin_count": "150"
+    },
+    {
+     "url": "https://www.pinterest.com/fineleather/womens-bags/",
+     "name": "900+ Best Women's Bags ideas",
+     "description_wording": null,
+     "pin_count": "900+"
+    }
+   ],
+   "competition": {
+    "rating": "High",
+    "exact_title_matches": 5,
+    "fresh_2026_dated": 0,
+    "filler_ideas_or_shopping": 6,
+    "boards_in_top10": 4,
+    "rule": "heuristic_rule"
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "trends page not fetched"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "handbags for women",
+    "secondary": [
+     "everyday handbag",
+     "crossbody bag outfit",
+     "winter bag"
+    ],
+    "board": "Handbags for Women",
+    "title": "Handbags for Women: Everyday Totes, Crossbodies & Shoulder Bags",
+    "description": "Browse handbag styles for daily life: roomy totes, compact crossbodies and structured shoulder bags. Save handbags for women that pair with winter coats and boots, and think about size, strap and what you carry each day.",
+    "design": "Vertical 2:3 product-in-context shot of a bag with a coat sleeve, headline 'Handbags for Women'."
+   }
+  },
+  {
+   "keyword": "travel essentials",
+   "search_volume": {
+    "value": "220k",
+    "status": "PINTEREST_PRINTED",
+    "url": "https://www.pinterest.com/ideas/travel-essentials/896259673406/",
+    "retrieved_utc": "2026-12-11 UTC (exact time not captured)",
+    "printed_line": "220k people searched this"
+   },
+   "serp_query": "\"travel essentials\" Pinterest ideas people searched this",
+   "top_results": [
+    {
+     "title": "Travel Essentials",
+     "url": "https://www.pinterest.com/ideas/travel-essentials/896259673406/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "12 Travel ideas | travel, beach life hacks, carry on essentials",
+     "url": "https://pinterest.com/chicaandjo/travel",
+     "type": "board",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Long Travel Essentials",
+     "url": "https://www.pinterest.com/ideas/long-travel-essentials/895216719109/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Travel Essentials for Women",
+     "url": "https://www.pinterest.com/ideas/travel-essentials-for-women/904973420430/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Target Travel Essentials",
+     "url": "https://www.pinterest.com/ideas/target-travel-essentials/958554312991/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "560 Travel essentials ideas in 2026 | travel essentials, wellness travel, luxury train",
+     "url": "https://pinterest.com/jetset_latam/travel-essentials",
+     "type": "board",
+     "date": "2026",
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Preppy Travel Essentials",
+     "url": "https://www.pinterest.com/ideas/preppy-travel-essentials/913861060701/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "290 Travel Essentials ideas in 2026 | travel essentials, marley lilly, monogram",
+     "url": "https://pinterest.com/marleylilly/travel-essentials",
+     "type": "board",
+     "date": "2026",
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "68 Travel Essentials ideas | travel items, travel accessories, luxury packaging",
+     "url": "https://pinterest.com/linkinbiopage/travel-essentials",
+     "type": "board",
+     "date": "2025-01-21",
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "44 Travel Essentials ideas | versatile crossbody travel bag with zipper closure, adjustable crossbody shoulder bag for vacation, best travel backpack",
+     "url": "https://pinterest.com/halfhalftravel/travel-essentials",
+     "type": "board",
+     "date": "2024-10-13",
+     "saves": null,
+     "exact_phrase_in_title": true
+    }
+   ],
+   "common_wording": "Titles lean on 'ideas', 'outfit(s)', 'cozy', 'women' and style qualifiers; boards use '900+ ... ideas in 2026' patterns where present.",
+   "visuals": "NOT_CHECKED: fetched content did not include image descriptions.",
+   "boards": [
+    {
+     "url": "https://pinterest.com/chicaandjo/travel",
+     "name": "12 Travel ideas | travel, beach life hacks, carry on essentials",
+     "description_wording": null,
+     "pin_count": "12"
+    },
+    {
+     "url": "https://pinterest.com/jetset_latam/travel-essentials",
+     "name": "560 Travel essentials ideas in 2026 | travel essentials, wellness travel, luxury train",
+     "description_wording": null,
+     "pin_count": "560"
+    },
+    {
+     "url": "https://pinterest.com/marleylilly/travel-essentials",
+     "name": "290 Travel Essentials ideas in 2026 | travel essentials, marley lilly, monogram",
+     "description_wording": null,
+     "pin_count": "290"
+    },
+    {
+     "url": "https://pinterest.com/linkinbiopage/travel-essentials",
+     "name": "68 Travel Essentials ideas | travel items, travel accessories, luxury packaging",
+     "description_wording": null,
+     "pin_count": "68"
+    },
+    {
+     "url": "https://pinterest.com/halfhalftravel/travel-essentials",
+     "name": "44 Travel Essentials ideas | versatile crossbody travel bag with zipper closure, adjustable crossbody shoulder bag for vacation, best travel backpack",
+     "description_wording": null,
+     "pin_count": "44"
+    }
+   ],
+   "competition": {
+    "rating": "High",
+    "exact_title_matches": 9,
+    "fresh_2026_dated": 2,
+    "filler_ideas_or_shopping": 5,
+    "boards_in_top10": 5,
+    "rule": "heuristic_rule"
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "trends page not fetched"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "travel essentials",
+    "secondary": [
+     "travel essentials for women",
+     "carry on essentials",
+     "packing checklist"
+    ],
+    "board": "Travel Essentials",
+    "title": "Travel Essentials Checklist: Carry-On Items Worth Packing",
+    "description": "Pack with less stress using a simple checklist of carry-on items: documents, chargers, toiletries, comfort pieces and organizers. Save these travel essentials for road trips, flights and weekend getaways.",
+    "design": "Vertical 2:3 flat-lay of carry-on items on a clean background, headline 'Travel Essentials'."
+   }
+  },
+  {
+   "keyword": "gift ideas for her",
+   "search_volume": {
+    "value": null,
+    "status": "UNAVAILABLE",
+    "reason": "No exact-match pinterest.com/ideas/<slug>/<id>/ page surfaced in TinyFish search; slug-only URLs return an empty shell without the id.",
+    "url": null
+   },
+   "serp_query": "\"gift ideas for her\" Pinterest ideas people searched this",
+   "top_results": [
+    {
+     "title": "Personalised Gifts for Her | Pinterest",
+     "url": "https://pinterest.com/ideas/personalised-gifts-for-her/935042808429",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Birthday Gift Ideas for Her",
+     "url": "https://www.pinterest.com/ideas/birthday-gift-ideas-for-her/900701251777/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "25 Birthday Gift Ideas for Her",
+     "url": "https://www.pinterest.com/ideas/25-birthday-gift-ideas-for-her/928262209088/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "57 Gifts Ideas for Her in 2026 | college girl gifts, gifts for older women, sister in law gifts",
+     "url": "https://pinterest.com/giftideascafe/gifts-ideas-for-her",
+     "type": "board",
+     "date": "2026-07-01",
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Unique Gift Ideas",
+     "url": "https://www.pinterest.com/ideas/unique-gift-ideas/950158189340/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "900+ Cute Gift Ideas for Her in 2026 | beach gift box ideas, beach themed gift box, cute gifts",
+     "url": "https://pinterest.com/sweettomorrowco/cute-gift-ideas-for-her",
+     "type": "board",
+     "date": "2026-08-14",
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "110 Gift Ideas for Her in 2026 | gifts for boyfriend parents, gifts for work colleagues, cheap christmas gifts",
+     "url": "https://pinterest.com/parentpresents/gift-ideas-for-her",
+     "type": "board",
+     "date": "2026-01-06",
+     "saves": null,
+     "exact_phrase_in_title": true
+    },
+    {
+     "title": "Women Gifts",
+     "url": "https://www.pinterest.com/ideas/women-gifts/923550976131/",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Girlfriends Day Gift Ideas",
+     "url": "https://pinterest.com/ideas/girlfriends-day-gift-ideas/951699203330",
+     "type": "ideas page",
+     "date": null,
+     "saves": null,
+     "exact_phrase_in_title": false
+    },
+    {
+     "title": "Best Gift Ideas for Her 🎁 | Luxury Self-Care Gift Box, Cute Care Package & Amazon Finds",
+     "url": "https://pinterest.com/pin/1069393874040946671",
+     "type": "Pin",
+     "date": "2026-09-27",
+     "saves": null,
+     "exact_phrase_in_title": true
+    }
+   ],
+   "common_wording": "Titles lean on 'ideas', 'outfit(s)', 'cozy', 'women' and style qualifiers; boards use '900+ ... ideas in 2026' patterns where present.",
+   "visuals": "NOT_CHECKED: fetched content did not include image descriptions.",
+   "boards": [
+    {
+     "url": "https://pinterest.com/giftideascafe/gifts-ideas-for-her",
+     "name": "57 Gifts Ideas for Her in 2026 | college girl gifts, gifts for older women, sister in law gifts",
+     "description_wording": null,
+     "pin_count": "57"
+    },
+    {
+     "url": "https://pinterest.com/sweettomorrowco/cute-gift-ideas-for-her",
+     "name": "900+ Cute Gift Ideas for Her in 2026 | beach gift box ideas, beach themed gift box, cute gifts",
+     "description_wording": null,
+     "pin_count": "900+"
+    },
+    {
+     "url": "https://pinterest.com/parentpresents/gift-ideas-for-her",
+     "name": "110 Gift Ideas for Her in 2026 | gifts for boyfriend parents, gifts for work colleagues, cheap christmas gifts",
+     "description_wording": null,
+     "pin_count": "110"
+    }
+   ],
+   "competition": {
+    "rating": "High",
+    "exact_title_matches": 5,
+    "fresh_2026_dated": 4,
+    "filler_ideas_or_shopping": 6,
+    "boards_in_top10": 3,
+    "rule": "heuristic_rule"
+   },
+   "trend_growth": {
+    "value": "UNKNOWN",
+    "source_url": null,
+    "reason": "trends page not fetched"
+   },
+   "recommendation": {
+    "label": "heuristic_rule",
+    "primary": "gift ideas for her",
+    "secondary": [
+     "gifts for women",
+     "self care gift box",
+     "birthday gifts for her"
+    ],
+    "board": "Gift Ideas for Her",
+    "title": "Gift Ideas for Her: Thoughtful Picks by Interest and Occasion",
+    "description": "Find a gift that fits her interests, from self-care sets and cozy home pieces to jewelry and personalized keepsakes. Save these gift ideas for her for birthdays, holidays and anniversaries, and match the gift to what she actually uses.",
+    "design": "Vertical 2:3 styled gift flat-lay with ribbon, soft colors, headline 'Gift Ideas for Her'."
+   }
+  }
+ ]
+}
