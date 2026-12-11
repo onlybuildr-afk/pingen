@@ -1,0 +1,544 @@
+{
+  "meta": {
+    "run": "2026-12-11-1312",
+    "market": "US",
+    "pulled_utc": "2026-12-11T12:13Z",
+    "focus": "boards, search volume, competition",
+    "tools": "TinyFish search + fetch_content only",
+    "method": "Top-10 from one TinyFish search per keyword (include_domains=pinterest.com, location=US). Not Pinterest's logged-in ranking; order may differ.",
+    "keywords_asked": 3,
+    "volumes_verified": 0,
+    "limits": [
+      "No 'people searched this' count printed on any exact-match page fetched",
+      "Saves not shown in any result",
+      "Trend growth not printed on any fetched page",
+      "Visual descriptions NOT_CHECKED",
+      "~11 search + 2 fetch calls total, under rate limit"
+    ]
+  },
+  "keywords": {
+    "cleaning ideas": {
+      "keyword": "cleaning ideas",
+      "search_volume": {
+        "value": null,
+        "status": "UNAVAILABLE",
+        "reason": "No exact-match pinterest.com/ideas/cleaning-ideas/<id>/ page URL found via TinyFish search; slug-only URL fetched at 2026-12-11T12:13Z returned an empty shell (no count).",
+        "PINTEREST_PRINTED": null,
+        "retrieved_utc": "2026-12-11T12:13Z"
+      },
+      "top_10_results": [
+        {
+          "rank": 1,
+          "url": "https://www.pinterest.com/ideas/home-cleaning/925792167295/",
+          "title": "Home Cleaning",
+          "result_type": "ideas page",
+          "exact_phrase_in_title": false,
+          "date": null,
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 2,
+          "url": "https://www.pinterest.com/celmore414/easy-cheap-cleaning-ideas/",
+          "title": "Easy, cheap cleaning ideas",
+          "result_type": "board",
+          "exact_phrase_in_title": true,
+          "date": null,
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 3,
+          "url": "https://www.pinterest.com/bhg/cleaning-tips/",
+          "title": "Cleaning Tips",
+          "result_type": "board",
+          "exact_phrase_in_title": false,
+          "date": null,
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 4,
+          "url": "https://pinterest.com/taste_of_home/cleaning-tips",
+          "title": "150 Cleaning Tips ideas in 2026 | deep spring cleaning, american mom, carpet and upholstery cleaner",
+          "result_type": "board",
+          "exact_phrase_in_title": false,
+          "date": "2026 in title (156 Pins)",
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 5,
+          "url": "https://pinterest.com/homemakingmom/cleaning-hacks",
+          "title": "900+ Cleaning Hacks ideas in 2024 | cleaning hacks, cleaning, deep cleaning tips",
+          "result_type": "board",
+          "exact_phrase_in_title": false,
+          "date": "2024-11-07",
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 6,
+          "url": "https://pinterest.com/pamelajechols/cleaning",
+          "title": "750 Cleaning ideas in 2026 | cleaning hacks, clean house, household cleaning tips",
+          "result_type": "board",
+          "exact_phrase_in_title": true,
+          "date": "2026-08-17",
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 7,
+          "url": "https://www.pinterest.com/ideas/deep-cleaning/912669749610/",
+          "title": "Deep Cleaning",
+          "result_type": "ideas page",
+          "exact_phrase_in_title": false,
+          "date": null,
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 8,
+          "url": "https://www.pinterest.com/remodelaholic/cleaning-and-organizing/",
+          "title": "Cleaning and Organizing",
+          "result_type": "board",
+          "exact_phrase_in_title": false,
+          "date": null,
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 9,
+          "url": "https://pinterest.com/gorgeousgarage/cleaning-ideas",
+          "title": "32 Cleaning Ideas | cleaning, clean house, house cleaning tips",
+          "result_type": "board",
+          "exact_phrase_in_title": true,
+          "date": null,
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 10,
+          "url": "https://pinterest.com/simplepurposefulliving/cleaning-tips",
+          "title": "Discover 750 Cleaning Tips and seasonal cleaning ideas in 2026 | spring cleaning tasks...",
+          "result_type": "board",
+          "exact_phrase_in_title": true,
+          "date": "2026 in title",
+          "saves": "NOT_SHOWN"
+        }
+      ],
+      "common_wording": "Titles: board names plus '[N] <phrase> ideas in 2026 | related terms' pattern; descriptions: 'tips, tricks, hacks', 'clean house', DIY/natural cleaners, room-by-room, spring cleaning. Visuals: NOT_CHECKED (fetched content showed none).",
+      "boards": [
+        {
+          "url": "https://www.pinterest.com/celmore414/easy-cheap-cleaning-ideas/",
+          "name": "Easy, cheap cleaning ideas",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://www.pinterest.com/bhg/cleaning-tips/",
+          "name": "Cleaning Tips",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://pinterest.com/taste_of_home/cleaning-tips",
+          "name": "150 Cleaning Tips ideas in 2026 | deep spring cleaning, american mom, carpet and upholstery cleaner",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://pinterest.com/homemakingmom/cleaning-hacks",
+          "name": "900+ Cleaning Hacks ideas in 2024 | cleaning hacks, cleaning, deep cleaning tips",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://pinterest.com/pamelajechols/cleaning",
+          "name": "750 Cleaning ideas in 2026 | cleaning hacks, clean house, household cleaning tips",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://www.pinterest.com/remodelaholic/cleaning-and-organizing/",
+          "name": "Cleaning and Organizing",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://pinterest.com/gorgeousgarage/cleaning-ideas",
+          "name": "32 Cleaning Ideas | cleaning, clean house, house cleaning tips",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://pinterest.com/simplepurposefulliving/cleaning-tips",
+          "name": "Discover 750 Cleaning Tips and seasonal cleaning ideas in 2026 | spring cleaning tasks...",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        }
+      ],
+      "competition": {
+        "rating": "Medium",
+        "rule": "heuristic_rule: High if exact>=5 AND fresh>=5; Low if exact<=2 AND fresh<=2; else Medium",
+        "exact_title_matches": 4,
+        "fresh_2026_dated": 3,
+        "filler": 2,
+        "basis": "top 10 results of one TinyFish search (pinterest.com, US), not a logged-in Pinterest search"
+      },
+      "trend_growth": {
+        "value": "UNKNOWN",
+        "source": null
+      },
+      "recommendation": {
+        "label": "heuristic_rule",
+        "primary_keyword": "cleaning ideas",
+        "secondary_keywords": [
+          "house cleaning ideas",
+          "easy cleaning routine"
+        ],
+        "board_name": "Cleaning Ideas for a Calmer Home",
+        "pin_title": "Cleaning Ideas That Make a Busy Home Feel Calm Again",
+        "description": "Looking for cleaning ideas that fit a busy week? Save this Pin for simple room-by-room habits, easy supplies and routines you can repeat without burning out. Pin it to your cleaning board and come back when your home needs a reset.",
+        "pin_design_note": "Vertical 2:3 Pin, one clear before/after or single-surface visual, short bold headline overlay matching the Pin title, high contrast text on clean background. Do not copy competitor layouts."
+      },
+      "note": "Exact-match ideas page for 'cleaning ideas' not located; related ideas pages (e.g. steps-to-cleaning-your-room) not used for volume."
+    },
+    "cleaning tips": {
+      "keyword": "cleaning tips",
+      "search_volume": {
+        "value": null,
+        "status": "UNAVAILABLE",
+        "reason": "No exact-match pinterest.com/ideas/cleaning-tips/<id>/ page URL found via TinyFish search; slug-only URL fetched at 2026-12-11T12:13Z returned an empty shell (no count).",
+        "PINTEREST_PRINTED": null,
+        "retrieved_utc": "2026-12-11T12:13Z"
+      },
+      "top_10_results": [
+        {
+          "rank": 1,
+          "url": "https://pinterest.com/marthastewart/cleaning-and-home-keeping-tips",
+          "title": "900+ Cleaning and Home-keeping Tips ideas in 2026 | cleaning hacks, cleaning, sparkling clean",
+          "result_type": "board",
+          "exact_phrase_in_title": false,
+          "date": "2026 in title",
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 2,
+          "url": "https://pinterest.com/taste_of_home/cleaning-tips",
+          "title": "150 Cleaning Tips ideas in 2026 | deep spring cleaning, ...",
+          "result_type": "board",
+          "exact_phrase_in_title": true,
+          "date": "2026 in title",
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 3,
+          "url": "https://www.pinterest.com/loverenovations/cleaning/",
+          "title": "900+ Best Cleaning ideas in 2026 | konmari method for books, steam ...",
+          "result_type": "board",
+          "exact_phrase_in_title": false,
+          "date": "2026 in title",
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 4,
+          "url": "https://www.pinterest.com/remodelaholic/cleaning-and-organizing/",
+          "title": "Cleaning and Organizing",
+          "result_type": "board",
+          "exact_phrase_in_title": false,
+          "date": null,
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 5,
+          "url": "https://pinterest.com/byjillee/house-cleaning-tips-and-tricks",
+          "title": "Discover 900+ House Cleaning Tips and Tricks and cleaner recipes ideas in 2026 | ...",
+          "result_type": "board",
+          "exact_phrase_in_title": true,
+          "date": "2026 in title",
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 6,
+          "url": "https://www.pinterest.com/ideas/home-cleaning/925792167295/",
+          "title": "Home Cleaning",
+          "result_type": "ideas page",
+          "exact_phrase_in_title": false,
+          "date": null,
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 7,
+          "url": "https://pinterest.com/bhg/cleaning-tips",
+          "title": "900+ Best Cleaning Tips ideas | cleaning hacks, cleaning, clean house",
+          "result_type": "board",
+          "exact_phrase_in_title": true,
+          "date": null,
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 8,
+          "url": "https://pinterest.com/realsimple/cleaning-hacks",
+          "title": "900+ Cleaning Hacks ideas in 2021 | cleaning hacks, cleaning, cleaning routine",
+          "result_type": "board",
+          "exact_phrase_in_title": false,
+          "date": "2021-11-25",
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 9,
+          "url": "https://pinterest.com/pickledbarrel/cleaning-tips",
+          "title": "72 Cleaning Tips ideas | cleaning hacks, cleaning, diy cleaning products",
+          "result_type": "board",
+          "exact_phrase_in_title": true,
+          "date": null,
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 10,
+          "url": "https://pinterest.com/pin/626563366958689239",
+          "title": "77K views \u00b7 377 reactions | Clean your home with these easy, cheap tricks: cloudy glass? ... | Worth Knowing",
+          "result_type": "Pin (video/reel style)",
+          "exact_phrase_in_title": false,
+          "date": "2026-10-24",
+          "saves": "NOT_SHOWN"
+        }
+      ],
+      "common_wording": "Titles: board names plus '[N] <phrase> ideas in 2026 | related terms' pattern; descriptions: 'tips, tricks, hacks', 'clean house', DIY/natural cleaners, room-by-room, spring cleaning. Visuals: NOT_CHECKED (fetched content showed none).",
+      "boards": [
+        {
+          "url": "https://pinterest.com/marthastewart/cleaning-and-home-keeping-tips",
+          "name": "900+ Cleaning and Home-keeping Tips ideas in 2026 | cleaning hacks, cleaning, sparkling clean",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://pinterest.com/taste_of_home/cleaning-tips",
+          "name": "150 Cleaning Tips ideas in 2026 | deep spring cleaning, ...",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://www.pinterest.com/loverenovations/cleaning/",
+          "name": "900+ Best Cleaning ideas in 2026 | konmari method for books, steam ...",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://www.pinterest.com/remodelaholic/cleaning-and-organizing/",
+          "name": "Cleaning and Organizing",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://pinterest.com/byjillee/house-cleaning-tips-and-tricks",
+          "name": "Discover 900+ House Cleaning Tips and Tricks and cleaner recipes ideas in 2026 | ...",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://pinterest.com/bhg/cleaning-tips",
+          "name": "900+ Best Cleaning Tips ideas | cleaning hacks, cleaning, clean house",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://pinterest.com/realsimple/cleaning-hacks",
+          "name": "900+ Cleaning Hacks ideas in 2021 | cleaning hacks, cleaning, cleaning routine",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://pinterest.com/pickledbarrel/cleaning-tips",
+          "name": "72 Cleaning Tips ideas | cleaning hacks, cleaning, diy cleaning products",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        }
+      ],
+      "competition": {
+        "rating": "Medium",
+        "rule": "heuristic_rule: High if exact>=5 AND fresh>=5; Low if exact<=2 AND fresh<=2; else Medium",
+        "exact_title_matches": 4,
+        "fresh_2026_dated": 5,
+        "filler": 2,
+        "basis": "top 10 results of one TinyFish search (pinterest.com, US), not a logged-in Pinterest search"
+      },
+      "trend_growth": {
+        "value": "UNKNOWN",
+        "source": null
+      },
+      "recommendation": {
+        "label": "heuristic_rule",
+        "primary_keyword": "cleaning tips",
+        "secondary_keywords": [
+          "house cleaning tips",
+          "easy cleaning tips"
+        ],
+        "board_name": "Cleaning Tips That Work",
+        "pin_title": "Cleaning Tips for a Fresher Home, Room by Room",
+        "description": "Practical cleaning tips for kitchens, bathrooms and living spaces. Save this Pin for quick fixes, smart supply choices and habits that keep your home fresher with less effort.",
+        "pin_design_note": "Vertical 2:3 Pin, one clear before/after or single-surface visual, short bold headline overlay matching the Pin title, high contrast text on clean background. Do not copy competitor layouts."
+      },
+      "note": "Exact-match ideas page for 'cleaning tips' not located. Result #1 is a mid-2026+ branded publisher board; competition from large publisher boards."
+    },
+    "cleaning hacks": {
+      "keyword": "cleaning hacks",
+      "search_volume": {
+        "value": null,
+        "status": "UNAVAILABLE",
+        "reason": "Exact-match pinterest.com/ideas page printed no 'people searched this' line. Only exact-match ideas page found for 'cleaning hacks' (https://www.pinterest.com/ideas/cleaning-hacks/901175386171/) was fetched with TinyFish at 2026-12-11T12:13Z; fetched text had no count (only related terms: Oven, Bathroom, Easy, Diy...).",
+        "PINTEREST_PRINTED": null,
+        "retrieved_utc": "2026-12-11T12:13Z"
+      },
+      "top_10_results": [
+        {
+          "rank": 1,
+          "url": "https://cl.pinterest.com/pin/9781324187966943/",
+          "title": "Cleaning Hacks",
+          "result_type": "Pin (regional domain cl.)",
+          "exact_phrase_in_title": true,
+          "date": null,
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 2,
+          "url": "https://in.pinterest.com/pin/6262886978550052/",
+          "title": "Diy Cleaning Hacks",
+          "result_type": "Pin (regional domain in.)",
+          "exact_phrase_in_title": true,
+          "date": null,
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 3,
+          "url": "https://pinterest.com/pin/742319951122504124",
+          "title": "Genius cleaning hack removes limescale from kettle using lemon juice",
+          "result_type": "Pin",
+          "exact_phrase_in_title": false,
+          "date": "2023-12-26",
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 4,
+          "url": "https://www.pinterest.com/kmlthompson/cleaning-hacks/",
+          "title": "Cleaning HACKS!",
+          "result_type": "board",
+          "exact_phrase_in_title": true,
+          "date": "snippet: Nov 16, 2019",
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 5,
+          "url": "https://pinterest.com/realsimple/cleaning-hacks",
+          "title": "900+ Cleaning Hacks ideas in 2021 | ...",
+          "result_type": "board",
+          "exact_phrase_in_title": true,
+          "date": "2021-11-25",
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 6,
+          "url": "https://pinterest.com/jasmin_isaiahr/cleaning-hacks",
+          "title": "360 Cleaning hacks ideas in 2026 | cleaning hacks, house cleaning tips, diy cleaning products",
+          "result_type": "board",
+          "exact_phrase_in_title": true,
+          "date": "2026-07-09",
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 7,
+          "url": "https://pinterest.com/homemakingmom/cleaning-hacks",
+          "title": "900+ Cleaning Hacks ideas in 2024 | ...",
+          "result_type": "board",
+          "exact_phrase_in_title": true,
+          "date": "2024-11-07",
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 8,
+          "url": "https://pinterest.com/wellkeptclutter/house-cleaning-hacks",
+          "title": "House Cleaning Hacks",
+          "result_type": "board",
+          "exact_phrase_in_title": true,
+          "date": "2023-07-03",
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 9,
+          "url": "https://pinterest.com/pin/25966135348419951",
+          "title": "Kitchen Cleaning Hacks",
+          "result_type": "Pin",
+          "exact_phrase_in_title": true,
+          "date": "2025-11-19",
+          "saves": "NOT_SHOWN"
+        },
+        {
+          "rank": 10,
+          "url": "https://www.pinterest.com/dibhardware/cleaning-hacks/",
+          "title": "38 Cleaning Hacks ideas",
+          "result_type": "board",
+          "exact_phrase_in_title": true,
+          "date": null,
+          "saves": "NOT_SHOWN"
+        }
+      ],
+      "common_wording": "Titles: board names plus '[N] <phrase> ideas in 2026 | related terms' pattern; descriptions: 'tips, tricks, hacks', 'clean house', DIY/natural cleaners, room-by-room, spring cleaning. Visuals: NOT_CHECKED (fetched content showed none).",
+      "boards": [
+        {
+          "url": "https://www.pinterest.com/kmlthompson/cleaning-hacks/",
+          "name": "Cleaning HACKS!",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://pinterest.com/realsimple/cleaning-hacks",
+          "name": "900+ Cleaning Hacks ideas in 2021 | ...",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://pinterest.com/jasmin_isaiahr/cleaning-hacks",
+          "name": "360 Cleaning hacks ideas in 2026 | cleaning hacks, house cleaning tips, diy cleaning products",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://pinterest.com/homemakingmom/cleaning-hacks",
+          "name": "900+ Cleaning Hacks ideas in 2024 | ...",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://pinterest.com/wellkeptclutter/house-cleaning-hacks",
+          "name": "House Cleaning Hacks",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        },
+        {
+          "url": "https://www.pinterest.com/dibhardware/cleaning-hacks/",
+          "name": "38 Cleaning Hacks ideas",
+          "description_wording": null,
+          "pin_count": "NOT_SHOWN"
+        }
+      ],
+      "competition": {
+        "rating": "Medium",
+        "rule": "heuristic_rule: High if exact>=5 AND fresh>=5; Low if exact<=2 AND fresh<=2; else Medium",
+        "exact_title_matches": 9,
+        "fresh_2026_dated": 1,
+        "filler": 4,
+        "basis": "top 10 results of one TinyFish search (pinterest.com, US), not a logged-in Pinterest search"
+      },
+      "trend_growth": {
+        "value": "UNKNOWN",
+        "source": null
+      },
+      "recommendation": {
+        "label": "heuristic_rule",
+        "primary_keyword": "cleaning hacks",
+        "secondary_keywords": [
+          "diy cleaning hacks",
+          "kitchen cleaning hacks"
+        ],
+        "board_name": "Cleaning Hacks",
+        "pin_title": "Cleaning Hacks That Save Time on Everyday Messes",
+        "description": "Easy cleaning hacks for stubborn spots, streaky glass and everyday kitchen messes. Save this Pin to your cleaning hacks board and try the next one on your list.",
+        "pin_design_note": "Vertical 2:3 Pin, one clear before/after or single-surface visual, short bold headline overlay matching the Pin title, high contrast text on clean background. Do not copy competitor layouts."
+      },
+      "note": "Exact ideas page found (ID 901175386171) but printed no count. Titles heavily exact-match but only 1 of 10 dated 2026 -> freshness gap.",
+      "boards_note": "Board descriptions seen only partially in snippets; description_wording NOT_CHECKED (boards not fetched)."
+    }
+  }
+}
