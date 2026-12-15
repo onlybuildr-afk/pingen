@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "pulled": "2026-12-15",
+    "market": "US",
+    "sources": "Pinterest only. Volume and competition from pinterest.com ideas pages and pins/boards (TinyFish search, include_domains=pinterest.com, location=US). Trend growth from trends.pinterest.com logged-out overview (US). No third-party sites used. Figures in older repo files that came from third-party sites (e.g. OpenRush Google volumes in beauty-research.json and blog-keywords.json) were NOT used.",
+    "volume": "Pinterest 'people searched this' count as shown on the pinterest.com/ideas page or search snippet (Pinterest-rounded, e.g. 40k). Keywords with no visible count are excluded from volume-based winners. Volume is not Google volume.",
+    "competition_method": "Top-10 Pinterest results for the query '<keyword>' site:pinterest.com (US). exact = result titles that contain the exact phrase; fresh = results dated 2026 (or with a 2026 year in the title); filler = Pinterest ideas pages or shopping/product pins in the top 10 (a sign of few strong content pins). Rated by hand: Low (few exact matches, mostly filler), Low-Medium, Medium (several exact-title pins and/or fresh results), Medium-High (heavy commercial or fresh competition), High (many exact-title and fresh pins). Rows marked 'not checked' were not competition-tested this run.",
+    "winner_rule": "top_winners = volume >= 5,000 AND competition Low, Low-Medium or Medium. Top_winners_all = the 10 largest-volume winners across niches.",
+    "previous_run_comparison": "No keywords-daily/ folder existed before this run, so the comparison is against the earlier repo files: home-decor-low-competition-2026-11.json, home-decor-trends-2026-11.json, home-organization-keywords-2026-11.json, beauty-research.json, evergreen-seeds.json, seed-subcategories.json, top-pins.json, google-trends-home-decor.json, money-keywords.json.",
+    "new_or_rising": "true = keyword is not in any earlier repo file, or Pinterest's trends overview shows month-over-month growth for it. previous_file lists the earlier repo file that already contains the keyword.",
+    "seeds": "Home decor seeds: small apartment, studio apartment, small bedroom, renter-friendly wall decor, balcony, entryway, plus christmas apartment. Other niches: seeds reused or added from the earlier repo files (evergreen-seeds.json, beauty-research.json keyword ideas) and from Pinterest ideas-page searches."
+  },
+  "niches": [
+    {
+      "niche": "home decor",
+      "keywords": [
+        {"keyword": "small bedroom layout", "volume": 164000, "competition": "Low-Medium", "exact": 4, "fresh": 2, "filler": 6, "note": "Ideas page shows 164K. Top 10 is mostly ideas pages plus two fresh 2026 pins (Jul and May 2026).", "url": "https://pinterest.com/ideas/small-bedroom-layout/938908580418", "previous_file": null, "new_or_rising": true},
+        {"keyword": "balcony design ideas", "volume": 45800, "competition": "Medium", "exact": 3, "fresh": 1, "filler": 2, "note": "Several boards and listicles; no dominant brand board in the top 10.", "url": "https://pinterest.com/ideas/balcony-design-ideas/948130956805", "previous_file": null, "new_or_rising": true},
+        {"keyword": "small cozy bedroom", "volume": 17800, "competition": "Medium", "exact": 3, "fresh": 1, "filler": 5, "note": "Half of the top 10 are ideas pages. Exact-title pins include a recent 'Small cozy bedroom design idea'.", "url": "https://pinterest.com/ideas/small-cozy-bedroom/906564729307", "previous_file": null, "new_or_rising": true},
+        {"keyword": "entryway wall decor", "volume": 11900, "competition": "High", "exact": 8, "fresh": 2, "filler": 4, "note": "8 of top 10 titles contain the exact phrase. Saturated. Fresh pins from Aug and Nov 2026.", "url": "https://pinterest.com/ideas/entryway-wall-decor/935189839820", "previous_file": null, "new_or_rising": true},
+        {"keyword": "renter friendly wallpaper", "volume": 4900, "competition": "Medium-High", "exact": 3, "fresh": 1, "filler": 2, "note": "Five brand/shop accounts (Peel & Paper, Otto Studio, Wall Blush, EazzyWalls, Pine + Feather) fill the top 10: commercial competition.", "url": "https://pinterest.com/ideas/renter-friendly-wallpaper/949833517613", "previous_file": null, "new_or_rising": true},
+        {"keyword": "apartment christmas", "volume": 4000, "competition": "Medium-High", "exact": 4, "fresh": 2, "filler": 3, "note": "Volume from the 'Apartment Christmas' ideas page (4K). Competition checked on the query 'christmas apartment': 4 exact-title pins, 2 dated Nov 2026. The Nov file's 9K for 'christmas apartment' was not re-observed today.", "url": "https://www.pinterest.com/ideas/apartment-christmas/961173883777/", "previous_file": "home-decor-trends-2026-11.json (christmas apartment 9,000)", "new_or_rising": false},
+        {"keyword": "small bedroom interior design modern", "volume": 2600, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/small-bedroom-interior-design-modern/918834128610", "previous_file": null, "new_or_rising": true},
+        {"keyword": "small bedroom decor aesthetic", "volume": 3000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://www.pinterest.com/ideas/small-bedroom-decor-aesthetic/899478597216/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "modern entryway design", "volume": 3000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/modern-entryway-design/944472231273", "previous_file": null, "new_or_rising": true},
+        {"keyword": "traditional entryway ideas", "volume": 2300, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/traditional-entryway-ideas/894788179936", "previous_file": null, "new_or_rising": true},
+        {"keyword": "apartment design", "volume": 107000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Broad term, not decor-specific. Competition not checked.", "url": "https://www.pinterest.com/ideas/apartment-design/931519952288/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "cosy small apartment", "volume": 988, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://www.pinterest.com/ideas/cosy-small-apartment/925691454357/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "wall decor renter friendly", "volume": 931, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/wall-decor-renter-friendly/944888884127", "previous_file": null, "new_or_rising": true},
+        {"keyword": "cozy small room aesthetic", "volume": 677, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/cozy-small-room-aesthetic/929624409621", "previous_file": null, "new_or_rising": true},
+        {"keyword": "japanese balcony ideas", "volume": 616, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/japanese-balcony-ideas/910675567297", "previous_file": null, "new_or_rising": true}
+      ],
+      "trend_signals": [
+        {"trend": "Living Room Chairs", "growth": "+2,500% MoM", "source": "trends.pinterest.com overview, Trends in the spotlight (Home Decor), US", "new_or_rising": true}
+      ],
+      "top_winners": [
+        {"keyword": "small bedroom layout", "volume": 164000, "competition": "Low-Medium", "url": "https://pinterest.com/ideas/small-bedroom-layout/938908580418"},
+        {"keyword": "balcony design ideas", "volume": 45800, "competition": "Medium", "url": "https://pinterest.com/ideas/balcony-design-ideas/948130956805"},
+        {"keyword": "small cozy bedroom", "volume": 17800, "competition": "Medium", "url": "https://pinterest.com/ideas/small-cozy-bedroom/906564729307"}
+      ]
+    },
+    {
+      "niche": "home organization",
+      "keywords": [
+        {"keyword": "apartment organization", "volume": 20000, "competition": "Low-Medium", "exact": 2, "fresh": 3, "filler": 4, "note": "Ideas page 20K. Exact matches are a French-language 2026 pin and a 2025 board; three fresh 2026 results.", "url": "https://www.pinterest.com/ideas/apartment-organization/959636363445/", "previous_file": "home-organization-keywords-2026-11.json", "new_or_rising": false},
+        {"keyword": "walk in closet organization", "volume": 9000, "competition": "Medium", "exact": 3, "fresh": 2, "filler": 0, "note": "No ideas pages in top 10; mostly boards and pins. Two fresh 2026 pins (Sep and Nov 2026).", "url": "https://www.pinterest.com/ideas/walk-in-closet-organization/909827856331/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "small apartment storage", "volume": 7000, "competition": "High", "exact": 7, "fresh": 2, "filler": 4, "note": "Seven exact-title pins across ages 2020-2026 and a 2026 board. Saturated.", "url": "https://www.pinterest.com/ideas/small-apartment-storage/902517574328/", "previous_file": "google-trends-home-decor.json", "new_or_rising": false},
+        {"keyword": "sliding door closet organization ideas", "volume": 5800, "competition": "Low-Medium", "exact": 5, "fresh": 0, "filler": 5, "note": "Five exact-title pins, but all dated 2023-2024 or ideas/shopping pages. No 2026 results.", "url": "https://pinterest.com/ideas/sliding-door-closet-organization-ideas/942545802038", "previous_file": null, "new_or_rising": true},
+        {"keyword": "small apartment storage ideas", "volume": 10000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Same SERP cluster as 'small apartment storage' (High). Not checked separately.", "url": "https://www.pinterest.com/ideas/small-apartment-storage-ideas/941772253102/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "pantry door organization", "volume": 939, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/pantry-door-organization/900579412624", "previous_file": null, "new_or_rising": true},
+        {"keyword": "upper shelf closet organization", "volume": 1300, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/upper-shelf-closet-organization/904610958256", "previous_file": null, "new_or_rising": true},
+        {"keyword": "organizing small apartments", "volume": 293, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/organizing-small-apartments/933677953994", "previous_file": null, "new_or_rising": true}
+      ],
+      "trend_signals": [
+        {"trend": "Laundry hampers & supplies", "growth": "+63% MoM", "source": "trends.pinterest.com overview, Shopping trends (outbound clicks, not search volume), US", "new_or_rising": true}
+      ],
+      "top_winners": [
+        {"keyword": "apartment organization", "volume": 20000, "competition": "Low-Medium", "url": "https://www.pinterest.com/ideas/apartment-organization/959636363445/"},
+        {"keyword": "walk in closet organization", "volume": 9000, "competition": "Medium", "url": "https://www.pinterest.com/ideas/walk-in-closet-organization/909827856331/"},
+        {"keyword": "sliding door closet organization ideas", "volume": 5800, "competition": "Low-Medium", "url": "https://pinterest.com/ideas/sliding-door-closet-organization-ideas/942545802038"}
+      ]
+    },
+    {
+      "niche": "fashion",
+      "keywords": [
+        {"keyword": "winter 2026 outfits", "volume": 52900, "competition": "Low", "exact": 1, "fresh": 2, "filler": 5, "note": "Only the ideas page itself matches the exact title. Five ideas pages fill the top 10. Two fresh pins (Nov 2026).", "url": "https://pinterest.com/ideas/winter-2026-outfits/898103349841", "previous_file": null, "new_or_rising": true},
+        {"keyword": "winter outfit ideas", "volume": 441000, "competition": "Medium-High", "exact": 2, "fresh": 5, "filler": 3, "note": "Five fresh 2026 pins (Sep to Dec 2026) in top 10: fresh-heavy.", "url": "https://pinterest.com/ideas/winter-outfit-ideas/905735895114", "previous_file": null, "new_or_rising": true},
+        {"keyword": "cute winter outfits", "volume": 740000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only. Highest-volume fashion term; check competition next run.", "url": "https://www.pinterest.com/ideas/cute-winter-outfits/900416457308/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "winter outfits aesthetic", "volume": 321000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://www.pinterest.com/ideas/winter-outfits-aesthetic/958152834661/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "winter fit", "volume": 187000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://www.pinterest.com/ideas/winter-fit/901205013373/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "2026 winter outfits", "volume": 33800, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/2026-winter-outfits/953522176260", "previous_file": null, "new_or_rising": true},
+        {"keyword": "winter snow outfits women", "volume": 10200, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/winter-snow-outfits-women/941380597758", "previous_file": null, "new_or_rising": true}
+      ],
+      "trend_signals": [],
+      "top_winners": [
+        {"keyword": "winter 2026 outfits", "volume": 52900, "competition": "Low", "url": "https://pinterest.com/ideas/winter-2026-outfits/898103349841"}
+      ]
+    },
+    {
+      "niche": "beauty",
+      "keywords": [
+        {"keyword": "skin care routine", "volume": 773000, "competition": "Medium", "exact": 5, "fresh": 1, "filler": 4, "note": "Ideas page 773K. Five exact-title pins/boards (2024-2026 plus the 11K 'Skin Care Routine Aesthetic' ideas page). Earlier file has 'skincare routine' 540K, a different query.", "url": "https://pinterest.com/ideas/skin-care-routine/901218983470", "previous_file": "evergreen-seeds.json ('skincare routine' 540k, different query)", "new_or_rising": false},
+        {"keyword": "easy hairstyles for long hair", "volume": 511000, "competition": "Medium", "exact": 5, "fresh": 1, "filler": 2, "note": "Ideas page 511K. Five exact-title boards/pins from several years. Fresh = a '34 Hairstyle Ideas for Long Hair in 2026' listicle.", "url": "https://pinterest.com/ideas/easy-hairstyles-for-long-hair/897677249006", "previous_file": "seed-subcategories.json; top-pins.json", "new_or_rising": false},
+        {"keyword": "simple makeup looks", "volume": 478000, "competition": "Low", "exact": 3, "fresh": 1, "filler": 6, "note": "Ideas page 478K. Six of ten results are ideas pages or product/listicle filler; few strong content pins.", "url": "https://www.pinterest.com/ideas/simple-makeup-looks/918949451849/", "previous_file": "top-pins.json", "new_or_rising": false},
+        {"keyword": "long hair with layers and face framing", "volume": 27500, "competition": "Low", "exact": 2, "fresh": 0, "filler": 6, "note": "Ideas page 27.5K. Six ideas pages in top 10; no 2026 exact-title pins.", "url": "https://pinterest.com/ideas/long-hair-with-layers-and-face-framing/958962780977", "previous_file": null, "new_or_rising": true},
+        {"keyword": "hairstyles for fine hair", "volume": 23000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/hairstyles-for-fine-hair/908900882295", "previous_file": null, "new_or_rising": true},
+        {"keyword": "2027 hair trends", "volume": 18500, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only. Timely: Pinterest Predicts 2027 is out.", "url": "https://pinterest.com/ideas/2027-hair-trends/900094384694", "previous_file": null, "new_or_rising": true},
+        {"keyword": "aesthetic makeup", "volume": 103000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://www.pinterest.com/ideas/aesthetic-makeup/933565624978/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "fall 2026 nails", "volume": 60700, "competition": "High", "exact": 2, "fresh": 7, "filler": 1, "note": "Seven fresh 2026 pins in top 10 (Jul to Nov 2026). Heavy fresh-content competition.", "url": "https://pinterest.com/ideas/fall-2026-nails/898509622825", "previous_file": null, "new_or_rising": true},
+        {"keyword": "short fall nails", "volume": 216000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/short-fall-nails/918056407946", "previous_file": null, "new_or_rising": true},
+        {"keyword": "early fall nails", "volume": 54000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://www.pinterest.com/ideas/early-fall-nails/913891256872/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "fall ombre nails ideas", "volume": 40000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/fall-ombre-nails-ideas/961229725575", "previous_file": null, "new_or_rising": true},
+        {"keyword": "simple skincare", "volume": 18000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/simple-skincare/936482230062", "previous_file": null, "new_or_rising": true},
+        {"keyword": "skin care routine aesthetic", "volume": 11000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://www.pinterest.com/ideas/skin-care-routine-aesthetic/894201209060/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "morning skincare routine", "volume": 11000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://www.pinterest.com/ideas/morning-skincare-routine/951245921896/", "previous_file": null, "new_or_rising": true}
+      ],
+      "trend_signals": [
+        {"trend": "Shoulder-Length Hairstyles", "growth": "+10,001% MoM", "source": "trends.pinterest.com overview, Trends in the spotlight (Beauty), US", "new_or_rising": true},
+        {"trend": "Textured Messy Hairstyles for Men", "growth": "+5,000% MoM", "source": "trends.pinterest.com overview, Trends in the spotlight (Beauty), US", "new_or_rising": true}
+      ],
+      "top_winners": [
+        {"keyword": "skin care routine", "volume": 773000, "competition": "Medium", "url": "https://pinterest.com/ideas/skin-care-routine/901218983470"},
+        {"keyword": "easy hairstyles for long hair", "volume": 511000, "competition": "Medium", "url": "https://pinterest.com/ideas/easy-hairstyles-for-long-hair/897677249006"},
+        {"keyword": "simple makeup looks", "volume": 478000, "competition": "Low", "url": "https://www.pinterest.com/ideas/simple-makeup-looks/918949451849/"},
+        {"keyword": "long hair with layers and face framing", "volume": 27500, "competition": "Low", "url": "https://pinterest.com/ideas/long-hair-with-layers-and-face-framing/958962780977"}
+      ]
+    },
+    {
+      "niche": "food and recipes",
+      "keywords": [
+        {"keyword": "meal prep aesthetic", "volume": 67000, "competition": "Low", "exact": 1, "fresh": 0, "filler": 5, "note": "Ideas page 67K. Only the ideas page matches the exact phrase; five ideas pages in top 10.", "url": "https://www.pinterest.com/ideas/meal-prep-aesthetic/902709011760/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "family meal prep", "volume": 6900, "competition": "Medium", "exact": 6, "fresh": 2, "filler": 4, "note": "Six exact-title boards/pins (2019-2026) and two fresh 2026 results.", "url": "https://pinterest.com/ideas/family-meal-prep/941136446607", "previous_file": null, "new_or_rising": true},
+        {"keyword": "low calorie high protein meal prep", "volume": 5000, "competition": "Low-Medium", "exact": 1, "fresh": 1, "filler": 2, "note": "Only the ideas page matches the exact phrase. Many hyphenated variants ('High-Protein Low-Calorie') in top 10.", "url": "https://pinterest.com/ideas/low-calorie-high-protein-meal-prep/913823032785", "previous_file": null, "new_or_rising": true},
+        {"keyword": "fall cooking recipes", "volume": 1000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only (1K, shown as '1k').", "url": "https://www.pinterest.com/ideas/fall-cooking-recipes/951424345859/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "quick nutella dessert", "volume": 420, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/quick-nutella-dessert/906427413252", "previous_file": null, "new_or_rising": true},
+        {"keyword": "easy and cheap meal prep ideas", "volume": 274, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/easy-and-cheap-meal-prep-ideas/898397416673", "previous_file": null, "new_or_rising": true},
+        {"keyword": "sweet but healthy breakfast", "volume": 196, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://www.pinterest.com/ideas/sweet-but-healthy-breakfast/944594536951/", "previous_file": null, "new_or_rising": true}
+      ],
+      "trend_signals": [
+        {"trend": "Crepe and Pancake Layered Cakes", "growth": "+2,500% MoM", "source": "trends.pinterest.com overview, Trends in the spotlight (Food and Drinks), US", "new_or_rising": true}
+      ],
+      "top_winners": [
+        {"keyword": "meal prep aesthetic", "volume": 67000, "competition": "Low", "url": "https://www.pinterest.com/ideas/meal-prep-aesthetic/902709011760/"},
+        {"keyword": "family meal prep", "volume": 6900, "competition": "Medium", "url": "https://pinterest.com/ideas/family-meal-prep/941136446607"},
+        {"keyword": "low calorie high protein meal prep", "volume": 5000, "competition": "Low-Medium", "url": "https://pinterest.com/ideas/low-calorie-high-protein-meal-prep/913823032785"}
+      ]
+    },
+    {
+      "niche": "DIY and crafts",
+      "keywords": [
+        {"keyword": "paper crafts", "volume": 2000000, "competition": "High", "exact": 8, "fresh": 4, "filler": 2, "note": "Ideas page 2M. Eight exact-title boards/pins and four 2026-titled results. Saturated.", "url": "https://pinterest.com/ideas/paper-crafts/954774500095", "previous_file": null, "new_or_rising": true},
+        {"keyword": "christmas crafts", "volume": 1000000, "competition": "High", "exact": 10, "fresh": 3, "filler": 1, "note": "Ideas page 1M. Ten exact-title boards/pins; three 2026-titled results.", "url": "https://pinterest.com/ideas/christmas-crafts/896827915256", "previous_file": "money-keywords.json", "new_or_rising": false},
+        {"keyword": "easy crafts for adults", "volume": 34000, "competition": "Low-Medium", "exact": 3, "fresh": 0, "filler": 2, "note": "Ideas page 34K. Three exact-title matches; no 2026 results in top 10.", "url": "https://www.pinterest.com/ideas/easy-crafts-for-adults/905790187038/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "a4 paper craft", "volume": 7500, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/a4-paper-craft/953341989667", "previous_file": null, "new_or_rising": true},
+        {"keyword": "free printable paper crafts", "volume": 2600, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/free-printable-paper-crafts/924360034877", "previous_file": null, "new_or_rising": true},
+        {"keyword": "how to make something with paper", "volume": 4000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only (4K, shown as '4k').", "url": "https://pinterest.com/ideas/how-to-make-something-with-paper/961390599114", "previous_file": null, "new_or_rising": true}
+      ],
+      "trend_signals": [],
+      "top_winners": [
+        {"keyword": "easy crafts for adults", "volume": 34000, "competition": "Low-Medium", "url": "https://www.pinterest.com/ideas/easy-crafts-for-adults/905790187038/"}
+      ]
+    },
+    {
+      "niche": "wedding",
+      "keywords": [
+        {"keyword": "wedding hairstyles for long hair", "volume": 209000, "competition": "High", "exact": 7, "fresh": 2, "filler": 2, "note": "Ideas page 209K. Seven exact-title boards/pins, two dated Sep-Oct 2026.", "url": "https://www.pinterest.com/ideas/wedding-hairstyles-for-long-hair/893880560076/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "wedding hair down", "volume": 111000, "competition": "Low", "exact": 3, "fresh": 0, "filler": 4, "note": "Ideas page 111K. Exact matches are ideas pages (curled and stunning variants) and no 2026 results in top 10.", "url": "https://www.pinterest.com/ideas/wedding-hair-down/956080782744/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "home wedding decorations", "volume": 9000, "competition": "Low-Medium", "exact": 4, "fresh": 1, "filler": 4, "note": "Ideas page 9K. Four exact-title matches, one 2026 listicle.", "url": "https://www.pinterest.com/ideas/home-wedding-decorations/959317183364/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "classy wedding decor", "volume": 5000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count (5k). Competition not checked.", "url": "https://www.pinterest.com/ideas/classy-wedding-decor/932847577472/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "curled wedding hair down", "volume": 2000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://www.pinterest.com/ideas/curled-wedding-hair-down/941591558967/", "previous_file": null, "new_or_rising": true}
+      ],
+      "trend_signals": [
+        {"trend": "Creative Wedding Cash Gifts", "growth": "+2,500% MoM", "source": "trends.pinterest.com overview, Trends in the spotlight (Event Planning, DIY and Crafts, Wedding), US", "new_or_rising": true}
+      ],
+      "top_winners": [
+        {"keyword": "wedding hair down", "volume": 111000, "competition": "Low", "url": "https://www.pinterest.com/ideas/wedding-hair-down/956080782744/"},
+        {"keyword": "home wedding decorations", "volume": 9000, "competition": "Low-Medium", "url": "https://www.pinterest.com/ideas/home-wedding-decorations/959317183364/"}
+      ]
+    },
+    {
+      "niche": "fitness and wellness",
+      "keywords": [
+        {"keyword": "home workout aesthetic", "volume": 50000, "competition": "Low", "exact": 2, "fresh": 1, "filler": 6, "note": "Ideas page 50K. Six ideas pages/product or aesthetic pins in top 10.", "url": "https://www.pinterest.com/ideas/home-workout-aesthetic/923458255367/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "beginner pilates at home", "volume": 5000, "competition": "Medium", "exact": 4, "fresh": 3, "filler": 3, "note": "Ideas page 5K. Exact-title ideas pages and listicles; three fresh 2026 results (Feb, Nov 1, Nov 20 2026).", "url": "https://www.pinterest.com/ideas/beginner-pilates-at-home/907978846314/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "workout at home aesthetic", "volume": 7000, "competition": "Low", "exact": 1, "fresh": 1, "filler": 7, "note": "Ideas page 7K. Seven ideas pages in top 10; one 2026 pin.", "url": "https://www.pinterest.com/ideas/workout-at-home-aesthetic/929278738003/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "self care routine", "volume": 17000, "competition": "High", "exact": 5, "fresh": 5, "filler": 4, "note": "Ideas page 17K. Five exact-title pins/boards and five 2026-dated results. Earlier evergreen file had no volume for this term.", "url": "https://www.pinterest.com/ideas/self-care-routine/918725391590/", "previous_file": "evergreen-seeds.json (no volume recorded)", "new_or_rising": false},
+        {"keyword": "pilates room ideas home", "volume": 5200, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/pilates-room-ideas-home/932023415043", "previous_file": null, "new_or_rising": true},
+        {"keyword": "home yoga aesthetic", "volume": 1000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only (1k).", "url": "https://www.pinterest.com/ideas/home-yoga-aesthetic/896465198674/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "lazy yoga", "volume": 568, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/lazy-yoga/928139382744", "previous_file": null, "new_or_rising": true},
+        {"keyword": "full body strength training", "volume": 550, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/full-body-strength-training/912244810024", "previous_file": null, "new_or_rising": true}
+      ],
+      "trend_signals": [],
+      "top_winners": [
+        {"keyword": "home workout aesthetic", "volume": 50000, "competition": "Low", "url": "https://www.pinterest.com/ideas/home-workout-aesthetic/923458255367/"},
+        {"keyword": "workout at home aesthetic", "volume": 7000, "competition": "Low", "url": "https://www.pinterest.com/ideas/workout-at-home-aesthetic/929278738003/"},
+        {"keyword": "beginner pilates at home", "volume": 5000, "competition": "Medium", "url": "https://www.pinterest.com/ideas/beginner-pilates-at-home/907978846314/"}
+      ]
+    },
+    {
+      "niche": "gift ideas",
+      "keywords": [
+        {"keyword": "homemade gifts for girlfriend", "volume": 25000, "competition": "Low", "exact": 2, "fresh": 0, "filler": 10, "note": "Ideas page 25K. Ten of ten top results are ideas pages or related boards; two exact-title matches.", "url": "https://pinterest.com/ideas/homemade-gifts-for-girlfriend/921229399717", "previous_file": null, "new_or_rising": true},
+        {"keyword": "girlfriend gift", "volume": 19000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://www.pinterest.com/ideas/girlfriend-gift/902161550917/", "previous_file": null, "new_or_rising": true},
+        {"keyword": "christmas gift guide", "volume": 12600, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/christmas-gift-guide/954740505065", "previous_file": null, "new_or_rising": true},
+        {"keyword": "creative christmas gifts", "volume": 12500, "competition": "Low-Medium", "exact": 3, "fresh": 1, "filler": 1, "note": "Ideas page 12.5K. Three exact-title pins/boards (2018-2024) and one 2026-dated result.", "url": "https://pinterest.com/ideas/creative-christmas-gifts/940816913861", "previous_file": null, "new_or_rising": true},
+        {"keyword": "christmas gift basket ideas for women", "volume": 6700, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/christmas-gift-basket-ideas-for-women/896696286833", "previous_file": null, "new_or_rising": true},
+        {"keyword": "trending gifts for women", "volume": 3300, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/trending-gifts-for-women/953683154797", "previous_file": null, "new_or_rising": true},
+        {"keyword": "personalised gifts for her", "volume": 961, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Ideas page count only.", "url": "https://pinterest.com/ideas/personalised-gifts-for-her/935042808429", "previous_file": null, "new_or_rising": true}
+      ],
+      "trend_signals": [],
+      "top_winners": [
+        {"keyword": "homemade gifts for girlfriend", "volume": 25000, "competition": "Low", "url": "https://pinterest.com/ideas/homemade-gifts-for-girlfriend/921229399717"},
+        {"keyword": "creative christmas gifts", "volume": 12500, "competition": "Low-Medium", "url": "https://pinterest.com/ideas/creative-christmas-gifts/940816913861"}
+      ]
+    }
+  ],
+  "trend_signals_overall_note": "trends.pinterest.com logged-out overview (US). Spotlight growth figures are month-over-month Pin-save growth. Shopping trend figures are outbound-click growth, not search volume. The full keyword trend table needs a Pinterest business login, so keyword-level trend growth is not available from this source.",
+  "top_winners_all": [
+    {"keyword": "skin care routine", "niche": "beauty", "volume": 773000, "competition": "Medium", "url": "https://pinterest.com/ideas/skin-care-routine/901218983470"},
+    {"keyword": "easy hairstyles for long hair", "niche": "beauty", "volume": 511000, "competition": "Medium", "url": "https://pinterest.com/ideas/easy-hairstyles-for-long-hair/897677249006"},
+    {"keyword": "simple makeup looks", "niche": "beauty", "volume": 478000, "competition": "Low", "url": "https://www.pinterest.com/ideas/simple-makeup-looks/918949451849/"},
+    {"keyword": "small bedroom layout", "niche": "home decor", "volume": 164000, "competition": "Low-Medium", "url": "https://pinterest.com/ideas/small-bedroom-layout/938908580418"},
+    {"keyword": "wedding hair down", "niche": "wedding", "volume": 111000, "competition": "Low", "url": "https://www.pinterest.com/ideas/wedding-hair-down/956080782744/"},
+    {"keyword": "meal prep aesthetic", "niche": "food and recipes", "volume": 67000, "competition": "Low", "url": "https://www.pinterest.com/ideas/meal-prep-aesthetic/902709011760/"},
+    {"keyword": "winter 2026 outfits", "niche": "fashion", "volume": 52900, "competition": "Low", "url": "https://pinterest.com/ideas/winter-2026-outfits/898103349841"},
+    {"keyword": "home workout aesthetic", "niche": "fitness and wellness", "volume": 50000, "competition": "Low", "url": "https://www.pinterest.com/ideas/home-workout-aesthetic/923458255367/"},
+    {"keyword": "balcony design ideas", "niche": "home decor", "volume": 45800, "competition": "Medium", "url": "https://pinterest.com/ideas/balcony-design-ideas/948130956805"},
+    {"keyword": "easy crafts for adults", "niche": "DIY and crafts", "volume": 34000, "competition": "Low-Medium", "url": "https://www.pinterest.com/ideas/easy-crafts-for-adults/905790187038/"}
+  ],
+  "notes": [
+    "Coverage is below the ~15-keywords-per-niche target for several niches. Keywords without a visible Pinterest count were left out. Counts per niche: home decor 15, home organization 8, fashion 7, beauty 14, food and recipes 7, DIY and crafts 6, wedding 5, fitness and wellness 8, gift ideas 7 (77 total).",
+    "Competition was checked for 32 keywords. The remaining rows are volume-only ('not checked') and are not eligible as winners.",
+    "'garage organization ideas' (262K in home-organization-keywords-2026-11.json) was not observed on a Pinterest page in today's searches, so it is excluded rather than carried over.",
+    "'christmas apartment' (9K in home-decor-trends-2026-11.json) was not re-observed today. The 4K 'apartment christmas' ideas page is used instead.",
+    "Repo files that contain third-party-sourced figures, not used in this run and flagged for the owner: blog-keywords.json and beauty-research.json (OpenRush Google-volume figures, possibly other third-party sites). These files were not modified.",
+    "No keywords-daily/ folder existed before this run, so 'previous run' means the 2026-11 repo files. Most keywords here are new to the repo; the overlap is listed in each row's previous_file field."
+  ]
+}
