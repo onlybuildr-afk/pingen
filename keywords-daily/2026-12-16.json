@@ -1,0 +1,2330 @@
+{
+ "meta": {
+  "pulled": "2026-12-16",
+  "market": "US",
+  "method": "Volume = Pinterest 'N people searched this' (Pinterest-rounded) shown in snippets of pinterest.com/ideas pages (direct ideas-page fetch is login-walled). Growth only from logged-out trends.pinterest.com (Pin-save MoM) where it matches the exact trend. Competition (top ~5 per niche): top 10 pinterest.com results for the exact keyword; exact = titles containing the phrase, fresh = dated 2026, filler = ideas pages/shopping pins; rated Low/Medium/High by hand. Only Pinterest-owned pages used; no third-party figures.",
+  "sources_rule": "Pinterest pages only (owner rule 2026-12-14). Google/OpenRush figures in beauty-research.json deliberately not used.",
+  "previous_run": null,
+  "trend_signals_logged_out": [
+   {
+    "trend": "Easy Shoulder-Length Styles",
+    "growth": "10,001% MoM",
+    "category": "Beauty"
+   },
+   {
+    "trend": "Crocheted Lace Curtains",
+    "growth": "2,500% MoM",
+    "category": "DIY and Crafts"
+   },
+   {
+    "trend": "Wedding Money Presentation",
+    "growth": "2,500% MoM",
+    "category": "Event Planning, DIY and Crafts, Wedding"
+   },
+   {
+    "trend": "Egg and Cheese Breakfast Casseroles",
+    "growth": "700% MoM",
+    "category": "Food and Drinks"
+   },
+   {
+    "trend": "Open-Plan Kitchen and Living Rooms",
+    "growth": "500% MoM",
+    "category": "Home Decor"
+   }
+  ]
+ },
+ "niches": {
+  "home-decor": {
+   "keywords": [
+    {
+     "keyword": "small bedroom layout",
+     "volume": 164000,
+     "growth": null,
+     "note": "Small-bedroom seed; 4 of top-10 pins dated 2026 (queen bed + desk layouts)",
+     "url": "https://pinterest.com/ideas/small-bedroom-layout/938908580418",
+     "new_or_rising": "new",
+     "exact": 5,
+     "fresh": 4,
+     "filler": 1,
+     "competition": "High"
+    },
+    {
+     "keyword": "apartment design",
+     "volume": 107000,
+     "growth": null,
+     "note": "Top-10 mostly older editorial pins; only 1 pin dated 2026",
+     "url": "https://www.pinterest.com/ideas/apartment-design/931519952288/",
+     "new_or_rising": "new",
+     "exact": 1,
+     "fresh": 1,
+     "filler": 2,
+     "competition": "Low"
+    },
+    {
+     "keyword": "balcony design ideas",
+     "volume": 45800,
+     "growth": null,
+     "note": "Apartment-balcony seed; top results mix 2020-2024 pins with two 2026 pins",
+     "url": "https://pinterest.com/ideas/balcony-design-ideas/948130956805",
+     "new_or_rising": "new",
+     "exact": 2,
+     "fresh": 2,
+     "filler": 0,
+     "competition": "Medium"
+    },
+    {
+     "keyword": "studio room ideas",
+     "volume": 19400,
+     "growth": null,
+     "note": "Studio-apartment seed; 5 of top-10 are Pinterest ideas pages",
+     "url": "https://pinterest.com/ideas/studio-room-ideas/894713854224",
+     "new_or_rising": "new",
+     "exact": 2,
+     "fresh": 2,
+     "filler": 5,
+     "competition": "Medium"
+    },
+    {
+     "keyword": "small cozy bedroom",
+     "volume": 17800,
+     "growth": null,
+     "note": "Small-bedroom seed; many fresh 2026 pins but few exact-title matches",
+     "url": "https://pinterest.com/ideas/small-cozy-bedroom/906564729307",
+     "new_or_rising": "new",
+     "exact": 1,
+     "fresh": 5,
+     "filler": 2,
+     "competition": "Medium"
+    },
+    {
+     "keyword": "500 sq ft studio apartment ideas",
+     "volume": 7900,
+     "growth": null,
+     "note": "Studio-apartment seed",
+     "url": "https://pinterest.com/ideas/500-sq-ft-studio-apartment-ideas/961980524233",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "ikea entryway ideas",
+     "volume": 5400,
+     "growth": null,
+     "note": "Entryway seed",
+     "url": "https://pinterest.com/ideas/ikea-entryway-ideas/894902699168",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "functional entryway ideas",
+     "volume": 4700,
+     "growth": null,
+     "note": "Entryway seed",
+     "url": "https://pinterest.com/ideas/functional-entryway-ideas/938934493590",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "modern entryway design",
+     "volume": 4700,
+     "growth": null,
+     "note": "Entryway seed",
+     "url": "https://pinterest.com/ideas/modern-entryway-design/944472231273",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "small bedroom decor aesthetic",
+     "volume": 3000,
+     "growth": null,
+     "note": "Small-bedroom seed",
+     "url": "https://www.pinterest.com/ideas/small-bedroom-decor-aesthetic/899478597216/",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "open concept kitchen and living room",
+     "volume": 3000,
+     "growth": null,
+     "note": "Related Pinterest Trends signal 'Open-Plan Kitchen and Living Rooms' is +500% MoM (Home Decor); growth not shown for this exact phrase, so left null",
+     "url": "https://www.pinterest.com/ideas/open-concept-kitchen-and-living-room/948006976882/",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "mediterranean entryway",
+     "volume": 3000,
+     "growth": null,
+     "note": "Entryway seed",
+     "url": "https://pinterest.com/ideas/mediterranean-entryway/923671933287",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "french country entryway ideas",
+     "volume": 2800,
+     "growth": null,
+     "note": "Entryway seed",
+     "url": "https://pinterest.com/ideas/french-country-entryway-ideas/922436952580",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "small bedroom interior design modern",
+     "volume": 2600,
+     "growth": null,
+     "note": "Small-bedroom seed",
+     "url": "https://pinterest.com/ideas/small-bedroom-interior-design-modern/918834128610",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "ikea balcony ideas",
+     "volume": 2500,
+     "growth": null,
+     "note": "Balcony seed",
+     "url": "https://pinterest.com/ideas/ikea-balcony-ideas/903619511919",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "ikea small bedroom",
+     "volume": 2200,
+     "growth": null,
+     "note": "Small-bedroom seed",
+     "url": "https://pinterest.com/ideas/ikea-small-bedroom/950901684389",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "modern hotel room design",
+     "volume": 2000,
+     "growth": null,
+     "note": "Matches Pinterest Trends Editors' pick 'Finishing touches for a hotel-like home'",
+     "url": "https://pinterest.com/ideas/modern-hotel-room-design/924801178098",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "five star hotel room interior design",
+     "volume": 2000,
+     "growth": null,
+     "note": "Matches Pinterest Trends Editors' pick 'Finishing touches for a hotel-like home'",
+     "url": "https://pinterest.com/ideas/five-star-hotel-room-interior-design/915044772170",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "luxury studio apartments",
+     "volume": 2000,
+     "growth": null,
+     "note": "Studio-apartment seed",
+     "url": "https://www.pinterest.com/ideas/luxury-studio-apartments/909568819382/",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "new years eve 2026",
+     "volume": 2000,
+     "growth": null,
+     "note": "Seasonal; New Year's Eve is a Pinterest 'moment approaching'",
+     "url": "https://pinterest.com/ideas/new-years-eve-2026/955784232470",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "wall decor renter friendly",
+     "volume": 931,
+     "growth": null,
+     "note": "Renter-friendly wall decor seed",
+     "url": "https://pinterest.com/ideas/wall-decor-renter-friendly/944888884127",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    }
+   ],
+   "top_winners": [
+    {
+     "keyword": "apartment design",
+     "volume": 107000,
+     "competition": "Low",
+     "url": "https://www.pinterest.com/ideas/apartment-design/931519952288/"
+    },
+    {
+     "keyword": "balcony design ideas",
+     "volume": 45800,
+     "competition": "Medium",
+     "url": "https://pinterest.com/ideas/balcony-design-ideas/948130956805"
+    },
+    {
+     "keyword": "studio room ideas",
+     "volume": 19400,
+     "competition": "Medium",
+     "url": "https://pinterest.com/ideas/studio-room-ideas/894713854224"
+    },
+    {
+     "keyword": "small cozy bedroom",
+     "volume": 17800,
+     "competition": "Medium",
+     "url": "https://pinterest.com/ideas/small-cozy-bedroom/906564729307"
+    }
+   ],
+   "trends_without_visible_count": []
+  },
+  "home-organization": {
+   "keywords": [
+    {
+     "keyword": "laundry room organization",
+     "volume": 176000,
+     "growth": null,
+     "note": "Laundry seed; 6 exact-title boards/pins in top-10, only 2 dated 2026; previous file (Nov 2026) showed 181000, now 176000",
+     "url": "https://www.pinterest.com/ideas/laundry-room-organization/905649106203/",
+     "new_or_rising": false,
+     "exact": 6,
+     "fresh": 2,
+     "filler": 0,
+     "competition": "High"
+    },
+    {
+     "keyword": "garage storage ideas",
+     "volume": 88000,
+     "growth": null,
+     "note": "Garage seed; mostly old boards, 2 pins dated 2026",
+     "url": "https://www.pinterest.com/ideas/garage-storage-ideas/898974820881/",
+     "new_or_rising": "new",
+     "exact": 3,
+     "fresh": 2,
+     "filler": 0,
+     "competition": "Medium"
+    },
+    {
+     "keyword": "small closet organization ideas",
+     "volume": 50000,
+     "growth": null,
+     "note": "Closet seed; no top-10 result dated 2026",
+     "url": "https://www.pinterest.com/ideas/small-closet-organization-ideas/933574516432/",
+     "new_or_rising": "new",
+     "exact": 2,
+     "fresh": 0,
+     "filler": 0,
+     "competition": "Medium"
+    },
+    {
+     "keyword": "apartment organization",
+     "volume": 20000,
+     "growth": null,
+     "note": "Small-apartment seed; 5 exact-title boards",
+     "url": "https://www.pinterest.com/ideas/apartment-organization/959636363445/",
+     "new_or_rising": "new",
+     "exact": 5,
+     "fresh": 1,
+     "filler": 1,
+     "competition": "High"
+    },
+    {
+     "keyword": "how to organize your room",
+     "volume": 15300,
+     "growth": null,
+     "note": "Room-organization seed; no fresh pins, 3 ideas pages in top-10",
+     "url": "https://pinterest.com/ideas/how-to-organize-your-room/934454855587",
+     "new_or_rising": "new",
+     "exact": 3,
+     "fresh": 0,
+     "filler": 3,
+     "competition": "Medium"
+    },
+    {
+     "keyword": "walk in closet organization",
+     "volume": 9000,
+     "growth": null,
+     "note": "Closet seed",
+     "url": "https://www.pinterest.com/ideas/walk-in-closet-organization/909827856331/",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "small apartment storage",
+     "volume": 7000,
+     "growth": null,
+     "note": "Small-apartment seed",
+     "url": "https://www.pinterest.com/ideas/small-apartment-storage/902517574328/",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "apartment hacks",
+     "volume": 7000,
+     "growth": null,
+     "note": "Small-apartment seed",
+     "url": "https://www.pinterest.com/ideas/apartment-hacks/949892781892/",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "bathroom wall shelves",
+     "volume": 5800,
+     "growth": null,
+     "note": "Bathroom seed",
+     "url": "https://pinterest.com/ideas/bathroom-wall-shelves/909622869739",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "laundry shelf over washer top loader",
+     "volume": 4200,
+     "growth": null,
+     "note": "Laundry seed",
+     "url": "https://pinterest.com/ideas/laundry-shelf-over-washer-top-loader/949803848398",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "small garage storage ideas",
+     "volume": 4000,
+     "growth": null,
+     "note": "Garage seed",
+     "url": "https://www.pinterest.com/ideas/small-garage-storage-ideas/943152871743/",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "bathroom organizing",
+     "volume": 3000,
+     "growth": null,
+     "note": "Bathroom seed",
+     "url": "https://www.pinterest.com/ideas/bathroom-organizing/921050574237/",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "over the toilet cabinet",
+     "volume": 2900,
+     "growth": null,
+     "note": "Bathroom seed",
+     "url": "https://pinterest.com/ideas/over-the-toilet-cabinet/944128729385",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "ikea laundry room cabinets",
+     "volume": 2300,
+     "growth": null,
+     "note": "Laundry seed",
+     "url": "https://pinterest.com/ideas/ikea-laundry-room-cabinets/920910839417",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "between washer and dryer storage ideas",
+     "volume": 981,
+     "growth": null,
+     "note": "Laundry seed",
+     "url": "https://pinterest.com/ideas/between-washer-and-dryer-storage-ideas/921737991379",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "pantry door organization",
+     "volume": 939,
+     "growth": null,
+     "note": "Pantry seed",
+     "url": "https://pinterest.com/ideas/pantry-door-organization/900579412624",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "small space clothes storage ideas",
+     "volume": 939,
+     "growth": null,
+     "note": "Closet seed",
+     "url": "https://pinterest.com/ideas/small-space-clothes-storage-ideas/956927104872",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "mini pantry organization",
+     "volume": 202,
+     "growth": null,
+     "note": "Pantry seed",
+     "url": "https://www.pinterest.com/ideas/mini-pantry-organization/929270632533/",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "space saving laundry hamper",
+     "volume": 146,
+     "growth": null,
+     "note": "Pinterest shopping trend 'Laundry hampers & supplies' is +63% MoM outbound clicks; that is a different metric, so growth left null",
+     "url": "https://pinterest.com/ideas/space-saving-laundry-hamper/956119262387",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    }
+   ],
+   "top_winners": [
+    {
+     "keyword": "garage storage ideas",
+     "volume": 88000,
+     "competition": "Medium",
+     "url": "https://www.pinterest.com/ideas/garage-storage-ideas/898974820881/"
+    },
+    {
+     "keyword": "small closet organization ideas",
+     "volume": 50000,
+     "competition": "Medium",
+     "url": "https://www.pinterest.com/ideas/small-closet-organization-ideas/933574516432/"
+    },
+    {
+     "keyword": "how to organize your room",
+     "volume": 15300,
+     "competition": "Medium",
+     "url": "https://pinterest.com/ideas/how-to-organize-your-room/934454855587"
+    }
+   ],
+   "trends_without_visible_count": []
+  },
+  "fashion": {
+   "keywords": [
+    {
+     "keyword": "cute outfits",
+     "volume": 4000000,
+     "growth": null,
+     "note": "Outfit-ideas seed; 5 of top-10 dated 2026",
+     "url": "https://www.pinterest.com/ideas/cute-outfits/938110721021/",
+     "new_or_rising": "new",
+     "exact": 3,
+     "fresh": 5,
+     "filler": 0,
+     "competition": "High"
+    },
+    {
+     "keyword": "winter outfit ideas",
+     "volume": 441000,
+     "growth": null,
+     "note": "Winter seed; many fresh 2026 pins",
+     "url": "https://pinterest.com/ideas/winter-outfit-ideas/905735895114",
+     "new_or_rising": "new",
+     "exact": 2,
+     "fresh": 5,
+     "filler": 1,
+     "competition": "High"
+    },
+    {
+     "keyword": "capsule wardrobe women",
+     "volume": 204000,
+     "growth": null,
+     "note": "Capsule seed; 6 of top-10 dated 2026",
+     "url": "https://www.pinterest.com/ideas/capsule-wardrobe-women/962071825774/",
+     "new_or_rising": "new",
+     "exact": 2,
+     "fresh": 6,
+     "filler": 1,
+     "competition": "High"
+    },
+    {
+     "keyword": "red scarf",
+     "volume": 117000,
+     "growth": null,
+     "note": "Red-scarf seed; related to Pinterest Trends Editors' pick 'The Royalberry Fashion Edit'",
+     "url": "https://www.pinterest.com/ideas/red-scarf/904898155617/",
+     "new_or_rising": "new",
+     "exact": 10,
+     "fresh": 4,
+     "filler": 1,
+     "competition": "High"
+    },
+    {
+     "keyword": "christmas outfits for women",
+     "volume": 60000,
+     "growth": null,
+     "note": "Christmas seed; 9 of top-10 dated 2026",
+     "url": "https://www.pinterest.com/ideas/christmas-outfits-for-women/942881222230/",
+     "new_or_rising": "new",
+     "exact": 2,
+     "fresh": 9,
+     "filler": 0,
+     "competition": "High"
+    },
+    {
+     "keyword": "winter 2026 outfits",
+     "volume": 52900,
+     "growth": null,
+     "note": "Winter seed",
+     "url": "https://pinterest.com/ideas/winter-2026-outfits/898103349841",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "casual new years eve outfits",
+     "volume": 52900,
+     "growth": null,
+     "note": "New Year's Eve seed",
+     "url": "https://pinterest.com/ideas/casual-new-years-eve-outfits/954619533776",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "2026 winter outfits",
+     "volume": 33800,
+     "growth": null,
+     "note": "Winter seed",
+     "url": "https://pinterest.com/ideas/2026-winter-outfits/953522176260",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "pinterest outfit ideas",
+     "volume": 27000,
+     "growth": null,
+     "note": "Outfit-ideas seed",
+     "url": "https://www.pinterest.com/ideas/pinterest-outfit-ideas/939416331971/",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "2027 trends",
+     "volume": 21600,
+     "growth": null,
+     "note": "2027 fashion-trends seed (general trends page)",
+     "url": "https://pinterest.com/ideas/2027-trends/949054230435",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "dresses for winter",
+     "volume": 12500,
+     "growth": null,
+     "note": "Winter seed",
+     "url": "https://pinterest.com/ideas/dresses-for-winter/895591285531",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "winter snow outfits women",
+     "volume": 10200,
+     "growth": null,
+     "note": "Winter seed",
+     "url": "https://pinterest.com/ideas/winter-snow-outfits-women/941380597758",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "old money christmas outfit",
+     "volume": 9900,
+     "growth": null,
+     "note": "Christmas seed",
+     "url": "https://pinterest.com/ideas/old-money-christmas-outfit/912861841401",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "winter 2027 trends",
+     "volume": 9500,
+     "growth": null,
+     "note": "2027 fashion-trends seed",
+     "url": "https://pinterest.com/ideas/winter-2027-trends/925337702682",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "fashion trends 2027",
+     "volume": 9000,
+     "growth": null,
+     "note": "2027 fashion-trends seed",
+     "url": "https://www.pinterest.com/ideas/fashion-trends-2027/920244120910/",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "fall winter 2026/2027 fashion trends",
+     "volume": 7300,
+     "growth": null,
+     "note": "2027 fashion-trends seed",
+     "url": "https://pinterest.com/ideas/fall-winter-2026-2027-fashion-trends/921260464445",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "red and white christmas outfit",
+     "volume": 6000,
+     "growth": null,
+     "note": "Christmas seed",
+     "url": "https://pinterest.com/ideas/red-and-white-christmas-outfit/926260317549",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "ss27 fashion trends",
+     "volume": 5400,
+     "growth": null,
+     "note": "2027 fashion-trends seed",
+     "url": "https://pinterest.com/ideas/ss27-fashion-trends/948172159584",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "hot christmas outfits",
+     "volume": 4300,
+     "growth": null,
+     "note": "Christmas seed",
+     "url": "https://pinterest.com/ideas/hot-christmas-outfits/955719329555",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "christmas outfit ideas for teenagers",
+     "volume": 4000,
+     "growth": null,
+     "note": "Christmas seed",
+     "url": "https://www.pinterest.com/ideas/christmas-outfit-ideas-for-teenagers/895891012665/",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "new years eve party outfits",
+     "volume": 2000,
+     "growth": null,
+     "note": "New Year's Eve seed",
+     "url": "https://www.pinterest.com/ideas/new-years-eve-party-outfits/955237737181/",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "red neck scarf outfit",
+     "volume": 2000,
+     "growth": null,
+     "note": "Red-scarf seed",
+     "url": "https://www.pinterest.com/ideas/red-neck-scarf-outfit/949606077199/",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    },
+    {
+     "keyword": "how to style a red scarf",
+     "volume": 660,
+     "growth": null,
+     "note": "Red-scarf seed",
+     "url": "https://pinterest.com/ideas/how-to-style-a-red-scarf/938850104932",
+     "new_or_rising": "new",
+     "exact": null,
+     "fresh": null,
+     "filler": null,
+     "competition": null
+    }
+   ],
+   "top_winners": [],
+   "trends_without_visible_count": []
+  },
+  "beauty": {
+   "keywords": [
+    {
+     "keyword": "shoulder length hair",
+     "volume": 724000,
+     "growth": null,
+     "note": "Pinterest shows 724K",
+     "url": "https://pinterest.com/ideas/shoulder-length-hair/898532646693",
+     "subarea": "hair",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "short french nails",
+     "volume": 587000,
+     "growth": null,
+     "note": "",
+     "url": "https://pinterest.com/ideas/short-french-nails/941672143488",
+     "subarea": "nails",
+     "exact": 3,
+     "fresh": 3,
+     "filler": 2,
+     "competition": "Medium",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "eyeshadow looks",
+     "volume": 532000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/eyeshadow-looks/894734929443/",
+     "subarea": "makeup",
+     "exact": 4,
+     "fresh": 1,
+     "filler": 1,
+     "competition": "High",
+     "new_or_rising": false
+    },
+    {
+     "keyword": "french tip nail designs",
+     "volume": 395000,
+     "growth": null,
+     "note": "",
+     "url": "https://pinterest.com/ideas/french-tip-nail-designs/901066447804",
+     "subarea": "nails",
+     "new_or_rising": false
+    },
+    {
+     "keyword": "perfume collection",
+     "volume": 359000,
+     "growth": null,
+     "note": "fragrance; grouped under skincare (personal care)",
+     "url": "https://www.pinterest.com/ideas/perfume-collection/917149953428/",
+     "subarea": "skincare",
+     "new_or_rising": false
+    },
+    {
+     "keyword": "coquette nails",
+     "volume": 287000,
+     "growth": null,
+     "note": "",
+     "url": "https://pinterest.com/ideas/coquette-nails/926159864671",
+     "subarea": "nails",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "korean skincare",
+     "volume": 273000,
+     "growth": null,
+     "note": "Pinterest ideas page",
+     "url": "https://www.pinterest.com/ideas/korean-skincare/899121918707/",
+     "subarea": "skincare",
+     "exact": 5,
+     "fresh": 3,
+     "filler": 2,
+     "competition": "High",
+     "new_or_rising": false
+    },
+    {
+     "keyword": "short french tip nails",
+     "volume": 159000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/short-french-tip-nails/957960189332/",
+     "subarea": "nails",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "body care routine",
+     "volume": 155000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/body-care-routine/918122550054/",
+     "subarea": "skincare",
+     "new_or_rising": false
+    },
+    {
+     "keyword": "fragrance",
+     "volume": 93000,
+     "growth": null,
+     "note": "fragrance; grouped under skincare (personal care)",
+     "url": "https://www.pinterest.com/ideas/fragrance/942244143669/",
+     "subarea": "skincare",
+     "new_or_rising": false
+    },
+    {
+     "keyword": "curl routine",
+     "volume": 44000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/curl-routine/937121753256/",
+     "subarea": "hair",
+     "new_or_rising": false
+    },
+    {
+     "keyword": "shoulder length hair with curtain bangs",
+     "volume": 25000,
+     "growth": null,
+     "note": "",
+     "url": "https://pinterest.com/ideas/shoulder-length-hair-with-curtain-bangs/914810005473",
+     "subarea": "hair",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "simple skincare",
+     "volume": 18000,
+     "growth": null,
+     "note": "",
+     "url": "https://pinterest.com/ideas/simple-skincare/936482230062",
+     "subarea": "skincare",
+     "new_or_rising": false
+    },
+    {
+     "keyword": "morning skincare routine",
+     "volume": 11000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/morning-skincare-routine/951245921896/",
+     "subarea": "skincare",
+     "new_or_rising": false
+    },
+    {
+     "keyword": "skin care routine aesthetic",
+     "volume": 11000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/skin-care-routine-aesthetic/894201209060/",
+     "subarea": "skincare",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "best korean skincare",
+     "volume": 6000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/best-korean-skincare/937381062913/",
+     "subarea": "skincare",
+     "new_or_rising": false
+    },
+    {
+     "keyword": "red plaid christmas nails",
+     "volume": 2000,
+     "growth": null,
+     "note": "related to Pinterest editors' pick Plaidstruck Nails",
+     "url": "https://www.pinterest.com/ideas/red-plaid-christmas-nails/925841166102/",
+     "subarea": "nails",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "blue and green eyeshadow looks",
+     "volume": 1200,
+     "growth": null,
+     "note": "",
+     "url": "https://pinterest.com/ideas/blue-and-green-eyeshadow-looks/945894581699",
+     "subarea": "makeup",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "natural makeup olive skin",
+     "volume": 658,
+     "growth": null,
+     "note": "natural makeup seed: base 'natural makeup' page shows no count in snippet",
+     "url": "https://pinterest.com/ideas/natural-makeup-olive-skin/907607042689",
+     "subarea": "makeup",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "fun eyeshadow looks easy",
+     "volume": 500,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/fun-eyeshadow-looks-easy/925008328460/",
+     "subarea": "makeup",
+     "new_or_rising": false
+    }
+   ],
+   "top_winners": [
+    {
+     "keyword": "short french nails",
+     "volume": 587000,
+     "competition": "Medium",
+     "url": "https://pinterest.com/ideas/short-french-nails/941672143488"
+    }
+   ],
+   "trends_without_visible_count": [
+    {
+     "keyword": "christmas plaid nails",
+     "growth": null,
+     "note": "no count visible for exact phrase in snippets; trend-signal keyword (editors' pick Plaidstruck Nails); nearest page Red Plaid Christmas Nails 2k"
+    },
+    {
+     "keyword": "easy shoulder-length styles",
+     "growth": "+10,001% MoM",
+     "note": "no count visible for exact phrase; Pinterest Trends growth only; nearest page Shoulder Length Hair 724K"
+    }
+   ]
+  },
+  "food-recipes": {
+   "keywords": [
+    {
+     "keyword": "breakfast casserole",
+     "volume": 947000,
+     "growth": null,
+     "note": "parent of egg and cheese breakfast casserole trend",
+     "url": "https://www.pinterest.com/ideas/breakfast-casserole/942443635897/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "chicken soup recipes homemade",
+     "volume": 49000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/chicken-soup-recipes-homemade/944617675988/",
+     "exact": 0,
+     "fresh": 1,
+     "filler": 1,
+     "competition": "Low",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "christmas cookie recipes",
+     "volume": 39300,
+     "growth": null,
+     "note": "Pinterest shows 39.3K",
+     "url": "https://pinterest.com/ideas/christmas-cookie-recipes/910108385142",
+     "exact": 1,
+     "fresh": 4,
+     "filler": 0,
+     "competition": "Medium",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "christmas menu ideas",
+     "volume": 32000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/christmas-menu-ideas/894128626152/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "new years eve appetizers",
+     "volume": 15000,
+     "growth": null,
+     "note": "Moment approaching: New Year's Eve",
+     "url": "https://www.pinterest.com/ideas/new-years-eve-appetizers/953377041593/",
+     "exact": 6,
+     "fresh": 0,
+     "filler": 2,
+     "competition": "High",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "bacon egg and cheese casserole",
+     "volume": 5000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/bacon-egg-and-cheese-casserole/911873823517/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "chicken soup recipes easy",
+     "volume": 5000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/chicken-soup-recipes-easy/911130458060/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "christmas cookie inspo",
+     "volume": 3100,
+     "growth": null,
+     "note": "",
+     "url": "https://pinterest.com/ideas/christmas-cookie-inspo/895502353106",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "christmas dinner spread",
+     "volume": 3000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/christmas-dinner-spread/942009663538/",
+     "exact": 1,
+     "fresh": 3,
+     "filler": 1,
+     "competition": "Medium",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "family christmas dinner",
+     "volume": 2000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/family-christmas-dinner/895056353592/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "vintage christmas dinner",
+     "volume": 664,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/vintage-christmas-dinner/923250814740/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "new year's eve appetizers",
+     "volume": 608,
+     "growth": null,
+     "note": "apostrophe variant",
+     "url": "https://www.pinterest.com/ideas/new-year's-eve-appetizers/932917402384/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "christmas dinner ideas main dishes easy",
+     "volume": 369,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/christmas-dinner-ideas-main-dishes-easy/948449104509/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "most pinned soup recipes",
+     "volume": 78,
+     "growth": null,
+     "note": "soup seed; generic soup/easy dinner pages show no count in snippets",
+     "url": "https://www.pinterest.com/ideas/most-pinned-soup-recipes/953689231819/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "weeknight dinner recipes easy",
+     "volume": 77,
+     "growth": null,
+     "note": "easy dinner seed; larger easy-dinner pages show no count in snippets",
+     "url": "https://www.pinterest.com/ideas/weeknight-dinner-recipes-easy/899827431397/",
+     "new_or_rising": "new"
+    }
+   ],
+   "top_winners": [
+    {
+     "keyword": "chicken soup recipes homemade",
+     "volume": 49000,
+     "competition": "Low",
+     "url": "https://www.pinterest.com/ideas/chicken-soup-recipes-homemade/944617675988/"
+    },
+    {
+     "keyword": "christmas cookie recipes",
+     "volume": 39300,
+     "competition": "Medium",
+     "url": "https://pinterest.com/ideas/christmas-cookie-recipes/910108385142"
+    },
+    {
+     "keyword": "christmas dinner spread",
+     "volume": 3000,
+     "competition": "Medium",
+     "url": "https://www.pinterest.com/ideas/christmas-dinner-spread/942009663538/"
+    }
+   ],
+   "trends_without_visible_count": [
+    {
+     "keyword": "egg and cheese breakfast casserole",
+     "growth": "+700% MoM",
+     "note": "no count visible for exact phrase; Pinterest Trends growth only; parent Breakfast Casserole 947k"
+    }
+   ]
+  },
+  "diy-crafts": {
+   "keywords": [
+    {
+     "keyword": "vision board",
+     "volume": 13000000,
+     "growth": null,
+     "note": "Editors' pick: Your Analog Year Vision Board",
+     "url": "https://www.pinterest.com/ideas/vision-board/949841557692/",
+     "exact": 10,
+     "fresh": 3,
+     "filler": 3,
+     "competition": "High",
+     "new_or_rising": false
+    },
+    {
+     "keyword": "crochet patterns",
+     "volume": 1000000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/crochet-patterns/955412497113/",
+     "exact": 5,
+     "fresh": 2,
+     "filler": 3,
+     "competition": "High",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "2026 vision board aesthetic",
+     "volume": 252000,
+     "growth": null,
+     "note": "",
+     "url": "https://pinterest.com/ideas/2026-vision-board-aesthetic/920705388432",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "design for scrapbook",
+     "volume": 150000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/design-for-scrapbook/914675971551/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "crochet curtains",
+     "volume": 79000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/crochet-curtains/897988339165/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "vision board images",
+     "volume": 72000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/vision-board-images/919185471869/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "cute scrapbook ideas",
+     "volume": 34000,
+     "growth": null,
+     "note": "related: best friend scrapbook ideas (editors' pick)",
+     "url": "https://pinterest.com/ideas/cute-scrapbook-ideas/923651898192",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "embroidery gifts",
+     "volume": 28500,
+     "growth": null,
+     "note": "Pinterest shows 28.5K",
+     "url": "https://pinterest.com/ideas/embroidery-gifts/894895710100",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "pinterest vision board",
+     "volume": 12000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/pinterest-vision-board/945293163211/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "wedding gift money",
+     "volume": 9000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/wedding-gift-money/956906757686/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "how to crochet a rose",
+     "volume": 7000,
+     "growth": null,
+     "note": "",
+     "url": "https://pinterest.com/ideas/how-to-crochet-a-rose/954409204030",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "crochet lace curtains",
+     "volume": 4000,
+     "growth": null,
+     "note": "related to trend 'Crocheted Lace Curtains' +2,500% MoM",
+     "url": "https://www.pinterest.com/ideas/crochet-lace-curtains/956980838283/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "visionary board",
+     "volume": 4000,
+     "growth": null,
+     "note": "",
+     "url": "https://pinterest.com/ideas/visionary-board/908617783169",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "aesthetic crochet patterns",
+     "volume": 3000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/aesthetic-crochet-patterns/960013265260/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "wedding gift money ideas",
+     "volume": 3000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/wedding-gift-money-ideas/941597575514/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "diy christmas ornaments 2026",
+     "volume": 2300,
+     "growth": null,
+     "note": "Pinterest shows 2.3K; broader christmas ornaments diy pages show no count in snippets",
+     "url": "https://pinterest.com/ideas/diy-christmas-ornaments-2026/897354590818",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "embroidered gift ideas",
+     "volume": 1000,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/embroidered-gift-ideas/909399241653/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "embroidery ideas for gifts",
+     "volume": 993,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/embroidery-ideas-for-gifts/907733270923/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "wedding cash gift",
+     "volume": 780,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/wedding-cash-gift/914728808538/",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "crochet lace curtains free pattern",
+     "volume": 761,
+     "growth": null,
+     "note": "",
+     "url": "https://www.pinterest.com/ideas/crochet-lace-curtains-free-pattern/918579145688/",
+     "new_or_rising": "new"
+    }
+   ],
+   "top_winners": [],
+   "trends_without_visible_count": [
+    {
+     "keyword": "crocheted lace curtains",
+     "growth": "+2,500% MoM",
+     "note": "no count visible for exact phrase; Pinterest Trends growth only; nearest page Crochet Lace Curtains 4k"
+    },
+    {
+     "keyword": "wedding money presentation",
+     "growth": "+2,500% MoM",
+     "note": "no count visible for exact phrase; Pinterest Trends growth only (Event Planning/DIY/Wedding); nearest page Wedding Gift Money Ideas 3k"
+    },
+    {
+     "keyword": "scrapbook ideas",
+     "growth": null,
+     "note": "no count visible for exact phrase; nearest Design for Scrapbook 150k"
+    }
+   ]
+  },
+  "wedding": {
+   "keywords": [
+    {
+     "keyword": "bridesmaid proposal",
+     "volume": 460000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/bridesmaid-proposal/901147426194/",
+     "exact": 9,
+     "fresh": 2,
+     "filler": 7,
+     "competition": "High",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "wedding color palette",
+     "volume": 149000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/wedding-color-palette/899051674410/",
+     "exact": 4,
+     "fresh": 4,
+     "filler": 2,
+     "competition": "High",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "2027 wedding trends",
+     "volume": 27400,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/2027-wedding-trends/907490185482",
+     "exact": 2,
+     "fresh": 5,
+     "filler": 2,
+     "competition": "Medium",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "bridesmaid proposal gifts",
+     "volume": 24000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/bridesmaid-proposal-gifts/894529028807/",
+     "exact": 2,
+     "fresh": 3,
+     "filler": 8,
+     "competition": "Medium",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "elegant wedding invitations",
+     "volume": 17000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/elegant-wedding-invitations/916848376597/",
+     "exact": 1,
+     "fresh": 5,
+     "filler": 7,
+     "competition": "Medium",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "timeless wedding invitations",
+     "volume": 12000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/timeless-wedding-invitations/917363925931",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "2027 wedding",
+     "volume": 7900,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/2027-wedding/933214428807",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "elegant invitation design",
+     "volume": 6000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/elegant-invitation-design/903128895487",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "bridesmaid proposals",
+     "volume": 6000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/bridesmaid-proposals/908161328863/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "fall proposal ideas",
+     "volume": 5800,
+     "growth": null,
+     "note": "Engagement/proposal cluster. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/fall-proposal-ideas/907160162457",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "burgundy wedding centerpieces",
+     "volume": 4000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/burgundy-wedding-centerpieces/943548016021",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "indoor winter wedding",
+     "volume": 3000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/indoor-winter-wedding/940901467062/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "wedding gift money ideas",
+     "volume": 3000,
+     "growth": null,
+     "note": "Related to Pinterest Trends 'Wedding Money Presentation' (+2,500% MoM); that growth figure is for the exact trend only, not this keyword. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/wedding-gift-money-ideas/941597575514/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "small centerpieces wedding",
+     "volume": 2000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/small-centerpieces-wedding/916577955436/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "2027 wedding trends color schemes",
+     "volume": 2000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/2027-wedding-trends-color-schemes/936693645155",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "engagement inspiration",
+     "volume": 2000,
+     "growth": null,
+     "note": "Seed: engagement. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/engagement-inspiration/958415659643/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "aesthetic wedding invitation",
+     "volume": 2000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/aesthetic-wedding-invitation/911599567564/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "white outfits for engagement photos",
+     "volume": 1800,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/white-outfits-for-engagement-photos/961912086464",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "wedding 2027 ideas",
+     "volume": 1000,
+     "growth": null,
+     "note": "Seed: 2027 wedding ideas. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/wedding-2027-ideas/928433783571/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "2027 wedding color palette",
+     "volume": 927,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/2027-wedding-color-palette/901140725648",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "wedding cash gift",
+     "volume": 780,
+     "growth": null,
+     "note": "Related to Pinterest Trends 'Wedding Money Presentation' (+2,500% MoM); growth not attributed to this keyword. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/wedding-cash-gift/914728808538/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "spring 2027 wedding",
+     "volume": 452,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/spring-2027-wedding/947599268588/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "winter wedding mood board",
+     "volume": 440,
+     "growth": null,
+     "note": "Seed: winter wedding. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/winter-wedding-mood-board/942402082322/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "fall 2027 wedding",
+     "volume": 402,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/fall-2027-wedding/953631656131/",
+     "competition": null,
+     "new_or_rising": "new"
+    }
+   ],
+   "top_winners": [
+    {
+     "keyword": "2027 wedding trends",
+     "volume": 27400,
+     "competition": "Medium",
+     "url": "https://pinterest.com/ideas/2027-wedding-trends/907490185482"
+    },
+    {
+     "keyword": "bridesmaid proposal gifts",
+     "volume": 24000,
+     "competition": "Medium",
+     "url": "https://www.pinterest.com/ideas/bridesmaid-proposal-gifts/894529028807/"
+    },
+    {
+     "keyword": "elegant wedding invitations",
+     "volume": 17000,
+     "competition": "Medium",
+     "url": "https://www.pinterest.com/ideas/elegant-wedding-invitations/916848376597/"
+    }
+   ],
+   "trends_without_visible_count": []
+  },
+  "fitness-wellness": {
+   "keywords": [
+    {
+     "keyword": "pilates",
+     "volume": 2000000,
+     "growth": null,
+     "note": "Rounded by Pinterest (2m). Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/pilates/945229721498/",
+     "exact": 10,
+     "fresh": 0,
+     "filler": 3,
+     "competition": "High",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "self care",
+     "volume": 2000000,
+     "growth": null,
+     "note": "Rounded by Pinterest (2m). Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/self-care/902295127269/",
+     "exact": 6,
+     "fresh": 0,
+     "filler": 5,
+     "competition": "High",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "gym fit",
+     "volume": 284000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/gym-fit/898356163704/",
+     "exact": 9,
+     "fresh": 2,
+     "filler": 3,
+     "competition": "High",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "cute gym outfits",
+     "volume": 95000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/cute-gym-outfits/934758780320/",
+     "exact": 5,
+     "fresh": 2,
+     "filler": 3,
+     "competition": "High",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "vision board images",
+     "volume": 72100,
+     "growth": null,
+     "note": "Seed: 2027 vision board. Pinterest Trends editors' pick 'Your Analog Year Vision Board' exists but shows no growth figure. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/vision-board-images/919185471869",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "2027 vision board aesthetic",
+     "volume": 18000,
+     "growth": null,
+     "note": "Seed: 2027 vision board. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/2027-vision-board-aesthetic/904212937300/",
+     "exact": 2,
+     "fresh": 7,
+     "filler": 2,
+     "competition": "High",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "taking care of yourself",
+     "volume": 13000,
+     "growth": null,
+     "note": "Seed: self care routine. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/taking-care-of-yourself/954836447686/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "morning routine list",
+     "volume": 6000,
+     "growth": null,
+     "note": "Seed: morning routine. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/morning-routine-list/930919112781/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "aybl gym outfits",
+     "volume": 5000,
+     "growth": null,
+     "note": "Seed: gym outfit. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/aybl-gym-outfits/931440019407",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "cozy morning routine",
+     "volume": 4000,
+     "growth": null,
+     "note": "Seed: morning routine. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/cozy-morning-routine/930224804778/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "winter wellness",
+     "volume": 4000,
+     "growth": null,
+     "note": "Seed: winter wellness. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/winter-wellness/961177368286/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "small habits",
+     "volume": 3000,
+     "growth": null,
+     "note": "Seed: healthy habits. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/small-habits/914284043737/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "walking exercise aesthetic",
+     "volume": 1000,
+     "growth": null,
+     "note": "Seed: walking workout. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/walking-exercise-aesthetic/948857036428/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "reformer pilates before and after",
+     "volume": 1000,
+     "growth": null,
+     "note": "Seed: pilates workout. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/reformer-pilates-before-and-after/930337303606",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "2027 goals vision board",
+     "volume": 1000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/2027-goals-vision-board/926438740158/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "winter retreat",
+     "volume": 1000,
+     "growth": null,
+     "note": "Seed: winter wellness. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/winter-retreat/926996235744/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "winter reset",
+     "volume": 1000,
+     "growth": null,
+     "note": "Seed: winter wellness. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/winter-reset/944857496935/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "20k steps a day",
+     "volume": 898,
+     "growth": null,
+     "note": "Seed: healthy habits / walking. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/20k-steps-a-day/946351692973",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "walking workouts",
+     "volume": 652,
+     "growth": null,
+     "note": "Seed: walking workout. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/walking-workouts/919466628806/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "types of self care",
+     "volume": 611,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/types-of-self-care/937284498413/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "pink gym wear",
+     "volume": 602,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/pink-gym-wear/894011283435",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "new year fitness",
+     "volume": 494,
+     "growth": null,
+     "note": "Seed: new year fitness goals. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/new-year-fitness/900088292019/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "good habits vision board",
+     "volume": 462,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/good-habits-vision-board/910012939257/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "pilates workout youtube",
+     "volume": 448,
+     "growth": null,
+     "note": "Seed: pilates workout. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/pilates-workout-youtube/931389549581/",
+     "competition": null,
+     "new_or_rising": "new"
+    }
+   ],
+   "top_winners": [],
+   "trends_without_visible_count": []
+  },
+  "gift-ideas": {
+   "keywords": [
+    {
+     "keyword": "christmas gifts for mom",
+     "volume": 97900,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/christmas-gifts-for-mom/944163316849",
+     "exact": 6,
+     "fresh": 6,
+     "filler": 1,
+     "competition": "High",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "mom christmas gifts",
+     "volume": 56000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/mom-christmas-gifts/916232264373/",
+     "exact": 0,
+     "fresh": 0,
+     "filler": 3,
+     "competition": "Low",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "embroidery gifts",
+     "volume": 28500,
+     "growth": null,
+     "note": "Pinterest Trends editors' pick 'Finishing touches for a hotel-like home' lists embroidery gift ideas as related; no growth figure shown. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/embroidery-gifts/894895710100",
+     "exact": 1,
+     "fresh": 6,
+     "filler": 10,
+     "competition": "Medium",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "gifts for mom christmas",
+     "volume": 21800,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/gifts-for-mom-christmas/947238764516",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "last minute birthday gifts",
+     "volume": 20800,
+     "growth": null,
+     "note": "Seed: last minute gifts. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/last-minute-birthday-gifts/928989161074",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "mens christmas gifts",
+     "volume": 17400,
+     "growth": null,
+     "note": "Seed: christmas gifts for him. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/mens-christmas-gifts/949243128261",
+     "exact": 1,
+     "fresh": 7,
+     "filler": 3,
+     "competition": "Medium",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "last minute christmas gifts",
+     "volume": 11400,
+     "growth": null,
+     "note": "Seed: last minute gifts. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/last-minute-christmas-gifts/938849205109",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "stocking stuffers for adults",
+     "volume": 9000,
+     "growth": null,
+     "note": "Seed: stocking stuffers. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/stocking-stuffers-for-adults/942155329643/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "christmas gifts for girls",
+     "volume": 8000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/christmas-gifts-for-girls/919223618936/",
+     "exact": 0,
+     "fresh": 5,
+     "filler": 0,
+     "competition": "Medium",
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "diy stocking stuffers",
+     "volume": 7000,
+     "growth": null,
+     "note": "Seed: stocking stuffers / diy gifts. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/diy-stocking-stuffers/954066911721/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "christmas gifts for mum",
+     "volume": 6000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/christmas-gifts-for-mum/942887937814/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "womens christmas gifts",
+     "volume": 5000,
+     "growth": null,
+     "note": "Seed: christmas gifts for her. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/womens-christmas-gifts/923097745198/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "secret santa aesthetic",
+     "volume": 5000,
+     "growth": null,
+     "note": "Seed: secret santa. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/secret-santa-aesthetic/928760871119/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "handmade love gifts",
+     "volume": 5000,
+     "growth": null,
+     "note": "Seed: diy gifts. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/handmade-love-gifts/909778196361",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "girlfriend christmas gifts ideas",
+     "volume": 4000,
+     "growth": null,
+     "note": "Seed: christmas gifts for her. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/girlfriend-christmas-gifts-ideas/923781695373/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "christmas presents for mum",
+     "volume": 4000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/christmas-presents-for-mum/913892835316/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "gift ideas under $10",
+     "volume": 4000,
+     "growth": null,
+     "note": "Seed: last minute gifts. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/gift-ideas-under-$10/954185240778",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "boyfriend christmas basket ideas",
+     "volume": 1300,
+     "growth": null,
+     "note": "Seed: christmas gifts for him. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/boyfriend-christmas-basket-ideas/932270457015",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "christmas gifts for women in 30s",
+     "volume": 1000,
+     "growth": null,
+     "note": "Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/christmas-gifts-for-women-in-30s/904648462473/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "secret santa funny ideas",
+     "volume": 1000,
+     "growth": null,
+     "note": "Seed: secret santa. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/secret-santa-funny-ideas/910539528684",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "embroidered gift ideas",
+     "volume": 1000,
+     "growth": null,
+     "note": "Seed: embroidery gift ideas. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/embroidered-gift-ideas/909399241653/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "personalized embroidery",
+     "volume": 1000,
+     "growth": null,
+     "note": "Seed: embroidery gift ideas. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/personalized-embroidery/952353435952",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "diy gifts last minute",
+     "volume": 1000,
+     "growth": null,
+     "note": "Seed: diy gifts / last minute gifts. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/diy-gifts-last-minute/955509536512",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "embroidery ideas for gifts",
+     "volume": 993,
+     "growth": null,
+     "note": "Seed: embroidery gift ideas. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/embroidery-ideas-for-gifts/907733270923/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "christmas presents for her",
+     "volume": 782,
+     "growth": null,
+     "note": "Seed: christmas gifts for her. Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://www.pinterest.com/ideas/christmas-presents-for-her/960810213899/",
+     "competition": null,
+     "new_or_rising": "new"
+    },
+    {
+     "keyword": "valentine flower box ideas",
+     "volume": 368,
+     "growth": null,
+     "note": "Seed: valentine's day gifts (Pinterest Trends lists Valentine's Day as an approaching moment; no growth figure). Volume from Pinterest ideas-page snippet 'N people searched this'.",
+     "url": "https://pinterest.com/ideas/valentine-flower-box-ideas/906598334188",
+     "competition": null,
+     "new_or_rising": "new"
+    }
+   ],
+   "top_winners": [
+    {
+     "keyword": "mom christmas gifts",
+     "volume": 56000,
+     "competition": "Low",
+     "url": "https://www.pinterest.com/ideas/mom-christmas-gifts/916232264373/"
+    },
+    {
+     "keyword": "embroidery gifts",
+     "volume": 28500,
+     "competition": "Medium",
+     "url": "https://pinterest.com/ideas/embroidery-gifts/894895710100"
+    },
+    {
+     "keyword": "mens christmas gifts",
+     "volume": 17400,
+     "competition": "Medium",
+     "url": "https://pinterest.com/ideas/mens-christmas-gifts/949243128261"
+    },
+    {
+     "keyword": "christmas gifts for girls",
+     "volume": 8000,
+     "competition": "Medium",
+     "url": "https://www.pinterest.com/ideas/christmas-gifts-for-girls/919223618936/"
+    }
+   ],
+   "trends_without_visible_count": []
+  }
+ },
+ "top_winners_all": [
+  {
+   "keyword": "short french nails",
+   "volume": 587000,
+   "competition": "Medium",
+   "url": "https://pinterest.com/ideas/short-french-nails/941672143488",
+   "niche": "beauty"
+  },
+  {
+   "keyword": "apartment design",
+   "volume": 107000,
+   "competition": "Low",
+   "url": "https://www.pinterest.com/ideas/apartment-design/931519952288/",
+   "niche": "home-decor"
+  },
+  {
+   "keyword": "garage storage ideas",
+   "volume": 88000,
+   "competition": "Medium",
+   "url": "https://www.pinterest.com/ideas/garage-storage-ideas/898974820881/",
+   "niche": "home-organization"
+  },
+  {
+   "keyword": "mom christmas gifts",
+   "volume": 56000,
+   "competition": "Low",
+   "url": "https://www.pinterest.com/ideas/mom-christmas-gifts/916232264373/",
+   "niche": "gift-ideas"
+  },
+  {
+   "keyword": "small closet organization ideas",
+   "volume": 50000,
+   "competition": "Medium",
+   "url": "https://www.pinterest.com/ideas/small-closet-organization-ideas/933574516432/",
+   "niche": "home-organization"
+  },
+  {
+   "keyword": "chicken soup recipes homemade",
+   "volume": 49000,
+   "competition": "Low",
+   "url": "https://www.pinterest.com/ideas/chicken-soup-recipes-homemade/944617675988/",
+   "niche": "food-recipes"
+  },
+  {
+   "keyword": "balcony design ideas",
+   "volume": 45800,
+   "competition": "Medium",
+   "url": "https://pinterest.com/ideas/balcony-design-ideas/948130956805",
+   "niche": "home-decor"
+  },
+  {
+   "keyword": "christmas cookie recipes",
+   "volume": 39300,
+   "competition": "Medium",
+   "url": "https://pinterest.com/ideas/christmas-cookie-recipes/910108385142",
+   "niche": "food-recipes"
+  },
+  {
+   "keyword": "embroidery gifts",
+   "volume": 28500,
+   "competition": "Medium",
+   "url": "https://pinterest.com/ideas/embroidery-gifts/894895710100",
+   "niche": "gift-ideas"
+  },
+  {
+   "keyword": "2027 wedding trends",
+   "volume": 27400,
+   "competition": "Medium",
+   "url": "https://pinterest.com/ideas/2027-wedding-trends/907490185482",
+   "niche": "wedding"
+  },
+  {
+   "keyword": "bridesmaid proposal gifts",
+   "volume": 24000,
+   "competition": "Medium",
+   "url": "https://www.pinterest.com/ideas/bridesmaid-proposal-gifts/894529028807/",
+   "niche": "wedding"
+  },
+  {
+   "keyword": "studio room ideas",
+   "volume": 19400,
+   "competition": "Medium",
+   "url": "https://pinterest.com/ideas/studio-room-ideas/894713854224",
+   "niche": "home-decor"
+  },
+  {
+   "keyword": "small cozy bedroom",
+   "volume": 17800,
+   "competition": "Medium",
+   "url": "https://pinterest.com/ideas/small-cozy-bedroom/906564729307",
+   "niche": "home-decor"
+  },
+  {
+   "keyword": "mens christmas gifts",
+   "volume": 17400,
+   "competition": "Medium",
+   "url": "https://pinterest.com/ideas/mens-christmas-gifts/949243128261",
+   "niche": "gift-ideas"
+  },
+  {
+   "keyword": "elegant wedding invitations",
+   "volume": 17000,
+   "competition": "Medium",
+   "url": "https://www.pinterest.com/ideas/elegant-wedding-invitations/916848376597/",
+   "niche": "wedding"
+  },
+  {
+   "keyword": "how to organize your room",
+   "volume": 15300,
+   "competition": "Medium",
+   "url": "https://pinterest.com/ideas/how-to-organize-your-room/934454855587",
+   "niche": "home-organization"
+  },
+  {
+   "keyword": "christmas gifts for girls",
+   "volume": 8000,
+   "competition": "Medium",
+   "url": "https://www.pinterest.com/ideas/christmas-gifts-for-girls/919223618936/",
+   "niche": "gift-ideas"
+  },
+  {
+   "keyword": "christmas dinner spread",
+   "volume": 3000,
+   "competition": "Medium",
+   "url": "https://www.pinterest.com/ideas/christmas-dinner-spread/942009663538/",
+   "niche": "food-recipes"
+  }
+ ]
+}
