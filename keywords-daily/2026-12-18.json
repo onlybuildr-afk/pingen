@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "pulled": "2026-12-18",
+    "market": "US",
+    "volume": "Pinterest 'people searched this' count as shown on pinterest.com/ideas pages (rounded by Pinterest). Only counts visible in this run's results are used; keywords with no visible count are listed with volume null and are not ranked.",
+    "trend_source": "trends.pinterest.com logged-out spotlight (MoM %, 2026-12-18) and newsroom.pinterest.com trend reports (dated on each item). No third-party sites were used.",
+    "sources_rule": "Owner rule 2026-12-14: only pinterest.com, trends.pinterest.com, newsroom.pinterest.com, business.pinterest.com. Figures already in repo files were NOT reused as volumes unless re-seen on a Pinterest page this run; repo-carried rows are flagged repo_status 'carried_from_repo' and are excluded from winners.",
+    "competition_method": "Top-10 Pinterest results per keyword (TinyFish search, include_domains=pinterest.com, location US). exact = titles/boards containing the exact phrase (Pinterest ideas pages counted as filler, not exact). fresh = results dated 2026 (or titled 2026). filler = Pinterest ideas pages or shopping pins in the top 10. Rated Low / Medium / High by hand: Low = <=1 exact, filler or old results present, few fresh pins; Medium = a few exact boards/pins and mixed fresh content; High = 3+ exact matches and/or 5+ fresh 2026 pins, or saturated category.",
+    "winner_rule": "top_winners = visible volume >= 10,000 AND competition Low or Medium (verified this run). Keywords below 10k or not competition-checked are not winners.",
+    "new_vs_previous": "No earlier keywords-daily/ files exist, so this is the first run. 'New' means the keyword does not appear in any earlier repo file (home-decor-low-competition-2026-11.json, home-decor-trends-2026-11.json, home-organization-keywords-2026-11.json, beauty-research.json, evergreen-seeds.json, google-trends-home-decor.json, home-improvement/*). 'Rising' means Pinterest Trends or newsroom shows a MoM or report growth figure for it.",
+    "coverage_note": "Competition was checked on 19 keywords (about 2 per niche, not the 5 per niche in the method). Volume search returned no visible count for many keywords, especially food, DIY, fitness and trend-only topics, so those niches have thin winner lists."
+  },
+  "niches": [
+    {
+      "niche": "home decor",
+      "keywords": [
+        {"keyword": "balcony design ideas", "volume": 45800, "competition": "Medium", "exact": 2, "fresh": 1, "filler": 0, "note": "Top 10 is mostly individual pins and boards; no ideas page in top 10. Two exact titles; one 2026 pin.", "url": "https://pinterest.com/ideas/balcony-design-ideas/948130956805", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "small cozy bedroom", "volume": 17800, "competition": "Medium", "exact": 1, "fresh": 3, "filler": 1, "note": "One exact pin (Dec 10 2026); three 2026 pins; one ideas page (filler).", "url": "https://pinterest.com/ideas/small-cozy-bedroom/906564729307", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "wall decor renter friendly", "volume": 931, "competition": "High", "exact": 5, "fresh": 2, "filler": 1, "note": "Five exact-title pins/boards; one ideas page. Crowded niche despite low volume.", "url": "https://pinterest.com/ideas/wall-decor-renter-friendly/944888884127", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "small apartment inspiration", "volume": 9000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Just under the 10k winner threshold.", "url": "https://www.pinterest.com/ideas/small-apartment-inspiration/901559657934/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "small apartment design ideas", "volume": 3000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Seen on ch.pinterest.com (Pinterest country subdomain).", "url": "https://ch.pinterest.com/ideas/small-apartment-design-ideas/921988119674/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "cozy small room aesthetic", "volume": 677, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://pinterest.com/ideas/cozy-small-room-aesthetic/929624409621", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "cosy small apartment", "volume": 985, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://www.pinterest.com/ideas/cosy-small-apartment/925691454357/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "balcony renovation ideas", "volume": 611, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://ie.pinterest.com/ideas/balcony-renovation-ideas/893485803506/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "balcony aesthetic decor", "volume": 385, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://ch.pinterest.com/ideas/balcony-aesthetic-decor/916785625620/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "small bedroom with vanity layout", "volume": 284, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://www.pinterest.com/ideas/small-bedroom-with-vanity-layout/942450714930/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "sage green cozy bedroom", "volume": 253, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://pinterest.com/ideas/sage-green-cozy-bedroom/921793490807", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "built in shelves entryway", "volume": 232, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://www.pinterest.com/ideas/built-in-shelves-entryway/934239219031/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "entryway decor ideas", "volume": 46000, "competition": "Low-Medium (carried, not re-checked)", "exact": null, "fresh": null, "filler": null, "note": "Volume and rating carried from home-decor-low-competition-2026-11.json (pulled 2026-11-22). Not re-verified today, so excluded from winners.", "url": "https://www.pinterest.com/ideas/entryway-decor-ideas/947544304992/", "new_or_rising": false, "repo_status": "carried_from_repo"},
+        {"keyword": "open-plan kitchen and living rooms", "volume": null, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Pinterest Trends spotlight #5 for Home Decor: +500% MoM (logged-out page, 2026-12-18). No visible volume count.", "url": "https://trends.pinterest.com/", "new_or_rising": true, "repo_status": "new"}
+      ],
+      "top_winners": [
+        {"keyword": "balcony design ideas", "volume": 45800, "competition": "Medium"},
+        {"keyword": "small cozy bedroom", "volume": 17800, "competition": "Medium"}
+      ],
+      "winner_note": "Only 2 home decor keywords met the winner rule this run."
+    },
+    {
+      "niche": "home organization",
+      "keywords": [
+        {"keyword": "house organization ideas", "volume": 18000, "competition": "Medium", "exact": 2, "fresh": 2, "filler": 0, "note": "Top 10 is boards (two titled 'in 2026', one dated Oct 2026). No ideas page in top 10.", "url": "https://www.pinterest.com/ideas/house-organization-ideas/924829696384/", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "pantry door organization", "volume": 939, "competition": "Low", "exact": 1, "fresh": 3, "filler": 4, "note": "Heavy filler: ideas page and shopping pins fill the top 10. Low volume.", "url": "https://pinterest.com/ideas/pantry-door-organization/900579412624", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "home decor and organization ideas", "volume": 308, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://pinterest.com/ideas/home-decor-and-organization-ideas/929530135528", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "bottom of pantry organization", "volume": 341, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://www.pinterest.com/ideas/bottom-of-pantry-organization/950093775756/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "pantry floor organization ideas", "volume": 158, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://www.pinterest.com/ideas/pantry-floor-organization-ideas/943545048831/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "pantry shelving organization ideas", "volume": 56, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://za.pinterest.com/ideas/pantry-shelving-organization-ideas/918581087143/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "practical home organization", "volume": 172, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://uk.pinterest.com/ideas/practical-home-organization/958638998330/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "garage organization ideas", "volume": 262000, "competition": "not checked (carried)", "exact": null, "fresh": null, "filler": null, "note": "Volume carried from home-organization-keywords-2026-11.json. Not re-verified today, so excluded from winners. Highest-volume organization term in the repo; worth a competition check next run.", "url": "https://www.pinterest.com/ideas/garage-organization-ideas/926691062080/", "new_or_rising": false, "repo_status": "carried_from_repo"},
+        {"keyword": "garage organization design", "volume": 63, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://nz.pinterest.com/ideas/garage-organization-design/925399917576/", "new_or_rising": false, "repo_status": "repo_related"}
+      ],
+      "top_winners": [
+        {"keyword": "house organization ideas", "volume": 18000, "competition": "Medium"}
+      ],
+      "winner_note": "Only 1 home organization keyword met the winner rule this run."
+    },
+    {
+      "niche": "fashion",
+      "keywords": [
+        {"keyword": "casual outfits", "volume": 4400000, "competition": "High", "exact": 0, "fresh": 9, "filler": 0, "note": "No exact-title match in top 10, but 9 of 10 are 2026 pins. Saturated by new creator pins.", "url": "https://pinterest.com/ideas/casual-outfits/916216778476", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "pinterest outfit ideas", "volume": 27000, "competition": "High", "exact": 0, "fresh": 7, "filler": 0, "note": "No exact match; seven 2026 pins in top 10.", "url": "https://www.pinterest.com/ideas/pinterest-outfit-ideas/939416331971/", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "2026 chic outfits", "volume": 696, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://pinterest.com/ideas/2026-chic-outfits/901783153569", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "flare jeans and tshirt outfit", "volume": 230, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://pinterest.com/ideas/flare-jeans-and-tshirt-outfit/926305283865", "new_or_rising": false, "repo_status": "new"}
+      ],
+      "top_winners": [],
+      "winner_note": "No fashion keyword met the winner rule. Both checked high-volume terms rated High competition."
+    },
+    {
+      "niche": "beauty",
+      "keywords": [
+        {"keyword": "skin care routine", "volume": 773000, "competition": "Medium", "exact": 3, "fresh": 2, "filler": 0, "note": "Three exact-title boards; two 2026 results; no ideas pages in top 10. Separate from the repo seed 'skincare routine' (540k, Pinterest page, 2026-11-22).", "url": "https://pinterest.com/ideas/skin-care-routine/901218983470", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "y2k makeup looks", "volume": 108000, "competition": "Low", "exact": 1, "fresh": 1, "filler": 4, "note": "Four filler results (Pinterest ideas pages). Caveat: Pinterest's own pages hold most of the top 10.", "url": "https://pinterest.com/ideas/y2k-makeup-looks/895688171509", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "brown and pink hair", "volume": 94000, "competition": "Low", "exact": 2, "fresh": 2, "filler": 2, "note": "Two exact boards dated Mar 2026; two ideas pages (filler).", "url": "https://pinterest.com/ideas/brown-and-pink-hair/928960045157", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "thick hair styles", "volume": 95000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Visible count 95K on Pinterest ideas page. Strong follow-up candidate for a competition check.", "url": "https://pinterest.com/ideas/thick-hair-styles/902961232978", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "clean girl makeup look", "volume": 36100, "competition": "Low", "exact": 0, "fresh": 1, "filler": 1, "note": "The only exact-title result is Pinterest's own ideas page for this phrase (counted as filler). One 2026 article.", "url": "https://pinterest.com/ideas/clean-girl-makeup-look/954384321458", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "fall 2026 nails", "volume": 60700, "competition": "High", "exact": 0, "fresh": 6, "filler": 1, "note": "Six 2026 pins (Aug to Nov) in top 10; one ideas page.", "url": "https://pinterest.com/ideas/fall-2026-nails/898509622825", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "brown glitter nails fall", "volume": 8000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://pinterest.com/ideas/brown-glitter-nails-fall/922849794379", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "skincare routine", "volume": 540000, "competition": "not checked (carried)", "exact": null, "fresh": null, "filler": null, "note": "From evergreen-seeds.json (pulled earlier, Pinterest page). Not re-verified today.", "url": "https://www.pinterest.com/ideas/skincare-routine/901301850174/", "new_or_rising": false, "repo_status": "carried_from_repo"},
+        {"keyword": "easy shoulder-length styles", "volume": null, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Pinterest Trends spotlight #1: +10,001% MoM (logged-out, 2026-12-18). Search returned ideas pages but no visible count.", "url": "https://trends.pinterest.com/", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "hair color of 2026", "volume": 288, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://pinterest.com/ideas/hair-color-of-2026/961126947911", "new_or_rising": false, "repo_status": "new"}
+      ],
+      "top_winners": [
+        {"keyword": "skin care routine", "volume": 773000, "competition": "Medium"},
+        {"keyword": "y2k makeup looks", "volume": 108000, "competition": "Low"},
+        {"keyword": "brown and pink hair", "volume": 94000, "competition": "Low"},
+        {"keyword": "clean girl makeup look", "volume": 36100, "competition": "Low"}
+      ],
+      "winner_note": "Beauty has the most verified winners. Caveat: 'skin care routine' is a very broad term, and Pinterest's own ideas pages make up part of the competition for y2k and clean girl."
+    },
+    {
+      "niche": "food and recipes",
+      "keywords": [
+        {"keyword": "easy healthy meal prep recipes", "volume": 2000, "competition": "Medium", "exact": 0, "fresh": 5, "filler": 0, "note": "No exact match; five 2026 pins in top 10.", "url": "https://www.pinterest.com/ideas/easy-healthy-meal-prep-recipes/911417876323/", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "easy dinner recipes for guests", "volume": 231, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://www.pinterest.com/ideas/easy-dinner-recipes-for-guests/954538176354/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "easy dinner recipes with instructions", "volume": 106, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://www.pinterest.com/ideas/easy-dinner-recipes-with-instructions/944844086140/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "quick and healthy meal prep", "volume": 81, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://www.pinterest.com/ideas/quick-and-healthy-meal-prep/961337947441/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "egg and cheese breakfast casseroles", "volume": null, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Pinterest Trends spotlight #4: +700% MoM (logged-out, 2026-12-18). Top 10 are recipe pins, several dated Oct to Nov 2026. No visible volume count.", "url": "https://trends.pinterest.com/", "new_or_rising": true, "repo_status": "new"}
+      ],
+      "top_winners": [],
+      "winner_note": "No food keyword met the winner rule: the best verified volume is 2k. Coverage is thin because few food ideas pages showed counts."
+    },
+    {
+      "niche": "DIY and crafts",
+      "keywords": [
+        {"keyword": "250th anniversary usa crafts", "volume": 7000, "competition": "Medium", "exact": 2, "fresh": 2, "filler": 0, "note": "Two exact pins (one dated May 2026). Seasonal: the July 4 2026 window has passed, so expect volume to fall.", "url": "https://www.pinterest.com/ideas/250th-anniversary-usa-crafts/900606674429/", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "crochet lace curtains free pattern", "volume": 761, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Pinterest Trends spotlight: 'Crocheted Lace Curtains' +2,500% MoM (DIY and Crafts). Volume is for the 'free pattern' variant.", "url": "https://www.pinterest.com/ideas/crochet-lace-curtains-free-pattern/918579145688/", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "kids christmas crafts for gifts", "volume": 4000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://www.pinterest.com/ideas/kids-christmas-crafts-for-gifts/936492939604/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "diy mother of pearl crafts", "volume": 111, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://www.pinterest.com/ideas/diy-mother-of-pearl-crafts/919432262491/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "what to do with small pieces of fabric", "volume": 131, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://www.pinterest.com/ideas/what-to-do-with-small-pieces-of-fabric/910398285749/", "new_or_rising": false, "repo_status": "new"}
+      ],
+      "top_winners": [],
+      "winner_note": "No DIY keyword met the winner rule. The best verified volume is 7k (250th USA crafts, seasonal).",
+      "rising_trend_context": "Pinterest Hobbies Trend Report 2026 (newsroom, 2026-08-25): herbal apothecary +595%, how to make beeswax wraps +250%, candle making tutorial +118%. These are report figures, not current-day volume."
+    },
+    {
+      "niche": "wedding",
+      "keywords": [
+        {"keyword": "weddings", "volume": 133000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Visible count 133K on Pinterest ideas page (pinterest.com/ideas/weddings). Broad term; check competition next run.", "url": "https://pinterest.com/ideas/weddings/903260720461", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "wedding 2026", "volume": 28000, "competition": "High", "exact": 3, "fresh": 6, "filler": 0, "note": "Three exact-title boards; six 2026 results, mostly real-wedding stories.", "url": "https://pinterest.com/ideas/wedding-2026/922774761570", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "yellow wedding guest dress", "volume": 23000, "competition": "High", "exact": 4, "fresh": 3, "filler": 2, "note": "Four exact titles (Sep to Dec 2026); two ideas pages.", "url": "https://pinterest.com/ideas/yellow-wedding-guest-dress/900865544251", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "classy wedding guest dresses", "volume": 10500, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Just above the 10k threshold, but not competition-checked.", "url": "https://pinterest.com/ideas/classy-wedding-guest-dresses/960437029676", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "wedding guest dresses with boots", "volume": 2000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://www.pinterest.com/ideas/wedding-guest-dresses-with-boots/916739636228/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "wedding money presentation", "volume": null, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Pinterest Trends spotlight #3: +2,500% MoM (Event Planning, DIY and Crafts, Wedding). Top 10 are money-cake pins and budget posts; no visible volume count.", "url": "https://trends.pinterest.com/", "new_or_rising": true, "repo_status": "new"}
+      ],
+      "top_winners": [],
+      "winner_note": "No wedding keyword met the winner rule: the high-volume terms are High competition, and the Low/Medium candidates have no verified volume at 10k or above."
+    },
+    {
+      "niche": "fitness and wellness",
+      "keywords": [
+        {"keyword": "squats for glutes at home", "volume": 336, "competition": "Medium", "exact": 3, "fresh": 1, "filler": 1, "note": "Three exact pins (no dates); one ideas page; one 2026 result.", "url": "https://pinterest.com/ideas/squats-for-glutes-at-home/946554629793", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "home workout challenge", "volume": 452, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://www.pinterest.com/ideas/home-workout-challenge/904652046368/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "trening plan", "volume": 656, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://pinterest.com/ideas/trening-plan/896372705997", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "1month workout plan", "volume": 127, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://pinterest.com/ideas/1month-workout-plan/957250294391", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "beginner fat loss workout", "volume": 106, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://pinterest.com/ideas/beginner-fat-loss-workout/956649522269", "new_or_rising": false, "repo_status": "new"}
+      ],
+      "top_winners": [],
+      "winner_note": "No fitness keyword reached 10k in visible counts this run, so there are no winners."
+    },
+    {
+      "niche": "gift ideas",
+      "keywords": [
+        {"keyword": "men gifts", "volume": 51000, "competition": "Low", "exact": 0, "fresh": 3, "filler": 2, "note": "No exact pins; ideas page and shopping pin fill the top 10. Three 2026 pins.", "url": "https://pinterest.com/ideas/men-gifts/928877797072", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "gift guide for men", "volume": 11000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "Just above the 10k threshold, not competition-checked.", "url": "https://www.pinterest.com/ideas/gift-guide-for-men/895454445096/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "luxury gifts for men", "volume": 13500, "competition": "High", "exact": 5, "fresh": 5, "filler": 0, "note": "Five exact-title pins and boards; five 2026 results (Jul to Dec). Gift-guide saturation.", "url": "https://pinterest.com/ideas/luxury-gifts-for-men/945709469348", "new_or_rising": true, "repo_status": "new"},
+        {"keyword": "trending gifts for women", "volume": 3300, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://pinterest.com/ideas/trending-gifts-for-women/953683154797", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "men gift ideas aesthetic", "volume": 3000, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://www.pinterest.com/ideas/men-gift-ideas-aesthetic/948501527450/", "new_or_rising": false, "repo_status": "new"},
+        {"keyword": "gifts for her under $25", "volume": 705, "competition": "not checked", "exact": null, "fresh": null, "filler": null, "note": "", "url": "https://pinterest.com/ideas/gifts-for-her-under-$25/946513925343", "new_or_rising": false, "repo_status": "new"}
+      ],
+      "top_winners": [
+        {"keyword": "men gifts", "volume": 51000, "competition": "Low"}
+      ],
+      "winner_note": "Only 1 gift keyword met the winner rule this run."
+    }
+  ],
+  "top_winners_all": [
+    {"keyword": "skin care routine", "niche": "beauty", "volume": 773000, "competition": "Medium"},
+    {"keyword": "y2k makeup looks", "niche": "beauty", "volume": 108000, "competition": "Low"},
+    {"keyword": "brown and pink hair", "niche": "beauty", "volume": 94000, "competition": "Low"},
+    {"keyword": "men gifts", "niche": "gift ideas", "volume": 51000, "competition": "Low"},
+    {"keyword": "balcony design ideas", "niche": "home decor", "volume": 45800, "competition": "Medium"},
+    {"keyword": "clean girl makeup look", "niche": "beauty", "volume": 36100, "competition": "Low"},
+    {"keyword": "house organization ideas", "niche": "home organization", "volume": 18000, "competition": "Medium"},
+    {"keyword": "small cozy bedroom", "niche": "home decor", "volume": 17800, "competition": "Medium"}
+  ],
+  "trend_signals": {
+    "pinterest_trends_spotlight_2026-12-18": [
+      {"topic": "Easy Shoulder-Length Styles", "mom_growth": "10,001%", "category": "Beauty"},
+      {"topic": "Crocheted Lace Curtains", "mom_growth": "2,500%", "category": "DIY and Crafts"},
+      {"topic": "Wedding Money Presentation", "mom_growth": "2,500%", "category": "Event Planning, DIY and Crafts, Wedding"},
+      {"topic": "Egg and Cheese Breakfast Casseroles", "mom_growth": "700%", "category": "Food and Drinks"},
+      {"topic": "Open-Plan Kitchen and Living Rooms", "mom_growth": "500%", "category": "Home Decor"}
+    ],
+    "pinterest_newsroom_reports_dated": [
+      {"topic": "grandma core kitchen", "growth": "+545%", "source": "Pinterest Spring Trend Report 2026 (2026-03-17)"},
+      {"topic": "dark cottagecore kitchen", "growth": "+915%", "source": "Pinterest Spring Trend Report 2026 (2026-03-17)"},
+      {"topic": "herbal apothecary", "growth": "+595%", "source": "Pinterest Hobbies Trend Report 2026 (2026-08-25)"},
+      {"topic": "how to make beeswax wraps", "growth": "+250%", "source": "Pinterest Hobbies Trend Report 2026 (2026-08-25)"},
+      {"topic": "hosting aesthetic", "growth": "+160%", "source": "Pinterest Men's Trend Report 2026 (2026-09-09)"}
+    ]
+  }
+}
